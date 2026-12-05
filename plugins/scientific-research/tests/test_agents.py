@@ -26,6 +26,7 @@ def test_agent_frontmatter_and_role_reference(agent_md):
     assert meta["name"] == agent_md.stem
     assert re.fullmatch(r"[a-z0-9-]{1,64}", meta["name"])
     assert isinstance(meta["description"], str) and meta["description"]
+    assert not re.search(r"<[^>]*>", meta["description"]), "claude.ai drops descriptions with <placeholders>"
     assert isinstance(meta["tools"], str) and meta["tools"]
     roles = ROLE_REF.findall(body)
     assert len(roles) == 1, "the body must point at exactly one role file"

@@ -20,3 +20,4 @@ def test_frontmatter_is_valid_yaml_with_name_and_description(skill_md):
     assert data["name"] == skill_md.parent.name
     assert re.fullmatch(r"[a-z0-9-]{1,64}", data["name"])
     assert isinstance(data["description"], str) and 0 < len(data["description"]) <= 1024
+    assert not re.search(r"<[^>]*>", data["description"]), "claude.ai drops descriptions with <placeholders>"
