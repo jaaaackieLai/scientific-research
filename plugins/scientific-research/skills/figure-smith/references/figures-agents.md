@@ -4,8 +4,8 @@ Made with the figure-smith skill. Read this file before making, changing, or rev
 
 ## Conventions
 
-- Proposed method: <name>, `OURS`; its ablations `REDS` (or: no proposed method; control <name>, `GRAY`)
-- Colors: <where the method or condition → color mapping lives, e.g. `src/colors.py`, imported by every script>
+- Proposed method: <name>, `OURS`; its ablations `REDS`, its scatter points `SCATTER[0]` (or: no proposed method; control <name>, `GRAY`)
+- Colors: <where the method or condition → fill, line and scatter colors lives, e.g. `src/colors.py`, imported by every script>
 - Families: <family>: <methods>, `<PALETTE>` (one line per family)
 - Legend: <e.g. a separate panel with `legend_panel()`>
 - Y axis: <e.g. `tight_ylim()` for method comparisons; the caption says it does not start at 0>

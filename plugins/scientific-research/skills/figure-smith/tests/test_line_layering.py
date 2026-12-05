@@ -22,8 +22,22 @@ template = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(template)
 
 
+class LinePaletteTest(unittest.TestCase):
+    def test_sensitivity_colors_and_twin_axis_labels(self):
+        fig = template.draw()
+        self.addCleanup(plt.close, fig)
+        self.assertEqual([line.get_color() for line in fig.axes[1].lines],
+                         ["#42779b", "#578563", "#b62b2e"])
+        for ax, color in zip(fig.axes[2:], ["#b56868", "#b62b2e"]):
+            self.assertEqual(ax.lines[0].get_color(), color)
+            self.assertEqual(ax.yaxis.label.get_color(), color)
+            self.assertIn(ax.yaxis.label.get_alpha(), (None, 1))
+
+
 class LineLayeringTest(unittest.TestCase):
     def render(self, fade, crossing, ours_last=False):
+        for name in ("METHODS", "COLORS", "MARKERS"):
+            self.addCleanup(setattr, template, name, getattr(template, name))
         # Draw ours FIRST: priority must survive a baseline drawn later.
         template.METHODS = ["Ours", "Baseline"]
         template.COLORS = [ps.OURS, ps.BLUES[-2]]

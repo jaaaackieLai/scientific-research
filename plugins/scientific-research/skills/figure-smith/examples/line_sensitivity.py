@@ -23,7 +23,7 @@ import pubstyle as ps
 
 # Replace with real data. Last method is ours.
 METHODS = ["Baseline A", "Baseline B", "Ours"]
-COLORS = [ps.BLUES[2], ps.GREENS[2], ps.OURS]
+COLORS = [ps.LINE_COLORS["blue"], ps.LINE_COLORS["green"], ps.OURS]
 MARKERS = ["s", "^", "o"]  # second cue when two colors are close
 METRIC = "Score ↑"
 REFERENCE = ("No post-training", 82.1)
@@ -50,7 +50,7 @@ def curves(ax, xs, ys, fade=False):
     return pos
 
 
-if __name__ == "__main__":
+def draw():
     ps.apply_style()
     fig, axes = plt.subplots(1, 3, figsize=(33, 8))
 
@@ -72,14 +72,14 @@ if __name__ == "__main__":
     ps.pad_ylim(ax, top=0.5)
     ax.legend(loc="upper center", ncols=2)
 
-    # Twin axis: same method, two metrics. Left metric faded, right metric solid,
+    # Twin axis: same method, two metrics. Left metric muted, right metric deep red,
     # each axis label colored like its line so the reader can pair them.
     ax = axes[2]
     pos = np.arange(len(TWIN["x"]))
     (name_l, y_l), (name_r, y_r) = TWIN["left"], TWIN["right"]
-    line_l, = ax.plot(pos, y_l, color=ps.OURS, alpha=0.4, marker="o", label=f"{name_l} (left)",
+    line_l, = ax.plot(pos, y_l, color=ps.OURS_SECONDARY, marker="o", label=f"{name_l} (left)",
                       zorder=ps.line_zorder(ps.OURS))
-    ax.set_ylabel(name_l, color=ps.OURS, alpha=0.4)
+    ax.set_ylabel(name_l, color=ps.OURS_SECONDARY)
     ax2 = ax.twinx()
     line_r, = ax2.plot(pos, y_r, color=ps.OURS, marker="o", label=f"{name_r} (right)",
                        zorder=ps.line_zorder(ps.OURS))
@@ -90,4 +90,9 @@ if __name__ == "__main__":
     ps.pad_ylim(ax2, bottom=0.6)
     ax.legend(handles=[line_l, line_r], loc="lower center")
 
+    return fig
+
+
+if __name__ == "__main__":
+    fig = draw()
     print(ps.save(fig, "figures/line_sensitivity"))

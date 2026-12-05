@@ -23,6 +23,12 @@ class StyleTest(unittest.TestCase):
     def tearDown(self):
         plt.close(self.fig)
 
+    def test_bar_and_ablation_fills(self):
+        self.assertEqual(ps.GREENS[2:], ["#83aa90", "#adccb6", "#d6e7d9"])
+        self.assertEqual(ps.PURPLES[2:], ["#aa94be", "#c5b5d5", "#e5dbec"])
+        self.assertEqual([ps.OURS, *ps.REDS],
+                         ["#b62b2e", "#ce6561", "#e59a91", "#f4c7bd", "#fff1eb"])
+
     def test_all_four_spines_visible(self):
         for side in ("top", "right", "bottom", "left"):
             self.assertTrue(self.ax.spines[side].get_visible(), side)

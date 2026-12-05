@@ -67,18 +67,19 @@ class HeatmapSweepTest(unittest.TestCase):
 
     def test_best_cell_is_framed_within_its_own_area(self):
         i, j = np.unravel_index(np.argmax(hs.VALUES), np.shape(hs.VALUES))
-        bounds = lambda p: (p.get_x(), p.get_y(), p.get_width(), p.get_height())
-        frames = [p for p in self.ax.patches if to_hex(p.get_facecolor()) == hs.FRAME["color"]]
-        self.assertEqual(len(frames), 1)
-        self.assertNotEqual(hs.FRAME["color"], "#000000")  # bright red, not black
-        # The frame fills exactly the area every other cell fills: it does not overflow.
-        half = hs.GAP / 2
-        cell = (j + half, i + half, 1 - hs.GAP, 1 - hs.GAP)
-        np.testing.assert_allclose(bounds(frames[0]), cell)
-        # The best cell's color starts right at the frame's inner edge: no white in between.
-        w = hs.FRAME["width"]
-        inner = (cell[0] + w, cell[1] + w, cell[2] - 2 * w, cell[3] - 2 * w)
-        self.assertTrue(any(np.allclose(bounds(p), inner) for p in self.ax.patches))
+        # The outer border, white inset and data fill share the cell center.
+        for color, inset in [("#30262a", 0), ("#ffffff", 0.026), ("#b62b2e", 0.05)]:
+            matches = [p for p in self.ax.patches if to_hex(p.get_facecolor()) == color]
+            self.assertEqual(len(matches), 1, color)
+            margin = hs.GAP / 2 + inset
+            size = 1 - 2 * margin
+            np.testing.assert_allclose(matches[0].get_bbox().bounds,
+                                       (j + margin, i + margin, size, size))
+
+    def test_text_uses_the_higher_contrast_color(self):
+        self.assertTrue(ps.is_dark("#b62b2e"))
+        self.assertFalse(ps.is_dark("#ce6561"))
+        self.assertFalse(ps.is_dark("#777777"))
 
     def test_ticks_follow_the_grid(self):
         self.assertEqual([t.get_text() for t in self.ax.get_xticklabels()], ps.axis_labels(hs.ALPHAS))

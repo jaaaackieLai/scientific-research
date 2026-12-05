@@ -5,7 +5,7 @@
 ## Principles
 
 A figure should make the data understandable at a glance, and look good enough that readers want to look at it. Three things determine the impression:
-1. **The proposed method is the only saturated color in the whole figure**; everything else uses light colors, so the reader's eye naturally lands on the proposed method.
+1. **Highlight the proposed method in red.** Use muted baseline fills, darker lines, and distinct scatter fills with opaque edges.
 2. **Gaps must be visible**: tighten the y axis to the range where the data lies, so bars are not squeezed to the same height.
 3. **Text in the figure keeps only the information the claim needs**: verifiable gaps, proportions, baselines, and events may be labeled directly on the figure; method details and secondary explanations go in the caption.
 
@@ -19,35 +19,44 @@ Every axes is framed on all four sides (top and right spines stay on). The frame
 
 Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
 
-Regular line width is 5 pt and markers are 10 pt. Gradient lines from `fade_line()` stay at 4 pt with 16 pt markers; reference dashed lines are 4 pt. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
+Regular line width is 3 pt and markers are 10 pt. Gradient lines from `fade_line()` stay at 3 pt with 16 pt markers; reference dashed lines are 3 pt. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
 ## Colors
 
 | Role | `pubstyle` constant |
 |---|---|
-| Proposed method | `OURS` (`#b62b2e`), the only deep red in the whole figure |
-| Ablation variants of the proposed method | `REDS`, lighter the more components are removed, deepening toward the full method |
-| Baseline methods in the same family | `BLUES`, `GREENS`, `YELLOWS`, `PURPLES`; all arrays go from dark to light (index 0 darkest), small or weak ones light, large or strong ones dark |
-| Unrelated baseline methods | Take one color each from `PASTELS` in order |
+| Proposed method | `OURS` for bars and lines, `SCATTER[0]` for points |
+| Ablation variants | `REDS`, lighter as more components are removed |
+| Related baseline bars | `BLUES`, `GREENS`, `YELLOWS`, or `PURPLES`. Use light shades for smaller models and darker shades for larger ones. |
+| Unrelated baseline bars | `PASTELS` in order |
+| Baseline lines | `LINE_COLORS` keyed by blue, green, yellow, or purple |
+| Two metrics for the proposed method | `OURS_SECONDARY` and `OURS`. Match each axis label to its line. |
 | A group of baseline methods ranked by performance | `ranked(n)`: one hue from dark to light |
-| Category to emphasize when there is no proposed method | `BLUES[2]`; the rest use `GRAY` |
+| Bar to emphasize when there is no proposed method | `BLUES[2]`; the rest use `GRAY` |
 | Several conditions, each with its own meaning, and no proposed method (analysis or phenomenon papers) | See "Condition palette" below |
 | Reference baseline line | `REFERENCE` (black dashed line at 30% opacity) |
 | Error band of a mean curve | Same-color `fill_between`, ±1 standard deviation, `BAND_ALPHA` |
 
-- All palettes go from dark to light: `BLUES = [#163973, #23629e, #3290cb, #6dbfe2, #b9ebf6]`, `GREENS = [#014e31, #1f7b42, #429a4d, #8dcb83, #c5efb9]`, `YELLOWS = [#995313, #c67d1c, #f0a928, #ffc95c, #ffe091]`, `PURPLES = [#5d338c, #8d56b7, #b885d3, #d3a8e3, #edcef4]`.
-- The proposed method's red scale is the full method `OURS = #b62b2e`, followed by the lighter ablation shades `REDS = [#e85941, #f58667, #ffbfa4, #ffe3d5]`.
-- When the proposed method is present, baseline methods do not use red; prefer light or mid tones of blue, green, yellow, and purple; the red scale is only for the proposed method and its ablations.
+- Use the values in `scripts/pubstyle.py`. Family scales run from dark to light. Reserve red for the proposed method and its ablations when comparing methods.
 - When a family has more than 5 members, use `ranked(n, dark=darkest color of the family, light=lightest color of the family)` to generate n steps of the same hue, dark to light like the arrays.
-- Within the same paper, the same method uses the same color in every figure.
+- Keep each method in the same color family across the paper. Within each plot type, reuse its exact colors.
 - When several lines from the same family appear together, use different markers (`o`, `s`, `^`) and line styles (solid, dashed, dash-dot) in addition to color; do not rely on color shades alone.
 - Condition palette (no proposed method, several meaningful conditions such as no intervention / intervention A / intervention B):
   - The control or no-intervention condition is `GRAY` (outline: black at 30% opacity, as `REFERENCE`); every other condition gets its own family, so hues differ widely and conditions stay apart at a glance.
-  - Comparable elements use the same shade level in every family: fills `family[2]`, outlines and lines `family[0]` (e.g. `YELLOWS[2]` with a `YELLOWS[0]` outline). With no proposed method in the paper, red is free to use: fill `REDS[0]`, outline `OURS`.
+  - Comparable elements use the same shade level in every family: fills `family[2]`, outlines `family[0]`, lines `LINE_COLORS` (e.g. `YELLOWS[2]` with a `YELLOWS[0]` outline). With no proposed method in the paper, red is free to use: fill `REDS[0]`, outline `OURS`.
   - Define the mapping once (e.g. `CONDITION_COLORS` in `figures/src/colors.py`) and import it in every figure script, so a condition keeps its color across the whole paper.
-- Scatter markers have their own palette `SCATTER`, separate from the line and bar palettes above. Each entry is a (fill, edge) pair, in order: red (`#f07c7c`, `#79081c`), blue (`#46b1e1`, `#215f9a`), green (`#27e34f`, `#275317`), orange (`#fa843f`, `#d24e01`), purple (`#c194ea`, `#a315bb`), yellow (`#f2ef6c`, `#bca91e`). Use `ax.scatter(..., **scatter_kw(i))`: the fill is translucent (`SCATTER_ALPHA` 0.85), the edge is opaque, so overlapping groups stay visible. Two groups use red and blue; three add green. When the figure looks inside one distribution and splits it into two subgroups, the whole distribution is purple (`SCATTER[4]`) and the subgroups are red and blue (`SCATTER[0]`, `SCATTER[1]`): red plus blue makes purple, so the reader sees that the two parts add up to the whole. Lay it out as three panels side by side (`scatter_split.py`): all points in purple, then group 1 emphasized, then group 2 emphasized. In panels 2 and 3 the other group stays as context in its own color blended toward gray (`scatter_muted_kw()`, `MUTED_GRAY` 0.7), drawn under the emphasized group. With a proposed method, give it the red pair. The legend sits inside the axes, in a blank band at the top made with `pad_ylim()`. Lower the alpha for dense clouds; at alpha 1.0 the group drawn last hides the others.
-- Text on dark fills is white (`is_dark()`).
-- Heatmaps of one score use a red scale from light (low) to dark (high) through every shade: `REDS` from lightest to darkest, then `OURS`, so luminance falls steadily and neighboring values stay distinguishable. Signed values (both positive and negative) use `RdBu`. Cells have white gaps and a value each, at 32 pt (larger than other annotations, since the values are the data), and the axis titles and color bar title are 32 pt to match; text on dark cells is white. The best cell is bold and framed with a pure red band (`#ff0000`, 0.05 of a cell wide) along the inside of its own area: the band does not reach into the white gap, and the cell color starts right at its inner edge (`heatmap_sweep.py`). Cells of a different nature (e.g. the diagonal of a confusion matrix) use `GRAY`.
+
+### Scatter plots
+
+- Use `scatter_kw(i)` for red, blue, green, orange, purple, then yellow. Reserve red for the proposed method when present. Keep edges opaque and lower the fill opacity for dense clouds.
+- For a split distribution, show all points in purple, then emphasize each subgroup in red or blue. Draw the other subgroup underneath with `scatter_muted_kw()`.
+- Use `pad_ylim()` to leave room for the legend inside the axes.
+
+### Heatmaps
+
+- For one score, map low to high through reversed `REDS` and then `OURS`. For signed values, center `RdBu` at zero. Use `GRAY` for cells with a separate meaning.
+- Leave white gaps. Label every cell. Use 32 pt for values, axis titles and the color bar title. Use `is_dark()` to choose the higher-contrast text color (white if true, black otherwise).
+- Bold the best value. Draw a dark outer border and a white inner border inside that cell, preserving the gap and the data fill. See `heatmap_sweep.py`.
 
 ## Layout
 

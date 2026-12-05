@@ -2,7 +2,7 @@
 
 Confirm item by item before delivering a figure you made; when reviewing the user's figure or code, also check item by item, and for each problem state the location, the reason, and the fix.
 
-- The proposed method is identifiable at a glance: it is the only saturated color, and baseline methods are all light colors; with no proposed method, each condition has its own hue, the control is gray, and fills/outlines use the same shade level across families
+- Highlight the proposed method in red. Use muted baseline fills, darker baseline lines and distinct scatter groups. For condition comparisons, use gray for the control and a consistent hue per condition.
 - At crossings and overlapping points, the proposed method's line and markers remain above baseline/ablation lines, reference lines, and fills/error bands; explicit `zorder` preserves this even when another method is plotted later
 - Gaps are visible: no row of bars at almost the same height
 - The comparison the claim is about sits on one axis of variation, not split across panels
@@ -15,7 +15,7 @@ Confirm item by item before delivering a figure you made; when reviewing the use
 - Subplots meant for comparing trends use the same y range; when the y axis does not start at 0, note it in the suggested caption
 - What error bars and error bands represent (standard deviation, 95% confidence interval, number of runs) is explained at least in the legend area or the suggested caption
 - Colors, method roles, and layout follow the project's `figures/AGENTS.md`, so the figure matches the others in the same paper; the figure and any new decision are recorded there
-- Heatmaps: every cell shows its value; neighboring values are distinguishable by shade; the best cell is bold and framed in red inside its own area, without reaching into the white gap
+- Heatmaps: every cell shows its value in the higher-contrast text color; neighboring values are distinguishable by shade; the best cell is bold and framed with a dark outer border and a white inner border inside its own area, without reaching into the white gap
 - Scatter plots: markers use the `SCATTER` palette, not the line colors; fills are translucent and edges opaque, so overlapping groups stay visible; the legend sits inside the axes without covering points
 - After plotting, actually open the output PNG and look at it once
 - Places where you decided on your own (method families, tick choices, etc.) are listed when delivering

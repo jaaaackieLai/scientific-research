@@ -21,10 +21,13 @@ FONT = {"title": 36, "label": 28, "tick": 28, "legend": 24, "annot": 24}
 # OURS is the darkest red; REDS contains its four lighter ablation shades.
 OURS = "#b62b2e"
 BLUES = ["#163973", "#23629e", "#3290cb", "#6dbfe2", "#b9ebf6"]
-GREENS = ["#014e31", "#1f7b42", "#429a4d", "#8dcb83", "#c5efb9"]
+GREENS = ["#014e31", "#1f7b42", "#83aa90", "#adccb6", "#d6e7d9"]
 YELLOWS = ["#995313", "#c67d1c", "#f0a928", "#ffc95c", "#ffe091"]
-REDS = ["#e85941", "#f58667", "#ffbfa4", "#ffe3d5"]
-PURPLES = ["#5d338c", "#8d56b7", "#b885d3", "#d3a8e3", "#edcef4"]
+REDS = ["#ce6561", "#e59a91", "#f4c7bd", "#fff1eb"]
+PURPLES = ["#5d338c", "#8d56b7", "#aa94be", "#c5b5d5", "#e5dbec"]
+# Lines need more contrast against white than large fills.
+LINE_COLORS = {"blue": "#42779b", "green": "#578563", "yellow": "#b08036", "purple": "#8870a3"}
+OURS_SECONDARY = "#b56868"
 YELLOW = YELLOWS[-1]  # backward-compatible single-family color
 GRAY = "#CFCECE"
 # Independent baselines: soft shades from the approved families, plus neutral gray.
@@ -40,12 +43,12 @@ BAND_ALPHA = 0.2
 # order red, blue, green, orange, purple, yellow, so 2 groups get red and blue and 3 add green.
 # The fill is translucent so overlapping groups stay visible; the edge stays opaque.
 SCATTER = [
-    ("#f07c7c", "#79081c"),
-    ("#46b1e1", "#215f9a"),
-    ("#27e34f", "#275317"),
-    ("#fa843f", "#d24e01"),
-    ("#c194ea", "#a315bb"),
-    ("#f2ef6c", "#bca91e"),
+    ("#f58079", "#a11129"),
+    ("#67b1dc", "#22608b"),
+    ("#81c598", "#297348"),
+    ("#f0a45b", "#9c580d"),
+    ("#b99dd8", "#744f90"),
+    ("#f0c851", "#886800"),
 ]
 SCATTER_ALPHA = 0.85
 SCATTER_SIZE = 120  # marker area in pt^2
@@ -118,9 +121,11 @@ def ranked(n, dark=BLUES[0], light=BLUES[-1]):
 
 
 def is_dark(color):
-    """True for fills that need white text."""
-    r, g, b = to_rgb(color)
-    return 0.299 * r + 0.587 * g + 0.114 * b < 0.5
+    """Return True when white text has higher contrast than black on an sRGB fill."""
+    rgb = np.asarray(to_rgb(color))
+    linear = np.where(rgb <= 0.04045, rgb / 12.92, ((rgb + 0.055) / 1.055) ** 2.4)
+    luminance = float(linear @ [0.2126, 0.7152, 0.0722])
+    return 1.05 / (luminance + 0.05) > (luminance + 0.05) / 0.05
 
 
 def patches(colors):

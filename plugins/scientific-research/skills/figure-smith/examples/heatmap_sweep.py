@@ -41,10 +41,8 @@ TITLE_FONT = 32  # axis titles and the color bar title match the cell values
 # steadily, so neighboring values stay distinguishable.
 CMAP = LinearSegmentedColormap.from_list("sweep", [*ps.REDS[::-1], ps.OURS])
 GAP = 0.04  # white gap between cells, as a fraction of a cell
-# The best cell gets a pure red band along the inside of its own area, so it stands out
-# against the dark red cells. Its color starts right at the band, and the band never
-# reaches into the gap. Width is a fraction of a cell, like GAP.
-FRAME = {"color": "#ff0000", "width": 0.05}
+# Draw both borders inside the best cell. Widths are fractions of one cell.
+FRAME = [("#30262a", 0.026), ("white", 0.024)]
 
 
 def draw():
@@ -64,9 +62,9 @@ def draw():
             v, color = values[i, j], CMAP(norm(values[i, j]))
             x, y, size = j + GAP / 2, i + GAP / 2, 1 - GAP
             if (i, j) == best:
-                square(x, y, size, FRAME["color"])  # band = the cell's own outer area
-                w = FRAME["width"]
-                x, y, size = x + w, y + w, size - 2 * w
+                for border, width in FRAME:
+                    square(x, y, size, border)
+                    x, y, size = x + width, y + width, size - 2 * width
             square(x, y, size, color)
             ax.text(j + 0.5, i + 0.5, FMT.format(v), ha="center", va="center",
                     fontsize=CELL_FONT, fontweight="bold" if (i, j) == best else "normal",

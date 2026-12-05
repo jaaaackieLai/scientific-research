@@ -21,7 +21,7 @@ import numpy as np
 import pubstyle as ps
 
 # Replace with real data. Soft hue = model family, shade = model size (light = small);
-# ours is the only saturated color.
+# deep red highlights the proposed method.
 METHODS = ["Family A 1B", "Family A 7B", "Family A 70B", "Family B chat", "Family B reasoner", "Ours"]
 COLORS = [ps.GREENS[-1], ps.GREENS[-2], ps.GREENS[2], ps.PURPLES[-1], ps.PURPLES[-2], ps.OURS]
 YLABEL = "Accuracy ↑"
