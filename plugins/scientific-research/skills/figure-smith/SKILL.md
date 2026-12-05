@@ -25,9 +25,7 @@ Every file in `examples/` runs as is, with demo data written at the top of the f
 | To show | Template |
 |---|---|
 | Multiple methods' performance across multiple categories | `bar_grid.py` |
-| The same set of methods under different conditions (before and after a change, change in results) | `bar_hatch.py` |
 | Multi-metric comparison plus ablation | `bar_metrics.py` |
-| Cumulative quantities over time and key events (area chart by default; set `AREA = False` when crossings are dense enough to hide data) | `area_trend.py` |
 | Sensitivity to hyperparameters or training data size | `line_sensitivity.py` |
 | Several groups of points in one 2-D space, overlapping (embeddings, per-sample scores) | `scatter_overlap.py` |
 | What happens inside one distribution: the whole, then each of its two subgroups emphasized | `scatter_split.py` |
