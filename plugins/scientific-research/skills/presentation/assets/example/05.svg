@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="467">SYSTEMS ENGINEERING     /     ANALYTICAL EXAMPLE</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1134">When does the saved storage time cover the lookup?</text>
+  <text x="64" y="227" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="915">Let h be the probability of a hit. Every request pays lookup time L.</text>
+  <text x="64" y="271" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="828">Only a miss adds storage time D. The mean cache latency is</text>
+  <text x="64" y="371" font-size="43" fill="#B71032" font-weight="normal" text-anchor="start" data-pptx-width="1152" data-pptx-height="86">\(T=L+(1-h)D\)</text>
+  <text x="64" y="552" font-size="43" fill="#B71032" font-weight="normal" text-anchor="start" data-pptx-width="1152" data-pptx-height="86">\(hD&gt;L\)</text>
+  <text x="64" y="464" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="1027">The cached path is faster on average when its mean latency falls below D.</text>
+</svg>

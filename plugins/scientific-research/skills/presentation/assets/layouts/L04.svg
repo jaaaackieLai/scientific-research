@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="926">Two workload properties affect the hit rate</text>
+  <text x="64" y="260" font-size="42" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="120">Reuse</text>
+  <text x="64" y="356" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="537">Repeated reads can hit only if a copy</text>
+  <text x="64" y="401" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="528">remains available. The gap between</text>
+  <text x="64" y="446" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="218">reads matters.</text>
+  <text x="676" y="260" font-size="42" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="166">Capacity</text>
+  <text x="676" y="356" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="520">A small cache evicts entries sooner.</text>
+  <text x="676" y="401" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="546">The same request sequence can then</text>
+  <text x="676" y="446" font-size="34" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="327">produce more misses.</text>
+  <line x1="640" y1="212" x2="640" y2="545" stroke="#EDF0F2" stroke-width="3" />
+</svg>

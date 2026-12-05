@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1147">Choose measurements that separate the mechanisms</text>
+  <line x1="64" y1="187" x2="601" y2="187" stroke="#EDF0F2" stroke-width="4" />
+  <text x="64" y="247" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="222">Lookup time</text>
+  <text x="64" y="316" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="513">Measure the cost paid on every read.</text>
+  <line x1="669" y1="187" x2="1206" y2="187" stroke="#EDF0F2" stroke-width="4" />
+  <text x="669" y="247" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="140">Hit rate</text>
+  <text x="669" y="316" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="488">Count the reads that avoid storage.</text>
+  <line x1="64" y1="388" x2="601" y2="388" stroke="#EDF0F2" stroke-width="4" />
+  <text x="64" y="448" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="227">Storage time</text>
+  <text x="64" y="517" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="458">Estimate the work saved by a hit.</text>
+  <line x1="669" y1="388" x2="1206" y2="388" stroke="#EDF0F2" stroke-width="4" />
+  <text x="669" y="448" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="228">Total latency</text>
+  <text x="669" y="517" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="372">Test the prediction against</text>
+  <text x="669" y="559" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="184">the full path.</text>
+</svg>

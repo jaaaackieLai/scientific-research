@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S12">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFF6EA" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#873555" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#504D66" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="304">S12     /     SYSTEMS ENGINEERING</text>
+  <rect x="64" y="109" width="1152" height="5" fill="#873555" rx="0" ry="0" />
+  <text x="64" y="242" font-size="76" fill="#212440" font-weight="bold" text-anchor="start" data-pptx-width="548">A cache changes</text>
+  <text x="64" y="342" font-size="76" fill="#212440" font-weight="bold" text-anchor="start" data-pptx-width="456">the read path</text>
+  <line x1="720" y1="169" x2="720" y2="576" stroke="#873555" stroke-width="2" />
+  <text x="776" y="232" font-size="43" fill="#873555" font-weight="bold" text-anchor="start" data-pptx-width="65">Hit</text>
+  <text x="776" y="292" font-size="34" fill="#212440" font-weight="normal" text-anchor="start" data-pptx-width="378">The cache returns a copy.</text>
+  <text x="776" y="428" font-size="43" fill="#873555" font-weight="bold" text-anchor="start" data-pptx-width="96">Miss</text>
+  <text x="776" y="488" font-size="34" fill="#212440" font-weight="normal" text-anchor="start" data-pptx-width="349">Storage serves the read</text>
+  <text x="776" y="533" font-size="34" fill="#212440" font-weight="normal" text-anchor="start" data-pptx-width="251">after the lookup.</text>
+  <rect x="64" y="526" width="536" height="32" fill="#F5DFDF" rx="0" ry="0" />
+</svg>

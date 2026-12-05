@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="904">Only the cached path pays the lookup cost</text>
+  <g id="Editable comparison" data-pptx-replace-with="table">
+    <metadata type="application/json">{"x": 64, "y": 208, "width": 1152, "height": 315, "widths": [1, 1, 1], "columns": ["Condition", "Direct read", "Cached read"], "rows": [["Lookup", "None", "Every request"], ["Storage access", "Every request", "Only on a miss"], ["State", "No cached copy", "May reuse a copy"]]}</metadata>
+  </g>
+  <text x="64" y="601" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="1134">Hold the request order and storage service time fixed when comparing the paths.</text>
+</svg>

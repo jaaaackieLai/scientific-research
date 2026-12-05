@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <text x="63" y="237" font-size="79" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="874">When does caching help?</text>
+  <rect x="64" y="295" width="116" height="6" fill="#B71032" rx="0" ry="0" />
+  <text x="64" y="384" font-size="40" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="606">A latency model for repeated reads</text>
+  <text x="64" y="437" font-size="40" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="409">with a fixed lookup cost</text>
+  <text x="64" y="592" font-size="32" fill="#485664" font-weight="normal" text-anchor="start" data-pptx-width="600">Systems engineering   /   Analytical example</text>
+</svg>

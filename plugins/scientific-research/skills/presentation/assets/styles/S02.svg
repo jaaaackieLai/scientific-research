@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S02">
+  <rect x="0" y="0" width="1280" height="720" fill="#F7FAFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#1555A4" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#405D78" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="304">S02     /     SYSTEMS ENGINEERING</text>
+  <text x="64" y="155" font-size="60" fill="#152F4A" font-weight="bold" text-anchor="start" data-pptx-width="800">A cache changes the read path</text>
+  <rect x="64" y="232" width="556" height="345" fill="#E2ECFB" rx="32" ry="32" />
+  <circle cx="129" cy="300" r="23" fill="#1555A4" />
+  <text x="119" y="312" font-size="32" fill="#F7FAFF" font-weight="bold" text-anchor="start" data-pptx-width="27">1</text>
+  <text x="107" y="387" font-size="43" fill="#152F4A" font-weight="bold" text-anchor="start" data-pptx-width="183">Cache hit</text>
+  <text x="107" y="463" font-size="33" fill="#152F4A" font-weight="normal" text-anchor="start" data-pptx-width="336">Return the stored copy.</text>
+  <text x="107" y="507" font-size="33" fill="#152F4A" font-weight="normal" text-anchor="start" data-pptx-width="312">Skip the storage read.</text>
+  <rect x="660" y="232" width="556" height="345" fill="#E2ECFB" rx="32" ry="32" />
+  <circle cx="725" cy="300" r="23" fill="#1555A4" />
+  <text x="715" y="312" font-size="32" fill="#F7FAFF" font-weight="bold" text-anchor="start" data-pptx-width="27">2</text>
+  <text x="703" y="387" font-size="43" fill="#152F4A" font-weight="bold" text-anchor="start" data-pptx-width="215">Cache miss</text>
+  <text x="703" y="463" font-size="33" fill="#152F4A" font-weight="normal" text-anchor="start" data-pptx-width="452">Read from storage after lookup.</text>
+  <text x="703" y="507" font-size="33" fill="#152F4A" font-weight="normal" text-anchor="start" data-pptx-width="352">The lookup adds latency.</text>
+</svg>

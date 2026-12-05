@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="125">IMPLICATION</text>
+  <rect x="64" y="200" width="9" height="217" fill="#B71032" rx="0" ry="0" />
+  <text x="110" y="260" font-size="58" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="786">A high hit rate helps only when</text>
+  <text x="110" y="337" font-size="58" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="818">the saved work exceeds the cost</text>
+  <text x="110" y="414" font-size="58" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="560">of checking the cache.</text>
+  <text x="110" y="570" font-size="34" fill="#485664" font-weight="normal" text-anchor="start" data-pptx-width="747">The relevant comparison is time saved per request.</text>
+</svg>

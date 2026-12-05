@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1029">A fair comparison needs the same request order</text>
+  <text x="64" y="253" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="502">Replay one request trace through</text>
+  <text x="64" y="299" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="501">both configurations. Preserve the</text>
+  <text x="64" y="345" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="393">order and timing of reads.</text>
+  <text x="64" y="443" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="484">Otherwise, changes in reuse can</text>
+  <text x="64" y="489" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="482">look like changes in lookup cost.</text>
+  <g id="Replace with Insert the trace excerpt">
+    <rect x="655" y="190" width="561" height="420" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="655" y1="190" x2="687" y2="190" stroke="#B71032" stroke-width="3" />
+    <line x1="655" y1="190" x2="655" y2="222" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="190" x2="1184" y2="190" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="190" x2="1216" y2="222" stroke="#B71032" stroke-width="3" />
+    <line x1="655" y1="610" x2="687" y2="610" stroke="#B71032" stroke-width="3" />
+    <line x1="655" y1="610" x2="655" y2="578" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="610" x2="1184" y2="610" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="610" x2="1216" y2="578" stroke="#B71032" stroke-width="3" />
+    <text x="935.5" y="412.0" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="347">Insert the trace excerpt</text>
+  </g>
+</svg>

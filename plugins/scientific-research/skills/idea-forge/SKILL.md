@@ -96,7 +96,7 @@ In chat, give only:
 - next steps the user can take, each with the skill that does it:
   - theory-auditor: check the derivation behind the proposed objective;
   - table-smith: turn the proposed evaluation into empty main and ablation tables;
-  - talk-coach: slides and a script for presenting the idea to the advisor;
+  - presentation produces an editable PowerPoint deck for presenting the idea to the advisor.
   - article-advice: only after the user has verified the idea and made it their own.
 
 ## Ethics

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S17">
+  <rect x="0" y="0" width="1280" height="720" fill="#FCFAF4" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#98332C" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#51574E" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="304">S17     /     SYSTEMS ENGINEERING</text>
+  <text x="64" y="173" font-size="60" fill="#242924" font-weight="bold" text-anchor="start" data-pptx-width="800">A cache changes the read path</text>
+  <path d="M69 200 Q290 184 493 201 Q306 197 93 206" fill="none" stroke="#98332C" stroke-width="4" />
+  <g id="Request">
+    <path d="M83 335 q130 -9 274 -2 l3 93 q-141 6 -276 1 Z" stroke="#242924" stroke-width="3" fill="#FCFAF4" />
+    <text x="220" y="392" font-size="34" fill="#242924" font-weight="bold" text-anchor="middle" data-pptx-width="130">Request</text>
+  </g>
+  <g id="Cache lookup">
+    <path d="M480 335 q130 -9 274 -2 l3 93 q-141 6 -276 1 Z" stroke="#242924" stroke-width="3" fill="#E9EAE1" />
+    <text x="617" y="392" font-size="34" fill="#242924" font-weight="bold" text-anchor="middle" data-pptx-width="206">Cache lookup</text>
+  </g>
+  <g id="flow-368-381">
+    <line x1="368" y1="381" x2="457.0" y2="381.0" stroke="#242924" stroke-width="3" />
+    <polygon points="472,381 457.0,388.0 457.0,374.0" fill="#242924" />
+  </g>
+  <g id="Storage">
+    <path d="M877 335 q130 -9 274 -2 l3 93 q-141 6 -276 1 Z" stroke="#242924" stroke-width="3" fill="#FCFAF4" />
+    <text x="1014" y="392" font-size="34" fill="#242924" font-weight="bold" text-anchor="middle" data-pptx-width="122">Storage</text>
+  </g>
+  <g id="flow-765-381">
+    <line x1="765" y1="381" x2="854.0" y2="381.0" stroke="#242924" stroke-width="3" />
+    <polygon points="869,381 854.0,388.0 854.0,374.0" fill="#242924" />
+  </g>
+  <text x="802" y="343" font-size="33" fill="#98332C" font-weight="bold" text-anchor="start" data-pptx-width="76">Miss</text>
+  <text x="64" y="570" font-size="35" fill="#242924" font-weight="normal" text-anchor="start" data-pptx-width="794">On a hit, the cache can return the value immediately.</text>
+</svg>

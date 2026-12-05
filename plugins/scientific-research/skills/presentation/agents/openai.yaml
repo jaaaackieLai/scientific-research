@@ -1,0 +1,4 @@
+interface:
+  display_name: "靜態 PowerPoint"
+  short_description: "製作研究與技術簡報，沿用既有 PowerPoint 檔案並修改指定頁面"
+  default_prompt: "請使用 $presentation 將我的資料製作成可編輯的全英文靜態 PPTX。"

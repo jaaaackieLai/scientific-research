@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="765">Where does a cache miss add time?</text>
+  <g id="Replace with Insert the annotated request trace">
+    <rect x="64" y="190" width="615" height="413" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="64" y1="190" x2="96" y2="190" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="190" x2="64" y2="222" stroke="#B71032" stroke-width="3" />
+    <line x1="679" y1="190" x2="647" y2="190" stroke="#B71032" stroke-width="3" />
+    <line x1="679" y1="190" x2="679" y2="222" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="603" x2="96" y2="603" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="603" x2="64" y2="571" stroke="#B71032" stroke-width="3" />
+    <line x1="679" y1="603" x2="647" y2="603" stroke="#B71032" stroke-width="3" />
+    <line x1="679" y1="603" x2="679" y2="571" stroke="#B71032" stroke-width="3" />
+    <text x="371.5" y="408.5" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="506">Insert the annotated request trace</text>
+  </g>
+  <text x="742" y="265" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="430">Compare the lookup interval</text>
+  <text x="742" y="311" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="381">with the storage interval.</text>
+  <text x="742" y="424" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="428">Check whether the two stages</text>
+  <text x="742" y="468" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="388">run in sequence or overlap.</text>
+  <text x="742" y="512" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="401">The additive model assumes</text>
+  <text x="742" y="556" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="306">they run in sequence.</text>
+</svg>

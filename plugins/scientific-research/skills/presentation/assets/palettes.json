@@ -1,0 +1,44 @@
+{
+  "S01": {
+    "paper": "#FFFFFF",
+    "ink": "#15202B",
+    "muted": "#485664",
+    "accent": "#B71032",
+    "header": "#EDF0F2"
+  },
+  "S02": {
+    "paper": "#F7FAFF",
+    "ink": "#152F4A",
+    "muted": "#405D78",
+    "accent": "#1555A4",
+    "header": "#E2ECFB"
+  },
+  "S05": {
+    "paper": "#0B2137",
+    "ink": "#F4FAFF",
+    "muted": "#C2D8EA",
+    "accent": "#FFDA67",
+    "header": "#183854"
+  },
+  "S10": {
+    "paper": "#FFF9EB",
+    "ink": "#191928",
+    "muted": "#4C4658",
+    "accent": "#99243E",
+    "header": "#FBE7AD"
+  },
+  "S12": {
+    "paper": "#FFF6EA",
+    "ink": "#212440",
+    "muted": "#504D66",
+    "accent": "#873555",
+    "header": "#F5DFDF"
+  },
+  "S17": {
+    "paper": "#FCFAF4",
+    "ink": "#242924",
+    "muted": "#51574E",
+    "accent": "#98332C",
+    "header": "#E9EAE1"
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="304">S01     /     SYSTEMS ENGINEERING</text>
+  <line x1="64" y1="84" x2="1216" y2="84" stroke="#15202B" stroke-width="3" />
+  <text x="64" y="230" font-size="79" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="567">A cache changes</text>
+  <text x="64" y="334" font-size="79" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="472">the read path</text>
+  <rect x="64" y="413" width="88" height="7" fill="#B71032" rx="0" ry="0" />
+  <text x="64" y="502" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="414">A hit avoids storage access.</text>
+  <text x="64" y="548" font-size="35" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="586">A miss adds a lookup to the same read.</text>
+  <g id="Request">
+    <rect x="862" y="151" width="307" height="87" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="1015.5" y="205.5" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="122">Request</text>
+  </g>
+  <g id="Cache">
+    <rect x="862" y="316" width="307" height="87" fill="#B71032" rx="0" ry="0" />
+    <text x="1015.5" y="370.5" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle" data-pptx-width="92">Cache</text>
+  </g>
+  <g id="Storage">
+    <rect x="862" y="481" width="307" height="87" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="1015.5" y="535.5" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="115">Storage</text>
+  </g>
+  <g id="flow-1015-241">
+    <line x1="1015" y1="241" x2="1015.0" y2="295.0" stroke="#15202B" stroke-width="3" />
+    <polygon points="1015,310 1008.0,295.0 1022.0,295.0" fill="#15202B" />
+  </g>
+  <g id="flow-1015-406">
+    <line x1="1015" y1="406" x2="1015.0" y2="460.0" stroke="#15202B" stroke-width="3" />
+    <polygon points="1015,475 1008.0,460.0 1022.0,460.0" fill="#15202B" />
+  </g>
+  <text x="1044" y="451" font-size="32" fill="#485664" font-weight="normal" text-anchor="start" data-pptx-width="72">Miss</text>
+</svg>

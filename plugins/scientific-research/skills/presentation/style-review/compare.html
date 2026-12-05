@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>簡報風格與版面</title>
+<style>*{box-sizing:border-box}body{margin:auto;max-width:1600px;padding:18px 26px 55px;background:#f2f4f7;color:#142337;font:17px/1.55 'Microsoft JhengHei',sans-serif}h1{margin:10px 0}nav{position:sticky;top:0;z-index:2;background:#142337;color:white;padding:12px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}a{color:inherit}button,select{font:inherit;cursor:pointer;padding:4px 10px}section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;scroll-margin-top:90px}article{position:relative;background:white;border:1px solid #ced6df}article div{padding:9px 12px}small{color:#526478}select{margin:0 12px 12px}article:has(option:nth-child(2):checked){outline:3px solid #138263}img,.pic{width:100%;display:block}.pic{padding:0;border:none;background:white;cursor:zoom-in}dialog{width:min(1300px,96vw);padding:12px}dialog::backdrop{background:#000b}dialog img{max-height:77vh;object-fit:contain}textarea{width:100%;font:inherit}h2{margin-bottom:4px}@media(max-width:950px){section{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){section{grid-template-columns:1fr}}body.sheet select{display:none}body.sheet section{gap:12px}body.sheet article div{padding:5px 9px;font-size:19px}body.sheet small{font-size:14px}</style>
+<h1>簡報風格與版面</h1><p>點圖放大。每份簡報可選一種風格。你可以指定多種版面，或讓作者依內容安排。請複製清單貼回對話。選擇只保存在本頁，不會修改 skill。</p><nav><a href="#styles">6 種風格</a><a href="#layouts">20 種版面</a><button id="copy">複製清單</button><span id="status"></span></nav>
+<h2>視覺風格</h2><p>預覽來自 PowerPoint 實際輸出。六種風格使用相同主題，方便比較。</p><section id="styles"><article><button class="pic" aria-label="放大S01  瑞士極簡"><img src="previews/S01.png" alt="S01 PowerPoint 預覽"></button><div><strong>S01  瑞士極簡</strong></div><select aria-label="S01  瑞士極簡"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大S02  柔和圓角"><img src="previews/S02.png" alt="S02 PowerPoint 預覽"></button><div><strong>S02  柔和圓角</strong></div><select aria-label="S02  柔和圓角"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大S05  工程藍圖"><img src="previews/S05.png" alt="S05 PowerPoint 預覽"></button><div><strong>S05  工程藍圖</strong></div><select aria-label="S05  工程藍圖"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大S10  孟菲斯"><img src="previews/S10.png" alt="S10 PowerPoint 預覽"></button><div><strong>S10  孟菲斯</strong></div><select aria-label="S10  孟菲斯"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大S12  獨立刊物"><img src="previews/S12.png" alt="S12 PowerPoint 預覽"></button><div><strong>S12  獨立刊物</strong></div><select aria-label="S12  獨立刊物"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大S17  墨筆筆記"><img src="previews/S17.png" alt="S17 PowerPoint 預覽"></button><div><strong>S17  墨筆筆記</strong></div><select aria-label="S17  墨筆筆記"><option>未指定</option><option>選用</option></select></article>
+</section><h2>16:9 通用版面</h2><p>版面可自由調整。圖片區示範放置位置，正式簡報須替換。頁碼依比較檔順序顯示。</p><section id="layouts"><article><button class="pic" aria-label="放大L01  封面"><img src="previews/L01.png" alt="L01 PowerPoint 預覽"></button><div><strong>L01  封面</strong></div><select aria-label="L01  封面"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L02  標題與內文"><img src="previews/L02.png" alt="L02 PowerPoint 預覽"></button><div><strong>L02  標題與內文</strong></div><select aria-label="L02  標題與內文"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L03  章節頁"><img src="previews/L03.png" alt="L03 PowerPoint 預覽"></button><div><strong>L03  章節頁</strong></div><select aria-label="L03  章節頁"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L04  雙欄"><img src="previews/L04.png" alt="L04 PowerPoint 預覽"></button><div><strong>L04  雙欄</strong></div><select aria-label="L04  雙欄"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L05  左右比較"><img src="previews/L05.png" alt="L05 PowerPoint 預覽"></button><div><strong>L05  左右比較</strong></div><select aria-label="L05  左右比較"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L06  標題與流程"><img src="previews/L06.png" alt="L06 PowerPoint 預覽"></button><div><strong>L06  標題與流程</strong></div><select aria-label="L06  標題與流程"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L07  自由構圖"><img src="previews/L07.png" alt="L07 PowerPoint 預覽"></button><div><strong>L07  自由構圖</strong></div><select aria-label="L07  自由構圖"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L08  內容與說明"><img src="previews/L08.png" alt="L08 PowerPoint 預覽"></button><div><strong>L08  內容與說明</strong></div><select aria-label="L08  內容與說明"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L09  圖片與說明"><img src="previews/L09.png" alt="L09 PowerPoint 預覽"></button><div><strong>L09  圖片與說明</strong></div><select aria-label="L09  圖片與說明"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L10  核心主張"><img src="previews/L10.png" alt="L10 PowerPoint 預覽"></button><div><strong>L10  核心主張</strong></div><select aria-label="L10  核心主張"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L11  雜誌分欄"><img src="previews/L11.png" alt="L11 PowerPoint 預覽"></button><div><strong>L11  雜誌分欄</strong></div><select aria-label="L11  雜誌分欄"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L12  三張卡片"><img src="previews/L12.png" alt="L12 PowerPoint 預覽"></button><div><strong>L12  三張卡片</strong></div><select aria-label="L12  三張卡片"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L13  衡量方式"><img src="previews/L13.png" alt="L13 PowerPoint 預覽"></button><div><strong>L13  衡量方式</strong></div><select aria-label="L13  衡量方式"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L14  流程與時間軸"><img src="previews/L14.png" alt="L14 PowerPoint 預覽"></button><div><strong>L14  流程與時間軸</strong></div><select aria-label="L14  流程與時間軸"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L15  數據敘事"><img src="previews/L15.png" alt="L15 PowerPoint 預覽"></button><div><strong>L15  數據敘事</strong></div><select aria-label="L15  數據敘事"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L16  標題與圖片"><img src="previews/L16.png" alt="L16 PowerPoint 預覽"></button><div><strong>L16  標題與圖片</strong></div><select aria-label="L16  標題與圖片"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L17  雙圖比較"><img src="previews/L17.png" alt="L17 PowerPoint 預覽"></button><div><strong>L17  雙圖比較</strong></div><select aria-label="L17  雙圖比較"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L18  螢幕截圖"><img src="previews/L18.png" alt="L18 PowerPoint 預覽"></button><div><strong>L18  螢幕截圖</strong></div><select aria-label="L18  螢幕截圖"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L19  外部圖表與結論"><img src="previews/L19.png" alt="L19 PowerPoint 預覽"></button><div><strong>L19  外部圖表與結論</strong></div><select aria-label="L19  外部圖表與結論"><option>未指定</option><option>選用</option></select></article>
+<article><button class="pic" aria-label="放大L20  表格摘要"><img src="previews/L20.png" alt="L20 PowerPoint 預覽"></button><div><strong>L20  表格摘要</strong></div><select aria-label="L20  表格摘要"><option>未指定</option><option>選用</option></select></article>
+</section><h2>本次簡報</h2><textarea readonly rows="4"></textarea><p>風格與版面分類沿用 Hugo He 的 PPT Master 6.9.0。預覽使用本專案更新後的範本。</p><details><summary>MIT 授權</summary><pre style="white-space:pre-wrap">MIT License
+
+Copyright (c) 2025-2026 Hugo He
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre></details><dialog><button id="prev">上一張</button> <button id="next">下一張</button> <button id="close">關閉</button><b></b><img></dialog>
+<script>
+const q=s=>document.querySelector(s),all=[...document.querySelectorAll('article')],d=q('dialog');let idx=0;
+function show(i){idx=(i+all.length)%all.length;let a=all[idx];q('dialog img').src=a.querySelector('img').src;q('dialog b').textContent='　'+a.querySelector('strong').textContent;if(!d.open)d.showModal()}
+all.forEach((a,i)=>a.querySelector('button').onclick=()=>show(i));q('#close').onclick=()=>d.close();q('#prev').onclick=()=>show(idx-1);q('#next').onclick=()=>show(idx+1);document.onkeydown=e=>{if(d.open&&['ArrowLeft','ArrowRight'].includes(e.key))show(idx+(e.key=='ArrowLeft'?-1:1))};
+function update(){
+ const chosen=id=>[...q(id).querySelectorAll('article')].filter(a=>a.querySelector('select').selectedIndex).map(a=>a.querySelector('strong').textContent.trim());
+ const styles=chosen('#styles'),layouts=chosen('#layouts');
+ q('textarea').value='視覺風格 '+(styles[0]||'尚未指定')+'\n通用版面 '+(layouts.join('、')||'依內容選擇');
+ q('#status').textContent=(styles[0]||'尚未指定風格')+' · 已指定 '+layouts.length+' 種版面';
+}
+document.onchange=e=>{if(e.target.closest('#styles'))q('#styles').querySelectorAll('select').forEach(s=>{if(s!==e.target)s.selectedIndex=0});update()};update();q('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(q('textarea').value);q('#status').textContent='已複製'}catch(e){q('textarea').select();q('#status').textContent=document.execCommand('copy')?'已複製':'請手動複製下方清單'}};
+</script></html>

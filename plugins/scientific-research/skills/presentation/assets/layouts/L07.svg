@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <text x="64" y="121" font-size="42" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="870">Which dependency determines response time?</text>
+  <g id="Replace with Place the main evidence here">
+    <rect x="64" y="185" width="1152" height="425" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="64" y1="185" x2="96" y2="185" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="185" x2="64" y2="217" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="185" x2="1184" y2="185" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="185" x2="1216" y2="217" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="610" x2="96" y2="610" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="610" x2="64" y2="578" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="610" x2="1184" y2="610" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="610" x2="1216" y2="578" stroke="#B71032" stroke-width="3" />
+    <text x="640.0" y="409.5" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="434">Place the main evidence here</text>
+  </g>
+</svg>

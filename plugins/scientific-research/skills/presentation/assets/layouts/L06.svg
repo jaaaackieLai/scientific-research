@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="671">A hit bypasses the storage read</text>
+  <text x="64" y="227" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="982">Every request pays for a cache lookup. Only a miss also pays for a read</text>
+  <text x="64" y="271" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="332">from the backing store.</text>
+  <g id="Request">
+    <rect x="64" y="380" width="210" height="84" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="169.0" y="433.0" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="122">Request</text>
+  </g>
+  <g id="Lookup">
+    <rect x="361" y="380" width="230" height="84" fill="#B71032" rx="0" ry="0" />
+    <text x="476.0" y="433.0" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle" data-pptx-width="111">Lookup</text>
+  </g>
+  <g id="flow-279-422">
+    <line x1="279" y1="422" x2="340.0" y2="422.0" stroke="#15202B" stroke-width="3" />
+    <polygon points="355,422 340.0,429.0 340.0,415.0" fill="#15202B" />
+  </g>
+  <g id="Return value">
+    <rect x="967" y="303" width="249" height="82" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="1091.5" y="355.0" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="186">Return value</text>
+  </g>
+  <g id="Read storage">
+    <rect x="967" y="482" width="249" height="82" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="1091.5" y="534.0" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="190">Read storage</text>
+  </g>
+  <g id="flow-595-420">
+    <line x1="595" y1="420" x2="946.3294534616924" y2="345.12650991799995" stroke="#15202B" stroke-width="3" />
+    <polygon points="961,342 947.7884914234257,351.9727649692102 944.8704154999591,338.28025486678973" fill="#15202B" />
+  </g>
+  <g id="flow-595-424">
+    <line x1="595" y1="424" x2="946.5303688977506" y2="520.0465488791668" stroke="#15202B" stroke-width="3" />
+    <polygon points="961,524 944.6854250413618,526.7990433935499 948.3753127541394,513.2940543647837" fill="#15202B" />
+  </g>
+  <text x="742" y="335" font-size="34" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="53">Hit</text>
+  <text x="733" y="535" font-size="34" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="79">Miss</text>
+</svg>

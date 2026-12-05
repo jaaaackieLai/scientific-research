@@ -7,6 +7,7 @@ description: Use when the user wants to make, modify, or review matplotlib data 
 
 One figure supports only one claim. First write down the conclusion the reader should draw from it, then choose what to start from.
 
+For experimental results in a presentation, produce the figure from the result files and supply the PNG in `figures/` for placement by the `presentation` skill.
 
 ## Follow the project's figures/AGENTS.md
 

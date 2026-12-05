@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1090">Caching helps only when hits repay the lookup cost</text>
+  <text x="64" y="228" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="193">Assumption</text>
+  <text x="403" y="228" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="723">Every read checks the cache first. A miss then sends</text>
+  <text x="403" y="272" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="407">the same request to storage.</text>
+  <line x1="64" y1="310" x2="1216" y2="310" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="373" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="189">Mechanism</text>
+  <text x="403" y="373" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="734">A hit saves one storage read. Every request still pays</text>
+  <text x="403" y="417" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="507">for the lookup, even when it misses.</text>
+  <line x1="64" y1="455" x2="1216" y2="455" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="518" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="141">Decision</text>
+  <text x="403" y="518" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="761">Compare the expected storage time saved per request</text>
+  <text x="403" y="562" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="486">with the time spent on the lookup.</text>
+</svg>

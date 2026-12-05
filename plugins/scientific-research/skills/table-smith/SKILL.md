@@ -20,6 +20,8 @@ All templates use `booktabs` three rules, caption on top, `\resizebox` to scale 
 
 Save output tables as `.tex` files in the project's `tables/` folder (e.g. `tables/main_results.tex`), and include them in the paper with `\input{tables/...}`.
 
+For a presentation, prepare the experimental results table from the same files and give `presentation` the path to the `.tex` source and any existing rendering of that version. TeX compilation is pending.
+
 | Template | Difference |
 |---|---|
 | `scripts/table_template.tex` | **Use by default**. |

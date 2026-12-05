@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S05">
+  <rect x="0" y="0" width="1280" height="720" fill="#0B2137" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#FFDA67" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#C2D8EA" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="304">S05     /     SYSTEMS ENGINEERING</text>
+  <text x="64" y="151" font-size="58" fill="#F4FAFF" font-weight="bold" text-anchor="start" data-pptx-width="772">A cache changes the read path</text>
+  <line x1="70" y1="210" x2="70" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="114" y1="210" x2="114" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="158" y1="210" x2="158" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="202" y1="210" x2="202" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="246" y1="210" x2="246" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="290" y1="210" x2="290" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="334" y1="210" x2="334" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="378" y1="210" x2="378" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="422" y1="210" x2="422" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="466" y1="210" x2="466" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="510" y1="210" x2="510" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="554" y1="210" x2="554" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="598" y1="210" x2="598" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="642" y1="210" x2="642" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="686" y1="210" x2="686" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="730" y1="210" x2="730" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="774" y1="210" x2="774" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="818" y1="210" x2="818" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="862" y1="210" x2="862" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="906" y1="210" x2="906" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="950" y1="210" x2="950" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="994" y1="210" x2="994" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="1038" y1="210" x2="1038" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="1082" y1="210" x2="1082" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="1126" y1="210" x2="1126" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="1170" y1="210" x2="1170" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="1214" y1="210" x2="1214" y2="565" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="210" x2="1216" y2="210" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="254" x2="1216" y2="254" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="298" x2="1216" y2="298" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="342" x2="1216" y2="342" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="386" x2="1216" y2="386" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="430" x2="1216" y2="430" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="474" x2="1216" y2="474" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="518" x2="1216" y2="518" stroke="#183854" stroke-width="1" />
+  <line x1="65" y1="562" x2="1216" y2="562" stroke="#183854" stroke-width="1" />
+  <g id="Request">
+    <rect x="80" y="350" width="308" height="82" fill="#183854" rx="0" ry="0" />
+    <text x="234.0" y="402.0" font-size="32" fill="#F4FAFF" font-weight="bold" text-anchor="middle" data-pptx-width="122">Request</text>
+  </g>
+  <g id="Cache lookup">
+    <rect x="471" y="350" width="308" height="82" fill="#FFDA67" rx="0" ry="0" />
+    <text x="625.0" y="402.0" font-size="32" fill="#0B2137" font-weight="bold" text-anchor="middle" data-pptx-width="194">Cache lookup</text>
+  </g>
+  <g id="Storage">
+    <rect x="868" y="350" width="308" height="82" fill="#183854" rx="0" ry="0" />
+    <text x="1022.0" y="402.0" font-size="32" fill="#F4FAFF" font-weight="bold" text-anchor="middle" data-pptx-width="115">Storage</text>
+  </g>
+  <g id="flow-392-391">
+    <line x1="392" y1="391" x2="449.0" y2="391.0" stroke="#F4FAFF" stroke-width="3" />
+    <polygon points="464,391 449.0,398.0 449.0,384.0" fill="#F4FAFF" />
+  </g>
+  <g id="flow-784-391">
+    <line x1="784" y1="391" x2="848.0" y2="391.0" stroke="#F4FAFF" stroke-width="3" />
+    <polygon points="863,391 848.0,398.0 848.0,384.0" fill="#F4FAFF" />
+  </g>
+  <text x="782" y="337" font-size="32" fill="#FFDA67" font-weight="bold" text-anchor="start" data-pptx-width="74">Miss</text>
+  <text x="64" y="614" font-size="34" fill="#F4FAFF" font-weight="normal" text-anchor="start" data-pptx-width="859">A hit returns the cached value and avoids the storage read.</text>
+</svg>

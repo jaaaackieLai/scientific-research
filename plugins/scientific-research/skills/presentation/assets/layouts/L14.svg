@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="958">Replay the same trace for each configuration</text>
+  <g id="Prepare keys">
+    <rect x="64.0" y="306" width="328.0" height="85" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="228.0" y="359.5" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="187">Prepare keys</text>
+  </g>
+  <g id="Replay reads">
+    <rect x="476.0" y="306" width="328.0" height="85" fill="#B71032" rx="0" ry="0" />
+    <text x="640.0" y="359.5" font-size="32" fill="#FFFFFF" font-weight="bold" text-anchor="middle" data-pptx-width="187">Replay reads</text>
+  </g>
+  <g id="flow-396.0-348">
+    <line x1="396.0" y1="348" x2="455.0" y2="348.0" stroke="#15202B" stroke-width="3" />
+    <polygon points="470.0,348 455.0,355.0 455.0,341.0" fill="#15202B" />
+  </g>
+  <g id="Record latency">
+    <rect x="888.0" y="306" width="328.0" height="85" fill="#EDF0F2" rx="0" ry="0" />
+    <text x="1052.0" y="359.5" font-size="32" fill="#15202B" font-weight="bold" text-anchor="middle" data-pptx-width="213">Record latency</text>
+  </g>
+  <g id="flow-808.0-348">
+    <line x1="808.0" y1="348" x2="867.0" y2="348.0" stroke="#15202B" stroke-width="3" />
+    <polygon points="882.0,348 867.0,355.0 867.0,341.0" fill="#15202B" />
+  </g>
+  <text x="64" y="525" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="1087">Reset the cache before each cold run. For warm runs, apply the same warmup</text>
+  <text x="64" y="569" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="604">sequence before collecting measurements.</text>
+</svg>

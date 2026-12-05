@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="467">SYSTEMS ENGINEERING     /     ANALYTICAL EXAMPLE</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="167">Outline</text>
+  <text x="64" y="228" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="182">Read paths</text>
+  <text x="403" y="228" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="708">Trace a hit and a miss to see which work the cache</text>
+  <text x="403" y="272" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="150">can avoid.</text>
+  <line x1="64" y1="310" x2="1216" y2="310" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="373" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="235">Latency model</text>
+  <text x="403" y="373" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="766">Derive when a hit saves enough time to offset lookups.</text>
+  <line x1="64" y1="455" x2="1216" y2="455" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="518" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="141">Decision</text>
+  <text x="403" y="518" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="741">Identify the assumptions that must hold before using</text>
+  <text x="403" y="562" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="477">the model to guide a deployment.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="815">Locate the lookup interval in the trace</text>
+  <g id="Replace with Insert the trace viewer screenshot">
+    <rect x="64" y="193" width="766" height="408" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="64" y1="193" x2="96" y2="193" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="193" x2="64" y2="225" stroke="#B71032" stroke-width="3" />
+    <line x1="830" y1="193" x2="798" y2="193" stroke="#B71032" stroke-width="3" />
+    <line x1="830" y1="193" x2="830" y2="225" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="601" x2="96" y2="601" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="601" x2="64" y2="569" stroke="#B71032" stroke-width="3" />
+    <line x1="830" y1="601" x2="798" y2="601" stroke="#B71032" stroke-width="3" />
+    <line x1="830" y1="601" x2="830" y2="569" stroke="#B71032" stroke-width="3" />
+    <text x="447.0" y="409.0" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="501">Insert the trace viewer screenshot</text>
+  </g>
+  <text x="882" y="260" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="322">Mark the start and end</text>
+  <text x="882" y="302" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="200">of the lookup.</text>
+  <text x="882" y="420" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="276">Keep the time scale</text>
+  <text x="882" y="462" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="295">visible so the interval</text>
+  <text x="882" y="504" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="228">can be checked.</text>
+</svg>

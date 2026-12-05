@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1017">Three conditions limit the simple latency model</text>
+  <rect x="64" y="220" width="370" height="353" fill="#EDF0F2" rx="10" ry="10" />
+  <text x="90" y="302" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="143">Overlap</text>
+  <text x="90" y="387" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="268">Parallel lookup and</text>
+  <text x="90" y="429" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="313">storage access change</text>
+  <text x="90" y="471" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="318">the time on the critical</text>
+  <text x="90" y="513" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="81">path.</text>
+  <rect x="455" y="220" width="370" height="353" fill="#EDF0F2" rx="10" ry="10" />
+  <text x="481" y="302" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="174">Queueing</text>
+  <text x="481" y="387" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="301">Concurrent reads can</text>
+  <text x="481" y="429" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="287">change storage time</text>
+  <text x="481" y="471" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="267">as the request rate</text>
+  <text x="481" y="513" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="145">increases.</text>
+  <rect x="846" y="220" width="370" height="353" fill="#EDF0F2" rx="10" ry="10" />
+  <text x="872" y="302" font-size="39" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="234">Maintenance</text>
+  <text x="872" y="387" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="301">Eviction and refill add</text>
+  <text x="872" y="429" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="301">work that a read-only</text>
+  <text x="872" y="471" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="189">model omits.</text>
+</svg>

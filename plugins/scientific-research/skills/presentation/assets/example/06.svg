@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="467">SYSTEMS ENGINEERING     /     ANALYTICAL EXAMPLE</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="240">Conclusion</text>
+  <text x="64" y="228" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="141">Decision</text>
+  <text x="403" y="228" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="797">Caching lowers mean latency when the expected storage</text>
+  <text x="403" y="272" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="637">time saved per read exceeds the lookup time.</text>
+  <line x1="64" y1="310" x2="1216" y2="310" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="373" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="160">Boundary</text>
+  <text x="403" y="373" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="736">If a lookup takes as long as a storage read, even a hit</text>
+  <text x="403" y="417" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="587">cannot improve latency under this model.</text>
+  <line x1="64" y1="455" x2="1216" y2="455" stroke="#EDF0F2" stroke-width="2" />
+  <text x="64" y="518" font-size="36" fill="#B71032" font-weight="bold" text-anchor="start" data-pptx-width="169">Validation</text>
+  <text x="403" y="518" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="761">Measure lookup time, hit rate and storage time on the</text>
+  <text x="403" y="562" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="775">same workload. Check for overlap and queueing before</text>
+  <text x="403" y="606" font-size="33" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="340">applying the prediction.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Calibri" data-pptx-style="S01">
+  <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" rx="0" ry="0" />
+  <rect x="64" y="39" width="13" height="13" fill="#B71032" rx="0" ry="0" />
+  <text x="91" y="52" font-size="20" fill="#485664" font-weight="bold" text-anchor="start" data-pptx-role="metadata" data-pptx-width="140">READ LATENCY</text>
+  <text x="64" y="133" font-size="49" fill="#15202B" font-weight="bold" text-anchor="start" data-pptx-width="1076">Compare cold and warm runs under the same load</text>
+  <g id="Replace with Insert the cold run trace">
+    <rect x="64" y="186" width="556" height="321" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="64" y1="186" x2="96" y2="186" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="186" x2="64" y2="218" stroke="#B71032" stroke-width="3" />
+    <line x1="620" y1="186" x2="588" y2="186" stroke="#B71032" stroke-width="3" />
+    <line x1="620" y1="186" x2="620" y2="218" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="507" x2="96" y2="507" stroke="#B71032" stroke-width="3" />
+    <line x1="64" y1="507" x2="64" y2="475" stroke="#B71032" stroke-width="3" />
+    <line x1="620" y1="507" x2="588" y2="507" stroke="#B71032" stroke-width="3" />
+    <line x1="620" y1="507" x2="620" y2="475" stroke="#B71032" stroke-width="3" />
+    <text x="342.0" y="358.5" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="357">Insert the cold run trace</text>
+  </g>
+  <text x="64" y="575" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="373">Start with an empty cache.</text>
+  <g id="Replace with Insert the warm run trace">
+    <rect x="660" y="186" width="556" height="321" fill="#EDF0F2" rx="0" ry="0" />
+    <line x1="660" y1="186" x2="692" y2="186" stroke="#B71032" stroke-width="3" />
+    <line x1="660" y1="186" x2="660" y2="218" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="186" x2="1184" y2="186" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="186" x2="1216" y2="218" stroke="#B71032" stroke-width="3" />
+    <line x1="660" y1="507" x2="692" y2="507" stroke="#B71032" stroke-width="3" />
+    <line x1="660" y1="507" x2="660" y2="475" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="507" x2="1184" y2="507" stroke="#B71032" stroke-width="3" />
+    <line x1="1216" y1="507" x2="1216" y2="475" stroke="#B71032" stroke-width="3" />
+    <text x="938.0" y="358.5" font-size="34" fill="#485664" font-weight="normal" text-anchor="middle" data-pptx-width="379">Insert the warm run trace</text>
+  </g>
+  <text x="660" y="575" font-size="32" fill="#15202B" font-weight="normal" text-anchor="start" data-pptx-width="473">Replay the warmup before timing.</text>
+</svg>
