@@ -34,10 +34,10 @@ Source you provide (URL / skill name / folder path)
 future diagrams use verified tokens
 ```
 
-Gate-only choices use the same finish:
+Requests without a source use the same finish:
 
-- **(d) Manual:** accept the user's tokens, write them under a new `Custom tokens` section in `style-guide.md`, then offer to save a named profile.
-- **(e) Default:** proceed with the shipped skin. To persist that choice for this project, offer to write a `.diagram-design` marker containing exactly `profile: default`; write it only with explicit consent.
+- **Manual tokens:** accept the user's tokens, write them under a new `Custom tokens` section in `style-guide.md`, then offer to save a named profile.
+- **Default:** a request that names no style uses the shipped skin without asking (`SKILL.md` §0). Write a `.diagram-design` marker containing exactly `profile: default` only when the user asks to pin the default for this project.
 
 ---
 
@@ -197,7 +197,7 @@ Extract tokens from an installed Agent Skill that carries its own design system 
 
 > *"Onboard diagram-design from my `acme-design` skill"*
 
-Or the gate offers this as option (b) and the user names the skill.
+Or the user names the skill in a diagram request.
 
 ### Step 1 — locate the skill
 
@@ -306,7 +306,7 @@ Extract tokens from a local directory — a checked-out design system repo, a Fi
 
 > *"Onboard diagram-design from my design system at `~/projects/brand/design-tokens/`"*
 
-Or the gate offers this as option (c) and the user provides the path.
+Or the user gives the path in a diagram request.
 
 ### Step 1 — discover files
 
