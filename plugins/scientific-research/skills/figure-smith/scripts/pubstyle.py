@@ -30,10 +30,6 @@ GRAY = "#CFCECE"
 # Independent baselines: soft shades from the approved families, plus neutral gray.
 PASTELS = [GRAY, YELLOWS[-1], PURPLES[-1], GREENS[-1], BLUES[-1],
            YELLOWS[-2], PURPLES[-2], GREENS[-2], BLUES[-2], YELLOWS[-3]]
-# (fill, outline) pairs for area charts: lightest fill + darkest outline.
-AREA_BLUE = (BLUES[-1], BLUES[0])
-AREA_RED = (REDS[-1], OURS)
-AREA_GREEN = (GREENS[-1], GREENS[0])
 # Width of every data and reference line, plain or faded.
 LINEWIDTH = 3
 # Horizontal reference line, e.g. "SFT only" or "random policy".
@@ -74,7 +70,6 @@ def apply_style():
         "axes.spines.right": True,
         "lines.linewidth": LINEWIDTH,
         "lines.markersize": 10,
-        "hatch.linewidth": 1.5,
         "pdf.fonttype": 42,  # embed TrueType so PDF text stays selectable text
     })
 
@@ -123,27 +118,24 @@ def ranked(n, dark=BLUES[0], light=BLUES[-1]):
 
 
 def is_dark(color):
-    """True for fills that need white text or white hatches."""
+    """True for fills that need white text."""
     r, g, b = to_rgb(color)
     return 0.299 * r + 0.587 * g + 0.114 * b < 0.5
 
 
-def patches(colors, hatches=None, edgecolor=None):
-    """Legend handles for bars: colored (and optionally hatched) boxes."""
-    hatches = hatches or [""] * len(colors)
-    return [Patch(facecolor=c, edgecolor=edgecolor or c, hatch=h, linewidth=2 if edgecolor else 0)
-            for c, h in zip(colors, hatches)]
+def patches(colors):
+    """Legend handles for bars: one colored box per color."""
+    return [Patch(facecolor=c, edgecolor=c, linewidth=0) for c in colors]
 
 
-def legend_panel(ax, handles, labels, ncols=1, hatches=None, edgecolor=None):
+def legend_panel(ax, handles, labels, ncols=1):
     """Turn ``ax`` into a legend-only panel.
 
-    ``handles`` may be ready-made artists (lines or ``patches()`` output), or a list of
-    colors.  The color form keeps the concise API used by the approved output_unseen
-    programs and accepts optional hatches and patch outlines.
+    ``handles`` may be ready-made artists (lines, scatter points or ``patches()`` output),
+    or a list of colors, which become ``patches()``.
     """
     if handles and all(mpl.colors.is_color_like(item) for item in handles):
-        handles = patches(handles, hatches=hatches, edgecolor=edgecolor)
+        handles = patches(handles)
     ax.legend(handles, labels, loc="center", ncols=ncols)
     ax.set_axis_off()
 
