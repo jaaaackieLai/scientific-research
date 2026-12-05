@@ -19,7 +19,7 @@ Every axes is framed on all four sides (top and right spines stay on). The frame
 
 Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
 
-Regular line width is 5 pt and markers are 10 pt. Gradient lines from `fade_line()` stay at 4 pt with 16 pt markers; area chart outlines and reference dashed lines are 4 pt.
+Regular line width is 5 pt and markers are 10 pt. Gradient lines from `fade_line()` stay at 4 pt with 16 pt markers; area chart outlines and reference dashed lines are 4 pt. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
 ## Colors
 
@@ -46,6 +46,7 @@ Regular line width is 5 pt and markers are 10 pt. Gradient lines from `fade_line
   - The control or no-intervention condition is `GRAY` (outline: black at 30% opacity, as `REFERENCE`); every other condition gets its own family, so hues differ widely and conditions stay apart at a glance.
   - Comparable elements use the same shade level in every family: fills `family[2]`, outlines and lines `family[0]` (e.g. `YELLOWS[2]` with a `YELLOWS[0]` outline). With no proposed method in the paper, red is free to use: fill `REDS[0]`, outline `OURS`.
   - Define the mapping once (e.g. `CONDITION_COLORS` in `figures/src/colors.py`) and import it in every figure script, so a condition keeps its color across the whole paper.
+- Scatter markers have their own palette `SCATTER`, separate from the line and bar palettes above. Each entry is a (fill, edge) pair, in order: red (`#f07c7c`, `#79081c`), blue (`#46b1e1`, `#215f9a`), green (`#27e34f`, `#275317`), orange (`#fa843f`, `#d24e01`), purple (`#c194ea`, `#a315bb`), yellow (`#f2ef6c`, `#bca91e`). Use `ax.scatter(..., **scatter_kw(i))`: the fill is translucent (`SCATTER_ALPHA` 0.85), the edge is opaque, so overlapping groups stay visible. Two groups use red and blue; three add green. When the figure looks inside one distribution and splits it into two subgroups, the whole distribution is purple (`SCATTER[4]`) and the subgroups are red and blue (`SCATTER[0]`, `SCATTER[1]`): red plus blue makes purple, so the reader sees that the two parts add up to the whole. Lay it out as three panels side by side (`scatter_split.py`): all points in purple, then group 1 emphasized, then group 2 emphasized. In panels 2 and 3 the other group stays as context in its own color blended toward gray (`scatter_muted_kw()`, `MUTED_GRAY` 0.7), drawn under the emphasized group. With a proposed method, give it the red pair. The legend sits inside the axes, in a blank band at the top made with `pad_ylim()`. Lower the alpha for dense clouds; at alpha 1.0 the group drawn last hides the others.
 - Hatching and text on dark fills are white (`is_dark()`).
 - Heatmaps use `Reds` (positive values only) or `RdBu` (both positive and negative), with white lines between cells and a value in each cell; cells of a different nature (e.g. the diagonal of a confusion matrix) use `GRAY`.
 

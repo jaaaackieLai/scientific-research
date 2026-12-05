@@ -10,7 +10,7 @@ import math
 import matplotlib as mpl
 import numpy as np
 from matplotlib.collections import LineCollection
-from matplotlib.colors import LinearSegmentedColormap, to_hex, to_rgb
+from matplotlib.colors import LinearSegmentedColormap, to_hex, to_rgb, to_rgba
 from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter
 
@@ -40,6 +40,21 @@ LINEWIDTH = 3
 REFERENCE = {"color": "black", "alpha": 0.3, "linewidth": LINEWIDTH, "linestyle": "--", "zorder": 1}
 # Uncertainty band around a mean curve (+-1 std).
 BAND_ALPHA = 0.2
+# Scatter markers only, kept apart from the line palettes above: (fill, edge) pairs in the
+# order red, blue, green, orange, purple, yellow, so 2 groups get red and blue and 3 add green.
+# The fill is translucent so overlapping groups stay visible; the edge stays opaque.
+SCATTER = [
+    ("#f07c7c", "#79081c"),
+    ("#46b1e1", "#215f9a"),
+    ("#27e34f", "#275317"),
+    ("#fa843f", "#d24e01"),
+    ("#c194ea", "#a315bb"),
+    ("#f2ef6c", "#bca91e"),
+]
+SCATTER_ALPHA = 0.85
+SCATTER_SIZE = 120  # marker area in pt^2
+SCATTER_EDGE = 1.5  # edge width in pt
+MUTED_GRAY = 0.7  # share of GRAY in a muted group's fill and edge; the rest is its own color
 
 
 def apply_style():
@@ -149,6 +164,26 @@ def tight_ylim(ax, values, errs=None, pad=0.25):
     lo, hi = (values - errs).min(), (values + errs).max()
     span = hi - lo
     ax.set_ylim(max(0.0, lo - pad * span) if lo >= 0 else lo - pad * span, hi + pad * span)
+
+
+def scatter_kw(i, alpha=SCATTER_ALPHA):
+    """Keyword arguments for ``ax.scatter``: SCATTER[i] fill at ``alpha``, opaque edge."""
+    fill, edge = SCATTER[i]
+    return {"facecolors": to_rgba(fill, alpha), "edgecolors": edge,
+            "linewidths": SCATTER_EDGE, "s": SCATTER_SIZE}
+
+
+def scatter_muted_kw(i, alpha=SCATTER_ALPHA, gray=MUTED_GRAY):
+    """Like ``scatter_kw`` but SCATTER[i] blended toward GRAY: a group kept as context
+    while another group is emphasized. It still hints at its own hue."""
+    gray_rgb = np.array(to_rgb(GRAY))
+
+    def blend(color):
+        return tuple((1 - gray) * np.array(to_rgb(color)) + gray * gray_rgb)
+
+    fill, edge = SCATTER[i]
+    return {"facecolors": (*blend(fill), alpha), "edgecolors": blend(edge),
+            "linewidths": SCATTER_EDGE, "s": SCATTER_SIZE}
 
 
 def line_zorder(color):

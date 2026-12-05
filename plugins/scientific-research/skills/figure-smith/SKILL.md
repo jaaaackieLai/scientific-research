@@ -29,10 +29,12 @@ Every file in `examples/` runs as is, with demo data written at the top of the f
 | Multi-metric comparison plus ablation | `bar_metrics.py` |
 | Cumulative quantities over time and key events (area chart by default; set `AREA = False` when crossings are dense enough to hide data) | `area_trend.py` |
 | Sensitivity to hyperparameters or training data size | `line_sensitivity.py` |
+| Several groups of points in one 2-D space, overlapping (embeddings, per-sample scores) | `scatter_overlap.py` |
+| What happens inside one distribution: the whole, then each of its two subgroups emphasized | `scatter_split.py` |
 
 When there is no matching template (e.g. heatmaps, training curves, class distributions), adapt the closest template following `style.md`.
 
-All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked()`, `sci_label()`, `axis_labels()`, `set_sci_axis()`, `patches()`, `legend_panel()`, `label_bars()`, `tight_ylim()`, `line_zorder()`, `fade_line()`, `pad_ylim()`, `is_dark()`, `save()`).
+All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked()`, `sci_label()`, `axis_labels()`, `set_sci_axis()`, `patches()`, `legend_panel()`, `label_bars()`, `tight_ylim()`, `line_zorder()`, `fade_line()`, `scatter_kw()`, `scatter_muted_kw()`, `pad_ylim()`, `is_dark()`, `save()`).
 
 ## Files to read
 
