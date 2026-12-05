@@ -1,6 +1,6 @@
 ---
 name: figure-smith
-description: Use when the user wants to make or modify data figures for papers or slides with matplotlib (method comparisons, per-category performance, ablations, sensitivity to hyperparameters or data size, trends over time, multi-panel figures), or asks you to check existing figures and plotting code. Trigger phrases such as "make a plot for me", "make a comparison figure", "how can I improve this figure", "this figure doesn't look professional". Not for interactive or web charts (Plotly, Altair, Bokeh), and not for schematic diagrams such as architecture or flow diagrams.
+description: Use when the user wants to make or modify data figures for papers or slides with matplotlib (bar charts for method comparisons, per-category performance and ablations; line charts for sensitivity to a hyperparameter or data size; heatmaps for a grid of two hyperparameters; scatter plots for overlapping groups or one distribution split into subgroups; multi-panel figures), or asks you to check existing figures and plotting code. Trigger phrases such as "make a plot for me", "make a comparison figure", "how can I improve this figure", "this figure doesn't look professional". Not for interactive or web charts (Plotly, Altair, Bokeh), and not for schematic diagrams such as architecture or flow diagrams.
 ---
 
 # figure-smith
