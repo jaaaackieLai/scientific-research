@@ -14,21 +14,14 @@ Forty-five visual types. Semantic patterns describe behavior; type references de
 
 ---
 
-## 0. First-time setup — style guide gate
+## 0. Style resolution
 
-**Before generating your first diagram in a new project, verify the style guide has been customized.**
+**Never block a diagram request on a style question.** Resolve the style guide in this order:
 
-Do not silently ship default-skinned diagrams into a branded project.
-
-First resolve any project `.diagram-design` marker per [`references/profiles.md`](references/profiles.md); a successfully resolved marker selects its profile and bypasses this gate. That reference owns failures, the protected default, and save behavior.
-
-Open [`references/style-guide.md`](references/style-guide.md) and check the default tokens. If they are still the shipped defaults (paper `#f5f5f5`, ink `#2d3142`, accent `#bf4520`), **pause and ask the user**:
-
-> *"This is your first diagram in this project and the style guide is still default. Customize now? Options: (a) website URL, (b) installed skill, (c) local folder/design-system, (d) paste tokens, (e) keep default, (f) load saved profile."*
-
-Then branch per the matching section of [`references/onboarding.md`](references/onboarding.md); for **(f)** follow [`references/profiles.md`](references/profiles.md).
-
-**Once the style guide has been customized** (or the user explicitly chose default), skip this gate on later runs. A leading profile header names the copied-in active profile. Without a header, any semantic-role value or typography family differing from shipped defaults means **custom-unsaved**: skip the gate and offer to save it as a profile. All-default tokens with no marker/header trigger the gate. After onboarding, offer to save as a named client profile per `references/profiles.md`.
+1. **Explicit request.** If the user asks for a brand, website URL, installed skill, local folder or design system, or pastes tokens, follow the matching section of [`references/onboarding.md`](references/onboarding.md). If they name a saved profile, follow [`references/profiles.md`](references/profiles.md). An explicit request overrides everything below. After onboarding, offer to save a named client profile.
+2. **Project marker.** Resolve any project `.diagram-design` marker per [`references/profiles.md`](references/profiles.md). A valid marker selects its profile. That reference owns marker failures: a missing profile still stops and asks, and a malformed marker is ignored with a one-line warning.
+3. **Working copy.** Read [`references/style-guide.md`](references/style-guide.md). A leading profile header names the copied-in active profile. Without a header, any semantic-role value or typography family differing from shipped defaults means **custom-unsaved**: use it and offer to save it as a profile.
+4. **Shipped default.** Otherwise the tokens are the shipped defaults (paper `#f5f5f5`, ink `#2d3142`, accent `#bf4520`). Generate with them immediately, without asking. In the progress update or final response, state in one line that the default style was used and that a brand or saved profile can be applied on request.
 
 ---
 
