@@ -5,19 +5,28 @@ description: Use when the user wants to make, modify, or review matplotlib data 
 
 # figure-smith
 
-One figure supports only one claim. First write down the conclusion the reader should draw from it, then choose a template.
+One figure supports only one claim. First write down the conclusion the reader should draw from it, then choose what to start from.
+
+
+## Follow the project's figures/AGENTS.md
+
+All figures in one project share one style. The project's `figures/AGENTS.md` records how its figures are drawn; read it first, whether plotting or reviewing.
+
+- It exists: follow it. Its conventions (colors, method roles, legend placement, layout, y axis) override the defaults in `style.md` and the templates; the data rules in `checklist.md` still apply. Start from the closest script the project already has in `figures/src/`, not from `examples/`; take a template only for a figure type the project has not drawn yet, and restyle it to the recorded conventions.
+- It does not exist: create it from `references/figures-agents.md` in the same change as the first figure. If `figures/src/` already holds plotting scripts, fill it from them before plotting, recording the colors, method roles, and layout they already use.
+- Every new figure, and every new decision (a new method and its color, a new figure type, a changed convention), goes into it in the same change as the figure. When a convention changes, list the figures still drawn the old way when delivering.
 
 
 ## Confirm before starting
 
-If anything is missing, ask first; when there is no one to ask, decide yourself and list what you decided when delivering:
+If anything is missing and `figures/AGENTS.md` does not already answer it, ask first; when there is no one to ask, decide yourself and list what you decided when delivering:
 - Which claim this figure supports
 - Whether there are standard deviations from multiple runs; whether each metric is higher-is-better or lower-is-better
 - Which is the proposed method, and which baseline methods belong to the same family; if there is no proposed method, which conditions the figures compare and which one is the control
 
 ## Templates
 
-Every file in `examples/` runs as is, with demo data written at the top of the file. Copy the closest template into the user's folder and then modify it:
+Every file in `examples/` runs as is, with demo data written at the top of the file. Copy the starting point chosen above (a script from the project, or the closest template) and then modify it:
 - Read data from the raw files; do not copy values by hand
 - Put plotting code in the project's `figures/src/` and output figures in `figures/` (e.g. `figures/src/bar_grid.py` produces `figures/bar_grid.pdf` for the paper and `figures/bar_grid.png` to preview)
 - Change `SCRIPTS` at the top of the file to the absolute path of this skill's `scripts/`; derive the path for `save()` from the script's own location (`Path(__file__).resolve().parent.parent / "name"`), without depending on the working directory at run time
@@ -31,7 +40,7 @@ Every file in `examples/` runs as is, with demo data written at the top of the f
 | Several groups of points in one 2-D space, overlapping (embeddings, per-sample scores) | `scatter_overlap.py` |
 | What happens inside one distribution: the whole, then each of its two subgroups emphasized | `scatter_split.py` |
 
-When there is no matching template (e.g. confusion matrices, training curves, class distributions), adapt the closest template following `style.md`.
+When there is no matching template (e.g. confusion matrices, training curves, class distributions), adapt the closest template following `style.md` and the project's `figures/AGENTS.md`.
 
 All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked()`, `sci_label()`, `axis_labels()`, `set_sci_axis()`, `patches()`, `legend_panel()`, `label_bars()`, `tight_ylim()`, `line_zorder()`, `fade_line()`, `scatter_kw()`, `scatter_muted_kw()`, `pad_ylim()`, `is_dark()`, `save()`).
 
@@ -40,6 +49,7 @@ All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked
 | Situation | Read |
 |---|---|
 | Every time you plot or review | `references/style.md` |
+| Creating the project's `figures/AGENTS.md` | `references/figures-agents.md` |
 | Before delivering, or when reviewing someone else's figure | `references/checklist.md` |
 
 ## Attribution

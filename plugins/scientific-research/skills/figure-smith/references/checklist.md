@@ -14,7 +14,7 @@ Confirm item by item before delivering a figure you made; when reviewing the use
 - The legend does not cover data, and labels do not overlap
 - Subplots meant for comparing trends use the same y range; when the y axis does not start at 0, note it in the suggested caption
 - What error bars and error bands represent (standard deviation, 95% confidence interval, number of runs) is explained at least in the legend area or the suggested caption
-- Color mapping is consistent with other figures in the same paper
+- Colors, method roles, and layout follow the project's `figures/AGENTS.md`, so the figure matches the others in the same paper; the figure and any new decision are recorded there
 - Heatmaps: every cell shows its value; neighboring values are distinguishable by shade; the best cell is bold and framed in red inside its own area, without reaching into the white gap
 - Scatter plots: markers use the `SCATTER` palette, not the line colors; fills are translucent and edges opaque, so overlapping groups stay visible; the legend sits inside the axes without covering points
 - After plotting, actually open the output PNG and look at it once
