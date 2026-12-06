@@ -1,5 +1,7 @@
 # Axonometric plan
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** one floor or one site seen from above at an angle, with what stands on it. An office floor with its rooms and furniture, a campus with its buildings and roads, a warehouse with its zones, a store layout. Use it when the reader needs to see rooms or buildings in relation to each other and how they are used, in a single view.
 
 **Not this type:**
@@ -34,7 +36,7 @@ Every element is a rounded prism standing on the plate: `r = 0` for walls, furni
 
 ### Tags
 
-- Rooms and buildings are named by a horizontal tag: the name in the `node-name` role, 600, 12px, above a sublabel in the `sublabel` role at 8px, on an opaque `paper` backing with a `rule` hairline, 32px tall, width rounded up to a multiple of 4.
+- Rooms and buildings are named by a horizontal tag: the name in the `node-name` role, 600, 24pt, above a sublabel in the `sublabel` role at 20pt, on an opaque `paper` backing with a `rule` hairline, 32px tall, width rounded up to a multiple of 4.
 - A room's tag sits on open floor inside the room. A building's tag sits on its roof. Tags paint after every box so walls never cut them.
 - Tags never overlap each other. Move a tag to open floor before you shorten its name.
 - One or two words per name. No leader lines and no numbered key.

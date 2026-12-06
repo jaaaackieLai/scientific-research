@@ -1,5 +1,7 @@
 # Service Blueprint
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** showing how a service actually runs across a few stages — what the customer does, what they can see, and what stays hidden. The **line of visibility** is the load-bearing element: customer and frontstage actions sit above it, backstage and support sit below it, on one shared stage grid. Use it when the reader needs to see that a failure is a billing job, a queue, or a fraud check even though the customer row still looks like a simple retry.
 
 **Not this type:**
@@ -16,7 +18,7 @@
 
 - **Orientation:** stages as equal columns (left → right in narrative order), layers as labeled rows (top → bottom). No connector arrows in this version — that is swimlane territory.
 - **ViewBox:** `0 0 1280 720` for the minimal examples. Full editorial keeps the same SVG and adds cards.
-- **Left margin:** 96px for layer labels. Geist Mono 8px, uppercase, horizontal, `text-anchor="end"` at x=88. **Never** `writing-mode: vertical`.
+- **Left margin:** 96px for layer labels. Geist Mono 24pt, uppercase, horizontal, `text-anchor="end"` at x=88. **Never** `writing-mode: vertical`.
 - **Stage grid:** 4–6 columns. The worked example is 5 × 208px with 16px gutters (`col_x = 96 + i·224`). Each header carries `data-stage` on a rect at the column origin; every cell in that column uses the same `x`.
 - **Layer order, top to bottom:**
   1. Physical evidence (optional) — 48px
@@ -28,7 +30,7 @@
   7. Line of internal interaction (hairline)
   8. Support processes (optional) — 48px
 - **Hairlines:** 8px band including stroke. Interaction and internal-interaction are 1px `rule` (`data-role="interaction"` / `data-role="internal-interaction"`). Visibility is 2px `ink` at 0.55 opacity (`data-role="visibility"`), which must clear 3:1 on paper — 0.45 fails that bar on light paper, so do not go thinner.
-- **Cells:** one action per stage per layer. Geist 12px, one line, centered on the column. A second muted mono line is allowed for a system or wait (`dunning-job · 4h`). Empty required cells are allowed only with an explicit `—` or `Not applicable` as `data-name` and as the printed text.
+- **Cells:** one action per stage per layer. Geist 24pt, one line, centered on the column. A second muted mono line is allowed for a system or wait (`dunning-job · 4h`). Empty required cells are allowed only with an explicit `—` or `Not applicable` as `data-name` and as the printed text.
 - **Fills:** customer and frontstage are paper/white with `ink` stroke. Backstage and support take a light `ink` tint so the below-the-line band reads as hidden work, not another onstage row.
 - **Focal cell (≤1, optional):** the failure, wait, or handoff the figure exists to show — usually on or below the visibility line. Accent fill `rgba(191,69,32,0.12)` (dark: `rgba(240,138,89,0.18)`), accent stroke, `data-focal="true"`.
 - **Legend:** horizontal strip after a hairline rule, three keys in this order — visibility line, backstage layer, focal cell.
@@ -52,13 +54,13 @@ No `transform`, geometry `style`, or `<style>` rules that move marks.
 ```svg
 <!-- Stage header at column origin x=96; cells in this column reuse that x -->
 <rect x="96" y="24" width="208" height="48" fill="none" data-stage="sign-up"/>
-<text x="200" y="60" fill="#2d3142" font-size="12" font-weight="600"
+<text x="200" y="60" fill="#2d3142" font-size="24pt" font-weight="600"
       font-family="'Geist', sans-serif" text-anchor="middle">Sign up</text>
 
 <g data-layer="customer">
-  <rect x="544" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142"
+  <rect x="460" y="128" width="376" height="64" rx="4" fill="#ffffff" stroke="#2d3142"
         stroke-width="1" data-stage="hit-limit" data-name="Retry payment"/>
-  <text x="648" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif"
+  <text x="648" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif"
         text-anchor="middle">Retry payment</text>
 </g>
 
@@ -67,12 +69,12 @@ No `transform`, geometry `style`, or `<style>` rules that move marks.
       data-role="visibility"/>
 
 <g data-layer="backstage">
-  <rect x="544" y="272" width="208" height="64" rx="4" fill="rgba(191,69,32,0.12)"
+  <rect x="460" y="272" width="376" height="112" rx="4" fill="rgba(191,69,32,0.12)"
         stroke="#bf4520" stroke-width="1" data-stage="hit-limit"
         data-name="dunning-job timeout" data-focal="true"/>
-  <text x="648" y="300" fill="#bf4520" font-size="12" font-weight="600"
+  <text x="648" y="318" fill="#bf4520" font-size="24pt" font-weight="600"
         font-family="'Geist', sans-serif" text-anchor="middle">dunning-job timeout</text>
-  <text x="648" y="318" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace"
+  <text x="648" y="362" fill="#4f5d75" data-reading-role="note" font-size="20pt" font-family="'Geist Mono', monospace"
         text-anchor="middle">dunning-job · 4h</text>
 </g>
 ```

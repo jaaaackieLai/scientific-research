@@ -1,5 +1,7 @@
 # Sequence
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** request/response flows, protocol exchanges, multi-actor interactions over time, API call traces, incident reconstructions, auth/token refresh paths with branching.
 
 ## Layout conventions
@@ -46,7 +48,7 @@ Use a rectangular **frame** that spans only the lifelines participating in the b
 <!-- Operator tab -->
 <rect x="X" y="Y" width="40" height="16" rx="2"
       fill="{paper}" stroke="{ink @ 0.22}" stroke-width="1"/>
-<text x="X+20" y="Y+12" fill="{muted}" font-size="8"
+<text x="X+20" y="Y+12" fill="{muted}" font-size="24pt"
       font-family="{eyebrow}" text-anchor="middle"
       letter-spacing="0.12em">ALT</text>
 ```
@@ -57,7 +59,7 @@ Dark mode: the roles invert with the skin, so only the frame fill changes, to `i
 
 | Operator | Regions | Divider | Guard label |
 |---|---|---|---|
-| `opt` | 1 | none | `[if condition]` under the tab (`arrow-label` role, 8px) |
+| `opt` | 1 | none | `[if condition]` under the tab (`arrow-label` role, 24pt) |
 | `alt` | **2 max** | dashed horizontal hairline across the frame | `[guard]` on region 1; `[else]` (or a second guard) on region 2 |
 | `loop` | 1 | none | `[for each item]` or `[retry ≤ 3]` under the tab |
 
@@ -65,7 +67,7 @@ Dark mode: the roles invert with the skin, so only the frame fill changes, to `i
 
 ```svg
 <!-- Guard: left-aligned inside the frame, mono -->
-<text x="X+12" y="GUARD_Y" fill="{muted}" font-size="8"
+<text x="X+12" y="GUARD_Y" fill="{muted}" font-size="24pt"
       font-family="{arrow-label}" letter-spacing="0.04em">[token valid]</text>
 
 <!-- alt region divider -->

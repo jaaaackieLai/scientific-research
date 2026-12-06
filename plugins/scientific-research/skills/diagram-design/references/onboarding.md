@@ -1,5 +1,7 @@
 # Onboarding — generate your skin from a design source
 
+Preserve the [SVG reading sizes](output-spec.md#svg-reading-sizes) when applying a skin or loading a saved profile. Older profile sizes do not override them.
+
 **Goal:** point the skill at a design source — a website, an installed skill, or a local folder — and have it extract the palette + typography, then rewrite `style-guide.md` so every future diagram inherits that skin.
 
 Takes about 60 seconds.

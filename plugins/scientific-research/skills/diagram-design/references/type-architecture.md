@@ -1,5 +1,7 @@
 # Architecture
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** system overviews, data-flow diagrams, integration maps, infra topology.
 
 ## Layout conventions
@@ -59,12 +61,12 @@ Group 2+ nodes that serve the same tier or trust boundary with a zone rect — d
 <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8"
       fill="{ink @ 0.02}" stroke="{ink @ 0.10}" stroke-width="0.8"/>
 <rect x="{label_x}" y="{y+4}" width="{label_w}" height="12" rx="2" fill="{paper}"/>
-<text x="{label_cx}" y="{y+13}" fill="{soft}" font-size="7"
+<text x="{label_cx}" y="{y+13}" fill="{soft}" font-size="24pt"
       font-family="{eyebrow}" text-anchor="middle" letter-spacing="0.14em">LAYER</text>
 ```
 
 Rules:
-- Leave 12–16px above the first enclosed node — the eyebrow label sits in this margin.
+- Reserve the measured height of the group label plus padding above the first enclosed node.
 - Zone fill: `ink @ 0.02` (2% ink wash). Any stronger competes with node fills.
 - **Zone label: `soft`, never ink at an opacity.** A zone eyebrow is a boundary label, and `soft` is the boundary-label role in [`style-guide.md`](style-guide.md). An opacity such as `ink @ 0.40` composites differently on every `paper`; on a light warm paper it falls near 2.2:1, unreadable at 7px. The role carries its own contrast contract under any skin.
 - Max 3 **flat** zones per diagram. More and it reads like a swimlane (use that type instead). Nested administrative and traffic scopes under **Containment** below are not this cap — they nest, so the cap is sibling traffic scopes at one level.

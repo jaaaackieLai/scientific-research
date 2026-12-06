@@ -82,19 +82,20 @@ These six rules are **non-negotiable**. Run the pre-output checklist (SKILL.md �
 ## Node box — full pattern
 
 ```svg
+<!-- Example box: W=288, H=144, CX=X+144. Measure actual labels before placement. -->
 <!-- 1. Opaque paper mask — prevents arrows bleeding through transparent fills -->
 <rect x="X" y="Y" width="W" height="H" rx="6" fill="{paper}"/>
 <!-- 2. Styled box -->
 <rect x="X" y="Y" width="W" height="H" rx="6" fill="FILL" stroke="STROKE" stroke-width="1"/>
 <!-- 3. Rectangular type tag (rx=2, NOT a pill) -->
-<rect x="X+8" y="Y+6" width="28" height="12" rx="2" fill="transparent" stroke="STROKE@0.40" stroke-width="0.8"/>
-<text x="X+22" y="Y+15" fill="STROKE@0.8" font-size="7" font-family="{eyebrow}"
+<rect x="X+8" y="Y+6" width="76" height="36" rx="2" fill="transparent" stroke="STROKE@0.40" stroke-width="0.8"/>
+<text x="X+46" y="Y+34" fill="STROKE@0.8" data-reading-role="note" font-size="20pt" font-family="{eyebrow}"
       text-anchor="middle" letter-spacing="0.08em">API</text>
 <!-- 4. Node name (node-name role, sans: human-readable) -->
-<text x="CX" y="CY+2" fill="{ink}" font-size="12" font-weight="600"
+<text x="CX" y="Y+84" fill="{ink}" data-reading-role="main" font-size="24pt" font-weight="600"
       font-family="{node-name}" text-anchor="middle">Node Name</text>
 <!-- 5. Technical sublabel (sublabel role, mono) -->
-<text x="CX" y="CY+18" fill="{muted}" font-size="9"
+<text x="CX" y="Y+124" fill="{muted}" data-reading-role="note" font-size="20pt"
       font-family="{sublabel}" text-anchor="middle">tech:port</text>
 ```
 
@@ -103,9 +104,9 @@ These six rules are **non-negotiable**. Run the pre-output checklist (SKILL.md �
 Every arrow label needs an opaque rect behind it. Without one it bleeds through the line. **And the label must sit with a visible gap above the connector — never on top of it.**
 
 ```svg
-<!-- Mask sits 14px above the arrow (8px text height + 6px gap). Stroke is at ARROW_Y. -->
-<rect x="MID_X-18" y="ARROW_Y-20" width="36" height="12" rx="2" fill="{paper}"/>
-<text x="MID_X" y="ARROW_Y-11" fill="{soft}" font-size="8"
+<!-- Mask clears the connector by 8px. Stroke is at ARROW_Y. -->
+<rect x="MID_X-64" y="ARROW_Y-56" width="128" height="48" rx="2" fill="{paper}"/>
+<text x="MID_X" y="ARROW_Y-21" fill="{soft}" data-reading-role="main" font-size="24pt"
       font-family="{arrow-label}" text-anchor="middle" letter-spacing="0.06em">WRITE</text>
 ```
 
@@ -125,12 +126,12 @@ Rules:
 ```svg
 <line x1="30" y1="LEGEND_Y-8" x2="VIEWBOX_W-30" y2="LEGEND_Y-8"
       stroke="{ink @ 0.10}" stroke-width="0.8"/>
-<text x="30" y="LEGEND_Y+8" fill="{muted}" font-size="8" font-family="{eyebrow}"
+<text x="30" y="LEGEND_Y+32" fill="{muted}" data-reading-role="legend" font-size="24pt" font-family="{eyebrow}"
       letter-spacing="0.14em">LEGEND</text>
-<!-- Items — horizontal row, ~160px apart -->
+<!-- Set each key to data-reading-role="legend" and font-size="24pt". Measure the swatch, gap and label before placing the next key. -->
 ```
 
-Expand SVG `viewBox` height by ~60px.
+Wrap keys onto additional rows as needed. Expand the SVG `viewBox` to fit the measured rows plus padding.
 
 ## Accessible SVG contract
 

@@ -1,5 +1,7 @@
 # UML Class Diagram
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** the static structure of an object model — classes, what they own, what they inherit, and what they merely depend on. The distinguishing content is the **operations compartment** and the **typed relationship vocabulary** (the arrowheads carry meaning). ER cannot express either — use this type only when operations or the inheritance/composition vocabulary are the point of the diagram, and `type-er.md` when the story is entities and cardinality.
 
 **Other UML diagrams — route elsewhere.** UML is a family; only the class diagram gets its own grammar here:
@@ -16,9 +18,9 @@
 ## Layout conventions
 
 - Each class is a **single box** (`rx=6`), divided by full-width hairlines into up to three compartments. Compartment heights follow content — never pad to a uniform height.
-  1. **Name** — class name in the `node-name` role, 12px, weight 600, **centered**. An interface carries an `eyebrow`-role 8px `«interface»` stereotype line above the name. An abstract class sets the name in *italic*.
-  2. **Attributes** — one line each, `sublabel` role 9px, left-aligned: `+ name: Type`. Visibility markers: `+` public, `-` private, `#` protected.
-  3. **Operations** — one line each, `sublabel` role 9px, left-aligned: `+ method(arg): Return`.
+  1. **Name** — class name in the `node-name` role, 24pt, weight 600, **centered**. An interface carries an `eyebrow`-role 20pt `«interface»` stereotype line above the name. An abstract class sets the name in *italic*.
+  2. **Attributes** — one line each, `sublabel` role 20pt, left-aligned: `+ name: Type`. Visibility markers: `+` public, `-` private, `#` protected.
+  3. **Operations** — one line each, `sublabel` role 20pt, left-aligned: `+ method(arg): Return`.
   Omit a compartment entirely when a class has no members in it (an interface with no attributes skips that compartment).
 - Attribute/operation lines are a single combined string, not the two-column field/type layout ER uses — that visual distinction keeps the two types from reading the same.
 - Coral (accent) is reserved for the class being implemented or extended (the focal type) — accent-tint fill, accent stroke. Its inbound inheritance/realization edges count as **one** additional accent element (treated as a group), for 2 accent elements total per diagram.
@@ -36,7 +38,7 @@ Define every marker used in `<defs>` and show all six in the legend, even the on
 | Association | solid | plain open arrowhead, multiplicity at BOTH ends |
 | Dependency (uses) | dashed `4,3` | plain open arrowhead |
 
-Multiplicities (`1`, `0..*`, `1..*`) sit in the `arrow-label` role at 8px, 10–12px off the box edge, on an opaque mask over the line — same convention as ER cardinality labels.
+Multiplicities (`1`, `0..*`, `1..*`) sit in the `arrow-label` role at 24pt, 10–12px off the box edge, on an opaque mask over the line — same convention as ER cardinality labels.
 
 ## Connector rules
 

@@ -1,5 +1,7 @@
 # Process
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** sequential business processes with multiple actors/divisions where the reader needs to see *who* does *what*, *what data* enters and leaves each step, and *which tools* are used — not just the step order. Covers responsibility audits, data-quality gate reviews, cross-divisional handoff maps, and end-to-end workflow documentation.
 
 Prefer swimlane (simpler) when the data types and tools don't matter. Prefer process when each step's input/output payload and responsible team must be legible at a glance. Prefer **Service blueprint** (`type-service-blueprint.md`) when the claim is onstage vs offstage across stages — a line of visibility, not sequential handoffs.
@@ -127,7 +129,7 @@ label_anchor     = (step_cx(j), 32)              # 8-px gap below chip
 
 **Label** (the uppercase mono text below the chip):
 - Renders `steps[j].label` (uppercased), anchored at `label_anchor`.
-- Font: the `eyebrow` role's mono family at 6 px, weight 500, `letter-spacing="0.12em"`, `text-anchor="middle"`.
+- Font: the `eyebrow` role's mono family at 24pt, weight 500, `letter-spacing="0.12em"`, `text-anchor="middle"`.
 - Default fill: `muted`.
 - Focal fill: `accent`.
 - Per-step `color` override: fill = `C` (matches the chip number color).
@@ -135,24 +137,23 @@ label_anchor     = (step_cx(j), 32)              # 8-px gap below chip
 
 ### 2.3 Lane labels
 
-One or two-line mono label, all uppercase, letter-spacing 0.08em, font-size 8, fill muted. Centered at `(lane_label_x, lane_y_mid(k))`:
+One or two-line mono label, all uppercase, letter-spacing 0.08em, font-size 24pt, fill muted. Centered at `(lane_label_x, lane_y_mid(k))`:
 - Single-line: anchored at `(lane_label_x, lane_y_mid(k) + 4)`
-- Two-line: lines at `(lane_label_x, lane_y_mid(k) - 4)` and `(lane_label_x, lane_y_mid(k) + 4)`
+- Two-line: lines at `(lane_label_x, lane_y_mid(k) - 20)` and `(lane_label_x, lane_y_mid(k) + 20)`
 
 Per-lane `color` override (§4): replaces the label fill with `C` and the lane stripe tint with `rgba(C, 0.04)`.
 
-### 2.4 Node content layout (inside the 100×64 rect)
+### 2.4 Node content layout
 
-```
-role_chip          rect 14×10 at (node_x+4, node_y+4),  rx=2
-role_chip_text     centered at (node_x+11, node_y+12), font-size=6, weight=600
-                                                                # text = lanes[k].key (3-letter lane code)
-title              centered at (step_cx(j), node_y+26),  font-size=9 sans semibold
-in→out             centered at (step_cx(j), node_y+40),  font-size=6.5 mono muted
-tool               centered at (step_cx(j), node_y+52),  font-size=6.5 mono soft
-data chip IN       rect 16×8 at (node_x+4,   node_y+54), rx=2      # payload entering
-data chip OUT      rect 16×8 at (node_x+80,  node_y+54), rx=2      # payload leaving
-```
+Measure the title at 24pt and the secondary lines at 20pt. Set `node_w` to fit the widest line plus left and right padding. Set `node_h` to fit the following rows with at least 8px between their measured bounds. Recalculate the lane height, column pitch and connector endpoints with these dimensions.
+
+| Row | Contents |
+|---|---|
+| Role tag | Size the tag to the lane key at 20pt plus padding. |
+| Title | Center the 24pt node name. |
+| Detail | Center the secondary line at 20pt. |
+| Tool | Center the tool name at 20pt. |
+| Data chips | Align the input chip left and the output chip right. Size each chip to its contents. |
 
 **Role chip text rule:** the badge inside each node renders `lanes[k].key` where `k` is the node's lane index — **not** the step number (the step number already lives in the column header chip at the top, §2.2). Showing the lane key as the node badge gives each node a self-contained "who" identifier that survives when a single node is excerpted out of context. Mirrors the same rule in `type-data-flow.md` §2.4.
 
@@ -213,7 +214,7 @@ Resolve `{ink @ 0.10}`, `{muted}`, and `{accent}` against the active skin in [`s
 
 - **Z-order:** all `<path>` and `<line>` connectors emitted **before** any node `<rect>`.
 - **Markers:** exactly one `marker-end` per path. Never `marker-start`.
-- **Labels:** all process arrows are unlabelled by default. The step number + the actor lane carry the semantic; a label on every arrow is noise. Only label an arrow if it represents a non-step concept (re-test loop, escalation) — then use a paper-masked rect behind 6.5-px mono text.
+- **Labels:** all process arrows are unlabelled by default. The step number + the actor lane carry the semantic; a label on every arrow is noise. Only label an arrow if it represents a non-step concept (re-test loop, escalation) — then use a paper-masked rect behind 24pt mono text.
 
 ### 3.2 Crossings
 
@@ -338,7 +339,7 @@ Same catalog as `type-data-flow.md` §8.
 | `WB` | `#6e6479` slate | `#8d8298` | Web / press / public release |
 | N/A | omit chip entirely | — | Unknown or not applicable |
 
-Text inside chip: white, font-size 5, weight 700, mono.
+Text inside chip: white, font-size 20pt, weight 700, mono.
 
 Data-type chip colors are a **separate semantic axis** from the per-node color override (§4). Chip colors describe *payload format*; node color describes *concern type*. A node can have both an `out: TB` mustard chip and a rust-red border simultaneously.
 

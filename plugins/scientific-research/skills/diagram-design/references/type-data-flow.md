@@ -1,5 +1,7 @@
 # Data Flow
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** visualising how data moves through a pipeline *across organisational roles* — who initiates, who processes, who publishes, and who consumes. The canonical use case is a multi-role data platform (Admin → Engineers → Scientists → Consumers) with 4–6 process steps. Use when the reader needs to understand **who does what at each stage**, not just the technical components.
 
 Prefer standard **Swimlane** for cross-functional business processes (HR approvals, support tickets). Use **Data flow** when the subject is a data pipeline with typed payloads (raw files, tables, reports) and role-scoped access boundaries.
@@ -139,22 +141,22 @@ Per-step `color` override (§4): replaces the fill with `rgba(C, 0.20)` and the 
 ### 2.3 Lane labels
 
 Two-line `eyebrow` role label, both lines uppercase, fill muted:
-- Line 1 at `(lane_label_x, lane_y_mid(k) - 4)`
-- Line 2 at `(lane_label_x, lane_y_mid(k) + 8)`
+- Line 1 at `(lane_label_x, lane_y_mid(k) - 20)`
+- Line 2 at `(lane_label_x, lane_y_mid(k) + 20)`
 
 Per-lane `color` override (§4): replaces the label fill with `C` and the lane tint with `rgba(C, 0.04)` (instead of the default `ink @ 0.018`).
 
-### 2.4 Node content layout (inside the 100×64 rect)
+### 2.4 Node content layout
 
-```
-role_chip          rect 18×10 at (node_x+4, node_y+4),  rx=3
-role_chip_text     centered at (node_x+13, node_y+9), eyebrow role, font-size=6, weight=600
-title              centered at (step_cx(j), node_y+23), node-name role, font-size=9
-sub                centered at (step_cx(j), node_y+35), sublabel role, font-size=6.5, muted
-tool               centered at (step_cx(j), node_y+47), sublabel role, font-size=6.5, soft
-data chip IN       rect 16×8 at (node_x+4,   node_y+54), rx=3      # payload type entering the node
-data chip OUT      rect 16×8 at (node_x+80,  node_y+54), rx=3      # payload type leaving the node
-```
+Measure the title at 24pt and the secondary lines at 20pt. Set `node_w` to fit the widest line plus left and right padding. Set `node_h` to fit the following rows with at least 8px between their measured bounds. Recalculate the lane height, column pitch and connector endpoints with these dimensions.
+
+| Row | Contents |
+|---|---|
+| Role tag | Size the tag to the lane key at 20pt plus padding. |
+| Title | Center the 24pt node name. |
+| Detail | Center the secondary line at 20pt. |
+| Tool | Center the tool name at 20pt. |
+| Data chips | Align the input chip left and the output chip right. Size each chip to its contents. |
 
 Empty cells (no node entry) render **nothing**. No placeholder rect, no role chip, no label — the cell is invisible.
 
@@ -316,7 +318,7 @@ Either chip may be omitted (e.g., a sink node has only an input chip; a source-o
 | `FL` | `#9c6b50` (sienna) | File / Report / Export |
 | `LS` | `#4a7c59` (forest) | Live stream / Event |
 
-Text inside chip: white, `eyebrow` role at 5px, weight 700.
+Text inside chip: white, `eyebrow` role at 24pt, weight 700.
 
 Data-type chip colors are a **separate semantic axis** from the per-node color override (§4). The chip colors describe *payload format*; the node color override describes *concern type* (governance, observability, …). Don't conflate them — a node can have both an `out: TB` amber chip and a rust-red border color simultaneously.
 

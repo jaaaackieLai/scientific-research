@@ -1,5 +1,7 @@
 # Pyramid / Funnel
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** hierarchy of needs, prioritization ranks, value pyramids, conversion funnels, content importance stacks.
 
 ## Two orientations — pick one
@@ -13,8 +15,8 @@ Don't mix orientations on one diagram.
 - Consistent layer height (56–72px).
 - Widths decrease linearly from base to apex (pyramid) or top to bottom (funnel). When showing real funnel data, widths must be honest (proportional to count/percentage).
 - Each layer has:
-  - **Name label** centered inside the trapezoid — `node-name` role, 12–14px 600.
-  - **Sublabel** below or beside the name — `sublabel` role, 9–10px.
+  - **Name label** centered inside the trapezoid — `node-name` role, 24pt 600.
+  - **Sublabel** below or beside the name — `sublabel` role, 24pt.
   - **Side annotation** (right or left) — optional. For funnels: drop-off percentage here (`−40%`).
 - Fill: subtle graded tints OR all paper-2 with hairline dividers (cleaner). Pick one.
 - Stroke: 1px hairline between layers; outer silhouette 1px muted or ink.

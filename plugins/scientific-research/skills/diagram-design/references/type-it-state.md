@@ -1,5 +1,7 @@
 # IT current-state
 
+Use [SVG reading sizes](output-spec.md#svg-reading-sizes). Measure labels and legend rows before applying the layout coordinates below.
+
 **Best for:** documenting the *before* picture of a modernization proposal — the legacy IT landscape grouped by phase or department (Collection → Processing → Dissemination, or Frontend / Backend / Storage, or Survey → Analysts → Reports), with pain-points flagged, file-based hand-offs labelled (CSV / Excel / Email / Copy), and pre-platform tooling visible. The companion to `type-dp-integration.md`: this type shows the gap that a data-platform proposal is going to close.
 
 Use when stakeholders need to see the friction in the current setup — siloed scripts, manual file shuffles, missing version control, single-points-of-failure — and the path from those to a target platform topology.
@@ -67,12 +69,12 @@ dark: false
 - `zones[i].name` — uppercase short label (≤ 14 chars). Rendered at the top-left of the zone box in the `eyebrow` role with letter-spacing 0.14em, on a paper-masked break in the zone border.
 - `components[i][k].id` — globally unique slug; referenced by `connectors[].from/to`.
 - `components[i][k].name` — `node-name` role (the human-readable label).
-- `components[i][k].sub` — `sublabel` role at 10px in muted (the technical sub-label; up to 2 lines via auto-wrap when component height grows to 72).
+- `components[i][k].sub` — `sublabel` role at 20pt in muted (the technical sub-label; up to 2 lines via auto-wrap when component height grows to 72).
 - `components[i][k].icon` — any id from `references/primitive-icons.md`. If missing → no icon, the name shifts left. (Catalog has 41 icons; `mail` is currently missing — use `icon: file` as fallback for email hand-offs.)
 - `components[i][k].kind` — `standard | focal | external`. `focal` triggers the accent palette (§5); `external` switches to a 4-2 dashed stroke and muted ink to signal "this is outside our scope."
 - `components[i][k].color` — optional per-component color override (§4). Ignored on `kind: focal` (accent wins).
 - `connectors[k].from` / `connectors[k].to` — refer to a component `id`. Cross-zone, cross-row, same-zone vertical, and same-zone horizontal all legal; routing chosen by §3.
-- `connectors[k].label` — uppercase short text (≤ 8 chars). `arrow-label` role at 9px, weight 600.
+- `connectors[k].label` — uppercase short text (≤ 8 chars). `arrow-label` role at 24pt, weight 600.
 - `connectors[k].icon` — optional inline icon to the left of the text. Same catalog as component icons.
 - `connectors[k].style` — `neutral | link | accent`. Drives stroke color + marker.
 - `connectors[k].dashed` — `true | false`.
@@ -192,8 +194,8 @@ corridor_x = dst_cx                            # land arrow on dst horizontal ce
 <g transform="translate(left_pad + 20, footer_y(k) + (footer_bar_h - 24)/2)" color="{ink}">
   <use href="#icon-{name}"/>
 </g>
-<text x="left_pad + 56" y="footer_y(k) + 24" font-family="{node-name}" font-size="14" fill="{ink}">{name}</text>
-<text x="left_pad + 56" y="footer_y(k) + 40" font-family="{sublabel}" font-size="12" fill="{muted}">{sub}</text>
+<text x="left_pad + 56" y="footer_y(k) + 24" font-family="{node-name}" font-size="24pt" fill="{ink}">{name}</text>
+<text x="left_pad + 56" y="footer_y(k) + 40" font-family="{sublabel}" font-size="20pt" fill="{muted}">{sub}</text>
 ```
 
 Footer bars are layer-wide services. **No connectors emerge from them.** They sit visually below the zones and let the reader see the cross-cutting concerns at a glance.
@@ -267,7 +269,7 @@ The label sits **near the source end** of the connector (not at the mid-segment)
   <rect x="-{w/2}" y="-9" width="{w}" height="18" rx="3" fill="{paper}" stroke="none"/>
   <use href="#icon-{icon}" x="-{w/2 + 4}" y="-6" width="12" height="12" color="{stroke_color}"/>     <!-- if icon set -->
   <text x="{icon ? (-(w/2) + 22) : 0}" y="3" text-anchor="{icon ? 'start' : 'middle'}"
-        font-family="{arrow-label}" font-size="9" font-weight="600"
+        font-family="{arrow-label}" font-size="24pt" font-weight="600"
         letter-spacing="0.08em" fill="{stroke_color}">{label}</text>
 </g>
 ```
