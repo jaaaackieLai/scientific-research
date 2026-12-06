@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
-"""Check whether the publication venue (G1) and author institutions (G4) are on the whitelist.
+"""Match venues (G1), institution identities, and current-run QS evidence (G4).
 
 The lists are read directly from the tables in references/venues.md and references/institutions.md;
 references/aliases.json only adds aliases and easily confused similar names.
 
 Usage:
   python match.py venue "Accepted to CVPR 2024" "NeurIPS 2023 Workshop"
-  python match.py inst "Northeastern University; MIT" "Technion"
+  python match.py inst "University of Oxford" --qs qs-evidence.json
   python match.py meta meta.json        # read arxiv_meta.py output and decide G1 / G4 per paper
   python arxiv_meta.py 2403.19647 | python match.py meta -
 """
 import json
+import argparse
 import re
 import sys
 import unicodedata
 from pathlib import Path
+from datetime import date
+from urllib.parse import urlparse
 
 REF = Path(__file__).resolve().parent.parent / "references"
 
@@ -94,9 +97,9 @@ def load():
         x = extra["venues"].get(abbr, {})
         venues.append(Entry(abbr, [abbr, full] + x.get("aliases", []), x.get("exclude", []), x.get("drop", []), full=full, type=kind))
     insts = []
-    for country, name, qs in md_rows(REF / "institutions.md", "Country/Region"):
+    for country, name, kind in md_rows(REF / "institutions.md", "Country/Region"):
         x = extra["institutions"].get(name, {})
-        insts.append(Entry(name, auto_aliases(name) + x.get("aliases", []), x.get("exclude", []), x.get("drop", []), country=country, qs=qs))
+        insts.append(Entry(name, auto_aliases(name) + x.get("aliases", []), x.get("exclude", []), x.get("drop", []), country=country, kind=kind))
     missing = (set(extra["institutions"]) - {e.name for e in insts}) | (set(extra["venues"]) - {e.name for e in venues})
     if missing:
         print(f"[warn] aliases.json has keys not found in the lists: {sorted(missing)}", file=sys.stderr)
@@ -120,18 +123,56 @@ def match_venue(text):
     return {"accepted": accepted, "excluded": excluded}
 
 
-def match_inst(text):
+def rank_status(rank):
+    """A band passes only when the whole band is inside the top 200."""
+    m = re.fullmatch(r"=?([1-9][0-9]*)(?:-([1-9][0-9]*))?", str(rank).strip())
+    if not m:
+        return "unknown"
+    low, high = int(m[1]), int(m[2] or m[1])
+    if low > high:
+        return "unknown"
+    return "pass" if high <= 200 else "fail" if low > 200 else "unknown"
+
+
+def read_qs(path):
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if data.get("ranking") != "QS World University Rankings":
+        raise ValueError("Use QS World University Rankings overall, not subject or regional rankings")
+    if not isinstance(data.get("edition"), int) or not data.get("institutions"):
+        raise ValueError("QS evidence needs an edition and institution records")
+    date.fromisoformat(data["checked_on"])
+    sources = [data.get("edition_source", "")] + [r.get("source", "") for r in data["institutions"]]
+    if any(urlparse(s).scheme != "https" or urlparse(s).hostname not in {"www.topuniversities.com", "topuniversities.com"} for s in sources):
+        raise ValueError("QS evidence needs official topuniversities.com source URLs")
+    names = [norm(r["name"]) for r in data["institutions"]]
+    if len(set(names)) != len(names):
+        raise ValueError("QS evidence contains duplicate institution names")
+    return data
+
+
+def match_inst(text, qs=None):
     found = []
-    for e in INSTS:
+    records = {norm(r["name"]): r for r in (qs or {}).get("institutions", [])}
+    entries = list(INSTS)
+    for r in records.values():
+        if not any(e.hit(r["name"]) for e in entries):
+            entries.append(Entry(r["name"], [r["name"]], country=r.get("country", "unconfirmed"), kind="university"))
+    for e in entries:
         a = e.hit(text or "")
         if a:
-            found.append({"name": e.name, "country": e.info["country"], "qs": e.info["qs"], "matched_on": a})
+            evidence = records.get(norm(e.name))
+            if evidence is None:
+                evidence = next((r for r in records.values() if e.hit(r["name"])), None)
+            allowed = e.info["kind"] in {"company", "research institute"}
+            found.append({"name": e.name, "country": e.info["country"], "matched_on": a,
+                          "qs": evidence.get("rank") if evidence else None,
+                          "status": "pass" if allowed else rank_status(evidence.get("rank")) if evidence else "unknown",
+                          "basis": "non-university allowlist" if allowed else "QS World University Rankings",
+                          **({"qs_edition": qs["edition"], "checked_on": qs["checked_on"], "source": evidence["source"]} if evidence else {})})
     return found
 
 
-def judge_meta(p):
-    if "error" in p and "title" not in p:
-        return {"id": p.get("id"), "error": p["error"]}
+def judge_meta(p, qs=None):
     venue_text = "\n".join(x for x in [p.get("journal_ref"), p.get("comments")] if x)
     v = match_venue(venue_text)
     if v["accepted"]:
@@ -140,15 +181,19 @@ def judge_meta(p):
         g1 = "fail: only excluded venues (" + ", ".join(x["venue"] for x in v["excluded"]) + "); still search for another formal version"
     else:
         g1 = "unknown: the arXiv page states no accepted venue; search for a formal version"
-    inst_text = "\n".join(p.get("affiliations") or []) + "\n" + (p.get("author_block") or "")
-    insts = match_inst(inst_text) if inst_text.strip() else []
-    if insts:
+    inst_text = "\n".join(p.get("affiliations") or [])
+    insts = match_inst(inst_text, qs) if inst_text.strip() else []
+    if any(i["status"] == "pass" for i in insts):
         g4 = "pass"
-    elif p.get("affiliations"):
-        g4 = "fail: none of the institutions in the author block are in the table (check affiliations for missed matches)"
+    elif p.get("affiliations") and all(
+        (matches := match_inst(aff, qs)) and all(i["status"] == "fail" for i in matches)
+        for aff in p["affiliations"]
+    ):
+        g4 = "fail: all resolved universities are outside QS top 200"
     else:
-        g4 = "unknown: no HTML version or the author block lists no institutions; check the paper's first page or the authors' personal pages"
+        g4 = "unknown: verify first-page affiliations and current QS World University Rankings"
     return {
+        **p,
         "id": p.get("id"),
         "title": p.get("title"),
         "first_submitted": p.get("first_submitted"),
@@ -167,14 +212,23 @@ def main(argv):
     if len(argv) < 2 or argv[0] not in {"venue", "inst", "meta"}:
         print(__doc__)
         return 1
-    cmd, args = argv[0], argv[1:]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("command", choices=["venue", "inst", "meta"])
+    parser.add_argument("values", nargs="+")
+    parser.add_argument("--qs", help="Current-run QS evidence JSON; see references/institutions.md")
+    options = parser.parse_args(argv)
+    cmd, args = options.command, options.values
+    try:
+        qs = read_qs(options.qs) if options.qs else None
+    except (ValueError, KeyError, OSError) as e:
+        parser.error(str(e))
     if cmd == "venue":
         out = [{"input": t, **match_venue(t)} for t in args]
     elif cmd == "inst":
-        out = [{"input": t, "matches": match_inst(t)} for t in args]
+        out = [{"input": t, "matches": match_inst(t, qs)} for t in args]
     else:
         raw = sys.stdin.buffer.read().decode("utf-8") if args[0] == "-" else Path(args[0]).read_text(encoding="utf-8")
-        out = [judge_meta(p) for p in json.loads(raw)]
+        out = [judge_meta(p, qs) for p in json.loads(raw)]
     print(json.dumps(out, ensure_ascii=False, indent=1))
     return 0
 

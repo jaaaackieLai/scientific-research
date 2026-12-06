@@ -32,6 +32,35 @@
   },
 
   "institutions": {
+    "University of Science and Technology of China": {
+      "aliases": ["USTC"],
+      "sources": ["https://arxiv.org/pdf/2504.09454", "https://www.topuniversities.com/universities/university-science-technology-china"]
+    },
+    "Nanjing University": {
+      "aliases": ["NJU"],
+      "exclude": ["Nanjing University of Science and Technology", "Nanjing University of Aeronautics and Astronautics"],
+      "sources": ["https://arxiv.org/pdf/2511.18822", "https://www.nju.edu.cn/en/About/Message_from_the_Leadership.htm"]
+    },
+    "South China University of Technology": {
+      "aliases": ["SCUT"],
+      "sources": ["https://arxiv.org/pdf/2402.19159", "https://www.scut.edu.cn/en/wbout/list.htm"]
+    },
+    "Beijing Institute of Technology": {
+      "aliases": ["BIT"],
+      "sources": ["https://arxiv.org/pdf/2402.19159", "https://xjjg.bit.edu.cn/en/About/index.htm"]
+    },
+    "Huazhong University of Science and Technology": {
+      "aliases": ["Huazhong University of Science & Technology"],
+      "sources": ["https://arxiv.org/pdf/2405.18428", "https://www.topuniversities.com/universities/huazhong-university-science-technology"]
+    },
+    "University of Macau": {
+      "aliases": ["Universidade de Macau"],
+      "sources": ["https://arxiv.org/pdf/2302.08453", "https://www.um.edu.mo/wp-content/uploads/2021/02/University-of-Macau-Brand-Guidelines.pdf"]
+    },
+    "Renmin University of China": {
+      "aliases": ["Renmin (People's) University of China"],
+      "sources": ["https://arxiv.org/pdf/2502.09992", "https://www.topuniversities.com/universities/renmin-peoples-university-china"]
+    },
     "Stanford University": {"aliases": ["Stanford"]},
     "Harvard University": {"aliases": ["Harvard"]},
     "Cornell University": {"aliases": ["Cornell"]},
@@ -54,7 +83,7 @@
     "The University of Edinburgh": {"aliases": ["University of Edinburgh"]},
     "ETH Zurich": {"aliases": ["ETHZ", "ETH Zuerich"]},
     "EPFL": {"aliases": ["Ecole Polytechnique Federale de Lausanne"]},
-    "The University of Hong Kong (HKU)": {"exclude": ["Chinese University of Hong Kong", "Education University of Hong Kong", "Open University of Hong Kong", "Metropolitan University"]},
+    "The University of Hong Kong (HKU)": {"exclude": ["City University of Hong Kong", "Chinese University of Hong Kong", "Education University of Hong Kong", "Open University of Hong Kong", "Metropolitan University"]},
     "The Chinese University of Hong Kong (CUHK)": {"exclude": ["Chinese University of Hong Kong, Shenzhen", "Chinese University of Hong Kong (Shenzhen)", "CUHK-Shenzhen", "CUHK-SZ", "CUHK (SZ)", "CUHK(SZ)"]},
     "The Hong Kong University of Science and Technology (HKUST)": {"exclude": ["Hong Kong University of Science and Technology (Guangzhou)", "Hong Kong University of Science and Technology, Guangzhou", "HKUST (GZ)", "HKUST(GZ)", "HKUST-GZ"]},
     "Peking University": {"aliases": ["PKU"]},

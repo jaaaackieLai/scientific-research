@@ -77,7 +77,6 @@ Only journals and conferences on this list are accepted. Anything not on the lis
 - The tables are read directly by `scripts/match.py`. When adding entries, write names in the table format; if there are other common spellings or easily confused similar names, add them to `aliases.json` (the key must be exactly the same as the name in the table).
 
 ## arXiv rules
-1. First check whether there is a formally published version (see SKILL.md step 2). If so, match the formal version's journal or conference against this list.
-2. No formal version:
-   - Survey: acceptable only with citations ≥ 100
-   - Non-survey: the authors must be academic authorities (defined in SKILL.md)
+1. Check for a formal publication or official main-track acceptance. An official conference OpenReview decision can establish acceptance before proceedings exist. OpenReview itself is not a venue; verify the conference, track, decision, and paper identity.
+2. Search for newer formal versions even when an earlier record says workshop or under review.
+3. If no formal version is found, apply G2 in SKILL.md. G2 replaces G1 only; G3 and G4 still apply.

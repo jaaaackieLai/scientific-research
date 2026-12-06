@@ -10,7 +10,7 @@ This skill pack is here to help with exactly that. It helps you find papers and 
 
 | Skill | Description |
 | --- | --- |
-| paper-search | Search and filter papers by fixed quality criteria; outputs a list of qualifying papers with the reason for each decision |
+| paper-search | Search papers by year and keyword families; verify acceptance, PDF first-page affiliations, current QS top 200 universities, and official code; report qualifying, excluded, and unresolved papers |
 | paper-dissector | Deep-read one paper (insight, motivation, problem, method, why it works), always check it against the official code, and write a note into the project's `docs/papers/` |
 | article-advice | Review, rewrite, or draft paper sections from your own material, plus cross-section consistency checks; AI-written text always carries an academic-ethics notice |
 | figure-smith | Make or review paper data figures with matplotlib, from templates for bar charts (method comparisons, ablations), line charts (hyperparameter sensitivity), heatmaps (two-hyperparameter sweeps), and scatter plots (overlapping groups, one distribution split into subgroups). Records each project's drawing conventions in `figures/AGENTS.md` when the first figure is made and follows them for every later figure, so one project keeps one style |

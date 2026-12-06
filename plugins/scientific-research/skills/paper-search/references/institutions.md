@@ -1,91 +1,149 @@
-# Acceptable universities and companies
+# Institution identities and eligibility
 
-Ranking source: QS World University Rankings 2027 (published 2026-06-18), taken from official data on topuniversities.com.
-`=` means tied rank. Companies and non-university research institutes have no QS ranking and are marked `-`.
+University entries are identity hints, not an eligibility whitelist or ranking cache. Look up the latest verifiable QS World University Rankings overall edition for each search run. Any university can qualify with verified rank ≤ 200, including universities absent below.
 
-| Country/Region | University/Company | QS 2027 |
-|---|---|---|
-| USA | Massachusetts Institute of Technology (MIT) | 1 |
-| USA | Stanford University | =2 |
-| USA | Harvard University | 5 |
-| USA | California Institute of Technology (Caltech) | 7 |
-| USA | University of Pennsylvania (UPenn) | 15 |
-| USA | Cornell University | =16 |
-| USA | University of Chicago | 24 |
-| USA | University of California, Berkeley | =20 |
-| USA | Princeton University | 27 |
-| USA | Columbia University | =43 |
-| USA | University of California, Los Angeles (UCLA) | 49 |
-| USA | University of Michigan-Ann Arbor | 51 |
-| USA | Carnegie Mellon University | 55 |
-| USA | New York University (NYU) | 58 |
-| USA | University of Texas at Austin | 72 |
-| USA | University of Illinois Urbana-Champaign (UIUC) | 74 |
-| USA | University of California, San Diego (UCSD) | 81 |
-| USA | University of Washington | =92 |
-| USA | Purdue University | =100 |
-| USA | Georgia Institute of Technology | =142 |
-| USA | University of Southern California (USC) | 153 |
-| USA | University of North Carolina at Chapel Hill (UNC) | =158 |
-| USA | Michigan State University | 182 |
-| USA | EleutherAI [research institute] | - |
-| UK | Imperial College London | =2 |
-| UK | University of Oxford | 4 |
-| UK | University of Cambridge | 6 |
-| UK | University College London (UCL) | =8 |
-| UK | The University of Edinburgh | 35 |
-| UK | Apollo Research [research institute] | - |
-| Switzerland | ETH Zurich | =8 |
-| Switzerland | EPFL | =22 |
-| Singapore | National University of Singapore (NUS) | 10 |
-| Singapore | Nanyang Technological University (NTU Singapore) | 12 |
-| Hong Kong | The University of Hong Kong (HKU) | 11 |
-| Hong Kong | The Chinese University of Hong Kong (CUHK) | 18 |
-| Hong Kong | The Hong Kong University of Science and Technology (HKUST) | 33 |
-| Mainland China | Peking University | 13 |
-| Mainland China | Tsinghua University | 14 |
-| Mainland China | Fudan University | 26 |
-| Mainland China | Shanghai Jiao Tong University | 36 |
-| Mainland China | Zhejiang University | 47 |
-| Mainland China | University of Chinese Academy of Sciences (UCAS) | =360 |
-| Germany | Technical University of Munich | 25 |
-| Germany | Ludwig-Maximilians-Universität München (LMU) | 61 |
-| Germany | Eberhard Karls Universität Tübingen | =230 |
-| Germany | Technical University of Darmstadt | 250 |
-| Germany | Max Planck Institute [research institute] | - |
-| Canada | McGill University | 30 |
-| Canada | University of Toronto | 32 |
-| Canada | Université de Montréal | =162 |
-| Canada | Mila [research institute, a collaboration of McGill and Université de Montréal] | - |
-| France | Université PSL [includes ENS Paris] | 34 |
-| France | INRIA [research institute] | - |
-| Poland | IDEAS NCBR [research institute] | - |
-| South Korea | Seoul National University | 38 |
-| South Korea | KAIST | 65 |
-| Japan | The University of Tokyo | 39 |
-| Japan | Kyoto University | 64 |
-| Taiwan | National Taiwan University (NTU) | 54 |
-| Taiwan | National Tsing Hua University (NTHU) | =142 |
-| Taiwan | National Yang Ming Chiao Tung University (NYCU) | =177 |
-| Netherlands | University of Amsterdam | 60 |
-| Australia | The University of Sydney | 28 |
-| Australia | Australian National University (ANU) | 29 |
-| Australia | Monash University | 31 |
-| USA | Google DeepMind / Google Research | - |
-| USA | Meta AI (FAIR) | - |
-| USA | Microsoft Research | - |
-| USA | OpenAI | - |
-| USA | Anthropic | - |
-| USA | NVIDIA Research | - |
-| USA | Amazon Science | - |
-| USA | Apple Machine Learning Research | - |
-| USA | Adobe Research | - |
-| Mainland China | ByteDance | - |
-| Mainland China | Alibaba DAMO Academy | - |
-| Mainland China | Tencent AI Lab | - |
+Entries typed `company` or `research institute` are the retained non-university allowlist. Adding a university identity does not expand that allowlist.
 
-## Matching rules
-- Look at all institutions listed in the paper's author block; it passes if any one is in the table (companies and research institutes count too).
-- When an institution name does not match (e.g. only a department or lab name is given), look up the university it belongs to.
-- None of the authors' institutions are in the table → eliminated directly (SKILL.md threshold G4).
-- The table is read directly by `scripts/match.py`. When adding entries, write names in the table format; if there are other common spellings or easily confused similar names, add them to `aliases.json` (the key must be exactly the same as the name in the table).
+| Country/Region | University/Company | Type |
+| --- | --- | --- |
+| USA | Massachusetts Institute of Technology (MIT) | university |
+| USA | Stanford University | university |
+| USA | Harvard University | university |
+| USA | California Institute of Technology (Caltech) | university |
+| USA | University of Pennsylvania (UPenn) | university |
+| USA | Cornell University | university |
+| USA | University of Chicago | university |
+| USA | University of California, Berkeley | university |
+| USA | Princeton University | university |
+| USA | Columbia University | university |
+| USA | University of California, Los Angeles (UCLA) | university |
+| USA | University of Michigan-Ann Arbor | university |
+| USA | Carnegie Mellon University | university |
+| USA | New York University (NYU) | university |
+| USA | University of Texas at Austin | university |
+| USA | University of Illinois Urbana-Champaign (UIUC) | university |
+| USA | University of California, San Diego (UCSD) | university |
+| USA | University of Washington | university |
+| USA | Purdue University | university |
+| USA | Georgia Institute of Technology | university |
+| USA | University of Southern California (USC) | university |
+| USA | University of North Carolina at Chapel Hill (UNC) | university |
+| USA | Michigan State University | university |
+| USA | EleutherAI [research institute] | research institute |
+| UK | Imperial College London | university |
+| UK | University of Oxford | university |
+| UK | University of Cambridge | university |
+| UK | University College London (UCL) | university |
+| UK | The University of Edinburgh | university |
+| UK | Apollo Research [research institute] | research institute |
+| Switzerland | ETH Zurich | university |
+| Switzerland | EPFL | university |
+| Singapore | National University of Singapore (NUS) | university |
+| Singapore | Nanyang Technological University (NTU Singapore) | university |
+| Hong Kong | The University of Hong Kong (HKU) | university |
+| Hong Kong | The Chinese University of Hong Kong (CUHK) | university |
+| Hong Kong | The Hong Kong University of Science and Technology (HKUST) | university |
+| Mainland China | Peking University | university |
+| Mainland China | Tsinghua University | university |
+| Mainland China | Fudan University | university |
+| Mainland China | Shanghai Jiao Tong University | university |
+| Mainland China | Zhejiang University | university |
+| Mainland China | University of Science and Technology of China | university |
+| Mainland China | Nanjing University | university |
+| Mainland China | South China University of Technology | university |
+| Mainland China | Beijing Institute of Technology | university |
+| Mainland China | Huazhong University of Science and Technology | university |
+| Mainland China | Renmin University of China | university |
+| Macau | University of Macau | university |
+| UK | University of Liverpool | university |
+| Mainland China | University of Chinese Academy of Sciences (UCAS) | university |
+| Germany | Technical University of Munich | university |
+| Germany | Ludwig-Maximilians-Universität München (LMU) | university |
+| Germany | Eberhard Karls Universität Tübingen | university |
+| Germany | Technical University of Darmstadt | university |
+| Germany | Max Planck Institute [research institute] | research institute |
+| Canada | McGill University | university |
+| Canada | University of Toronto | university |
+| Canada | Université de Montréal | university |
+| Canada | Mila [research institute, a collaboration of McGill and Université de Montréal] | research institute |
+| France | Université PSL [includes ENS Paris] | university |
+| France | INRIA [research institute] | research institute |
+| Poland | IDEAS NCBR [research institute] | research institute |
+| South Korea | Seoul National University | university |
+| South Korea | KAIST | university |
+| Japan | The University of Tokyo | university |
+| Japan | Kyoto University | university |
+| Taiwan | National Taiwan University (NTU) | university |
+| Taiwan | National Tsing Hua University (NTHU) | university |
+| Taiwan | National Yang Ming Chiao Tung University (NYCU) | university |
+| Netherlands | University of Amsterdam | university |
+| Australia | The University of Sydney | university |
+| Australia | Australian National University (ANU) | university |
+| Australia | Monash University | university |
+| USA | Google DeepMind / Google Research | company |
+| USA | Meta AI (FAIR) | company |
+| USA | Microsoft Research | company |
+| USA | OpenAI | company |
+| USA | Anthropic | company |
+| USA | NVIDIA Research | company |
+| USA | Amazon Science | company |
+| USA | Apple Machine Learning Research | company |
+| USA | Adobe Research | company |
+| Mainland China | ByteDance | company |
+| Mainland China | Alibaba DAMO Academy | company |
+| Mainland China | Tencent AI Lab | company |
+
+## QS lookup and evidence
+
+1. Confirm the latest available overall edition on [QS](https://www.topuniversities.com/world-university-rankings). Use this edition throughout the run, not the paper's publication year.
+2. Look up each university on the official ranking table or university profile. Confirm the campus and canonical institution. A subject, regional, MBA, or sustainability rank is not the overall rank.
+3. Store the edition, retrieval date, canonical name, rank, and official source. A table entry or prior-run evidence is insufficient without rechecking the current edition. The CLI validates the evidence shape and calculates the threshold; it does not fetch QS or independently certify that an edition is latest.
+4. Ranks 1–200 and ties at 200 pass. A band wholly above 200 fails. A band crossing 200, missing rank, blocked page, or unresolved identity is `unknown`. Keep unresolved papers pending. A university explicitly confirmed as unranked cannot satisfy G4, but do not confuse a failed lookup with being unranked.
+
+Current-run JSON for `match.py --qs` (values below are a format example, not a reusable ranking cache):
+
+```json
+{
+  "ranking": "QS World University Rankings",
+  "edition": 2027,
+  "checked_on": "2026-12-06",
+  "edition_source": "https://www.topuniversities.com/world-university-rankings",
+  "institutions": [
+    {
+      "name": "University of Science and Technology of China",
+      "rank": "=134",
+      "source": "https://www.topuniversities.com/universities/university-science-technology-china"
+    }
+  ]
+}
+```
+
+## Identity and alias rules
+
+- Check every affiliation from the identified paper. Any qualifying affiliation satisfies G4. Company matching stays at company level, e.g. Tencent Youtu Lab → Tencent.
+- Match canonical names with `match.py`; resolve unmatched departments/labs through explicit institutional sources. Separate universities, affiliated institutes, partner companies, and similarly named campuses. A shared author or email suffix is not proof of identical identity.
+- Add verified aliases to `aliases.json` under the exact table name. Its `sources` entries preserve the paper and institutional evidence. Table names and parenthesized abbreviations already generate aliases; do not duplicate them.
+- Keep ambiguous bare acronyms unresolved. In particular, `NTU` and `UM` do not identify a unique university. Use the complete name from the paper or a documented mapping for that paper.
+- After resolving a missing alias, use the verified canonical name for the current decision. An alias defect must not force a paper to fail while waiting for a plugin release.
+
+### Evidence added from the 2023–2026 diffusion audit
+
+| Canonical name / alias | Evidence and disambiguation |
+|---|---|
+| University of Science and Technology of China / USTC | [D²iT first page](https://arxiv.org/pdf/2504.09454), [QS name and acronym](https://www.topuniversities.com/universities/university-science-technology-china). Distinct from UCAS. |
+| Nanjing University / NJU | [DiP first page](https://arxiv.org/pdf/2511.18822), [university's acronym statement](https://www.nju.edu.cn/en/About/Message_from_the_Leadership.htm). Exclude Nanjing University of Science and Technology and Nanjing University of Aeronautics and Astronautics. |
+| South China University of Technology / SCUT | [TCD first page](https://arxiv.org/pdf/2402.19159), [official history](https://www.scut.edu.cn/en/wbout/list.htm). Identity only; check QS separately. |
+| Beijing Institute of Technology / BIT | [TCD first page](https://arxiv.org/pdf/2402.19159), [official institutional page](https://xjjg.bit.edu.cn/en/About/index.htm). Identity only. |
+| Huazhong University of Science & Technology | [DiG first page](https://arxiv.org/pdf/2405.18428), [QS canonical name](https://www.topuniversities.com/universities/huazhong-university-science-technology). Preserve `&` spelling as an alias. |
+| Renmin University of China | [LLaDA first page](https://arxiv.org/pdf/2502.09992), [QS profile](https://www.topuniversities.com/universities/renmin-peoples-university-china). Identity does not grant eligibility. |
+| University of Macau / Universidade de Macau | [T2I-Adapter first page](https://arxiv.org/pdf/2302.08453), [official name guide](https://www.um.edu.mo/wp-content/uploads/2021/02/University-of-Macau-Brand-Guidelines.pdf). Do not add the ambiguous bare `UM`. |
+| University of Liverpool | [QS official profile](https://www.topuniversities.com/universities/university-liverpool). Additional lookup coverage; not a demonstrated paper-level false negative. |
+
+## Report missing aliases
+
+When a search discovers a verified institution alias absent from the identity data, file an issue at [scientific-research](https://github.com/jaaaackieLai/scientific-research/issues). This is part of the requested search workflow.
+
+- Search existing open and closed issues first. Reuse a matching issue link; batch related new aliases into one issue per run.
+- Include the raw alias, canonical institution, paper URL and page, institutional identity evidence, QS edition/source where relevant, and observed matching result. Distinguish alias coverage from policy exclusions. Do not report an already-covered automatic alias as missing.
+- Use a title such as `paper-search: missing institution aliases (USTC, NJU)`. Include only public research evidence. Do not change the installed plugin cache during a search; use canonical names locally and leave the evidence for maintainers.
+- If authentication or permissions prevent submission, return the complete issue draft and explain that it was not filed. Report the actual issue URL only after creation succeeds.

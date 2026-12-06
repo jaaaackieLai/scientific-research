@@ -17,6 +17,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor, wait
 
 PER_REQUEST_TIMEOUT = 20
@@ -25,6 +26,7 @@ WORKERS = 8
 REPO_RE = re.compile(r"(?:github\.com/)?([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+?)(?:\.git)?/?$")
 ENV_FILES = re.compile(r"^(requirements.*\.txt|environment.*\.ya?ml|setup\.py|setup\.cfg|pyproject\.toml|Pipfile|Dockerfile|conda.*\.ya?ml)$", re.I)
 RUN_FILES = re.compile(r"(train|run|main|eval|demo|inference|reproduce).*\.(py|sh|ipynb)$|\.ipynb$|^(scripts?|configs?|notebooks?)$", re.I)
+DOCUMENT_ONLY = re.compile(r"^(readme(?:\..*)?|licen[sc]e(?:\..*)?|citation\.cff|\.gitignore|\.gitattributes)$", re.I)
 
 
 def get(url, api):
@@ -73,8 +75,12 @@ def check(owner, repo):
         if c2 == 200:
             names = [x["name"] for x in json.loads(b2)]
             out.update({"root_files": names[:40], **summarize_files(names)})
+            # A README may contain runnable code or link to a relocated implementation.
+            out["documentation_only"] = all(DOCUMENT_ONLY.fullmatch(n) for n in names)
+            out["implementation_status"] = "needs_review"
         else:
             out["contents_error"] = c2
+            out["implementation_status"] = "unknown"
         return out
     if code == 404:
         return {**base, "exists": False, "via": "api"}
@@ -87,27 +93,40 @@ def check(owner, repo):
     if c3 != 200:
         return {**base, "exists": None, "via": "html", "error": f"{reason}; html {c3}"}
     names = sorted(set(re.findall(r'"name":"([^"/]+)","path":"[^"/]+","contentType":"(?:file|directory)"', page)))
-    return {**base, "exists": True, "via": "html", "note": reason, "root_files": names[:40], **summarize_files(names)}
+    return {**base, "exists": True, "via": "html", "note": reason, "root_files": names[:40],
+            "implementation_status": "needs_review", **summarize_files(names)}
 
 
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     repos = []
+    manual = []
     for a in argv:
-        m = REPO_RE.search(a.strip())
+        value = a.strip()
+        if "://" in value:
+            parsed = urlparse(value)
+            if parsed.hostname not in {"github.com", "www.github.com"}:
+                manual.append({"url": value, "exists": None, "implementation_status": "needs_review",
+                               "note": "Non-GitHub host: inspect the official implementation at this URL directly"})
+                continue
+            parts = parsed.path.strip("/").split("/")
+            value = "/".join(parts[:2])
+        m = REPO_RE.fullmatch(value)
         if m and (m.group(1), m.group(2)) not in repos:
             repos.append((m.group(1), m.group(2)))
-    if not repos:
+        elif not m:
+            manual.append({"url": a, "exists": None, "implementation_status": "unknown", "error": "Invalid repository input"})
+    if not repos and not manual:
         print(__doc__)
         return 1
     pool = ThreadPoolExecutor(max_workers=WORKERS)
     jobs = [(r, pool.submit(check, *r)) for r in repos]
     wait([f for _, f in jobs], timeout=TOTAL_TIMEOUT)
-    out = [f.result() if f.done() else {"repo": f"{o}/{r}", "exists": None, "error": "timeout"} for (o, r), f in jobs]
+    out = [f.result() if f.done() else {"repo": f"{o}/{r}", "exists": None, "error": "timeout"} for (o, r), f in jobs] + manual
     print(json.dumps(out, ensure_ascii=False, indent=1))
     sys.stdout.flush()
     os._exit(0)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    sys.exit(main(sys.argv[1:]))
