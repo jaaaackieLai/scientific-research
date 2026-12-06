@@ -1,6 +1,6 @@
 {
   "name": "scientific-research",
-  "version": "1.8.5",
+  "version": "1.8.6",
   "description": "Skills for deep learning research: paper search, paper reading, research ideation, draft review, matplotlib figures, HTML/SVG diagrams, LaTeX tables, editable PowerPoint presentations, Astro docs site, and Lean-verified derivation audits.",
   "author": {
     "name": "jacky"

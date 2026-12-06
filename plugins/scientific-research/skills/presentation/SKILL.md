@@ -27,7 +27,7 @@ description: 製作研究與技術報告的靜態 PowerPoint 簡報，或局部�
 ## 實驗結果圖表分工
 
 - `figure-smith` 依實驗資料製作實驗結果圖。簡報沿用 `figures/` 的成圖。
-- `table-smith` 依實驗資料製作實驗結果表，將 LaTeX 原始檔存入 `tables/`。已有對應的編譯成品時，簡報使用該成品。若只有 `.tex`，保留原始檔，在專案紀錄標明待編譯的表與對應頁面。其餘頁面可繼續製作。
+- `table-smith` 依實驗資料製作實驗結果表，將 LaTeX 原始檔存入 `tables/`。簡報使用與目前 `.tex` 一致的 PNG。若只有 `.tex` 或原始檔已更新，呼叫 [table-smith](../table-smith/SKILL.md#compile-and-preview) 產生 PNG，再置入簡報。
 - `presentation` 負責圖表排版、圖說與來源。概念示意圖和說明用原生表格可直接製作。實驗結果表交由 `table-smith`，不另行抄寫數值。
 
 ## 建立新簡報
@@ -45,6 +45,6 @@ python "<skill>/scripts/export.py" "<work>/pages" "<project>/presentation/<topic
 
 修改既有簡報時，先另存工作副本並重新開啟核對。若原檔是專案 `presentation/` 內的 PPTX，驗證後將修改存回該檔。若原檔位於其他位置或是舊版 `.ppt`，保留原檔，將修改版存入專案的 `presentation/`。確認檔名不會覆寫另一份簡報。
 
-依[驗收清單](references/checklist.md)檢查成品。交付 PPTX 的路徑，說明外部圖片的編輯限制、待編譯的表格與未完成的檢查。
+依[驗收清單](references/checklist.md)檢查成品。交付 PPTX 的路徑，說明外部圖片的編輯限制與未完成的檢查。
 
 環境與維護方式見 [README](README.md)。術語見 [CONTEXT](CONTEXT.md)。
