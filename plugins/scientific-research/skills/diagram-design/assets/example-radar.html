@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:766px; }
   </style>
 </head>
 <body>
@@ -58,17 +61,18 @@
     <p class="eyebrow">Radar · Diagram Design</p>
     <h1>Storage backends · Capability radar</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="radar-title radar-desc">
-      <title id="radar-title">Storage backends · Capability radar</title>
-      <desc id="radar-desc">Radar chart comparing MinIO, Amazon S3, Ceph, and Google Cloud Storage across five storage capabilities.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 766" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="radar-title radar-desc" width="1280" height="766" data-reading-size="24pt" style=""><title id="radar-title">Storage backends · Capability radar</title><desc id="radar-desc">Radar chart comparing MinIO, Amazon S3, Ceph, and Google Cloud Storage across five storage capabilities.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.28) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="598.4375" fill="#f5f5f5"/>
+        <rect width="1000" height="598.4375" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Concentric grid rings (f = 0.2, 0.4, 0.6, 0.8, 1.0) -->
         <polygon points="500,208 530,230 519,266 481,266 470,230" fill="none" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
@@ -85,18 +89,18 @@
         <line x1="500" y1="240" x2="348" y2="191" stroke="rgba(45,49,66,0.20)" stroke-width="1"/>
 
         <!-- Axis labels (one word per spoke, Geist sans 11px 600) -->
-        <text x="500" y="62" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Small-file handling</text>
-        <text x="669" y="189" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start">Large-object reads</text>
-        <text x="605" y="400" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start">Write throughput</text>
-        <text x="395" y="400" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Operational simplicity</text>
-        <text x="331" y="189" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Iceberg integration</text>
+        <text x="500" y="62" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.135 58) scale(0.7813) translate(-500 -51)" style="font-size: 24pt; letter-spacing: 0px;">Small-file handling</text>
+        <text x="669" y="189" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start" data-reading-role="main" transform="translate(0 0)  translate(669 185) scale(0.7813) translate(-669 -178)" style="font-size: 24pt; letter-spacing: 0px;">Large-object reads</text>
+        <text x="605" y="400" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start" data-reading-role="main" transform="translate(0 0)  translate(604 396) scale(0.7813) translate(-604 -389)" style="font-size: 24pt; letter-spacing: 0px;">Write throughput</text>
+        <text x="395" y="400" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(395.8804 396) scale(0.7813) translate(-395.2031 -389)" style="font-size: 24pt; letter-spacing: 0px;">Operational simplicity</text>
+        <text x="331" y="189" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(331.2656 185) scale(0.7813) translate(-331 -178)" style="font-size: 24pt; letter-spacing: 0px;">Iceberg integration</text>
 
         <!-- Scale ticks on first (top) axis only -->
-        <text x="494" y="82" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">10</text>
-        <text x="494" y="114" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">8</text>
-        <text x="494" y="146" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">6</text>
-        <text x="494" y="178" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">4</text>
-        <text x="494" y="210" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">2</text>
+        <text x="494" y="82" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 14.2857)  translate(494.6016 79.5) scale(0.7813) translate(-494 -71.5)" style="font-size: 24pt; letter-spacing: 0px;">10</text>
+        <text x="494" y="114" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 17.8571)  translate(494.5938 111.5) scale(0.7813) translate(-494 -103.5)" style="font-size: 24pt; letter-spacing: 0px;">8</text>
+        <text x="494" y="146" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(-17.8571 0)  translate(494.5938 143.5) scale(0.7813) translate(-494 -135.5)" style="font-size: 24pt; letter-spacing: 0px;">6</text>
+        <text x="494" y="178" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 3.5714)  translate(494.5938 175.5) scale(0.7813) translate(-494.4062 -167.5)" style="font-size: 24pt; letter-spacing: 0px;">4</text>
+        <text x="494" y="210" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 7.1429)  translate(494.5938 207.5) scale(0.7813) translate(-494 -199.5)" style="font-size: 24pt; letter-spacing: 0px;">2</text>
 
         <!-- Non-focal series (smallest to largest, back to front) -->
         <!-- Ceph · series-2 dusty-blue · [7,7,7,4,6] -->
@@ -110,7 +114,7 @@
         <polygon points="500,96 622,201 585,356 415,356 363,196" fill="rgba(191,69,32,0.18)" stroke="#bf4520" stroke-width="1.8"/>
 
         <!-- Focal vertex dots (only on focal series) -->
-        <circle cx="500" cy="96"  r="4" fill="#bf4520"/>
+        <circle cx="500" cy="96" r="4" fill="#bf4520"/>
         <circle cx="622" cy="201" r="4" fill="#bf4520"/>
         <circle cx="585" cy="356" r="4" fill="#bf4520"/>
         <circle cx="415" cy="356" r="4" fill="#bf4520"/>
@@ -118,22 +122,23 @@
 
         <!-- Legend -->
         <line x1="40" y1="456" x2="960" y2="456" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="40" y="472" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="472" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.8125 26.4838)  translate(40 469.5) scale(0.7813) translate(-40 -461.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="40"  y="484" width="16" height="8" fill="rgba(191,69,32,0.18)" stroke="#bf4520" stroke-width="1.5"/>
-        <text x="64"  y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">MinIO · recommended</text>
+        <rect x="40" y="484" width="16" height="8" fill="rgba(191,69,32,0.18)" stroke="#bf4520" stroke-width="1.5" transform="translate(86.4756 7.1875) "/>
+        <text x="64" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(85.5068 6.5932)  translate(64 489) scale(0.7813) translate(-64 -481)" style="font-size: 24pt; letter-spacing: 0px;">MinIO · recommended</text>
 
-        <rect x="220" y="484" width="16" height="8" fill="rgba(124,143,111,0.18)" stroke="#7c8f6f" stroke-width="1.5"/>
-        <text x="244" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Amazon S3</text>
+        <rect x="220" y="484" width="16" height="8" fill="rgba(124,143,111,0.18)" stroke="#7c8f6f" stroke-width="1.5" transform="translate(204.7725 7.1875) "/>
+        <text x="244" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(205.0224 6.5932)  translate(243 489) scale(0.7813) translate(-243 -481)" style="font-size: 24pt; letter-spacing: 0px;">Amazon S3</text>
 
-        <rect x="344" y="484" width="16" height="8" fill="rgba(94,122,155,0.18)" stroke="#5e7a9b" stroke-width="1.5"/>
-        <text x="368" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Ceph</text>
+        <rect x="344" y="484" width="16" height="8" fill="rgba(94,122,155,0.18)" stroke="#5e7a9b" stroke-width="1.5" transform="translate(260.6983 7.1875) "/>
+        <text x="368" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(259.7295 6.5932)  translate(368 489) scale(0.7813) translate(-368 -481)" style="font-size: 24pt; letter-spacing: 0px;">Ceph</text>
 
-        <rect x="424" y="484" width="16" height="8" fill="rgba(184,145,90,0.18)" stroke="#b8915a" stroke-width="1.5"/>
-        <text x="448" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Google Cloud Storage</text>
+        <rect x="424" y="484" width="16" height="8" fill="rgba(184,145,90,0.18)" stroke="#b8915a" stroke-width="1.5" transform="translate(-406.8125 47.9062) "/>
+        <text x="448" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-407.7813 47.3119)  translate(448 489) scale(0.7813) translate(-448 -481)" style="font-size: 24pt; letter-spacing: 0px;">Google Cloud Storage</text>
 
-        <text x="608" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">One coral. Position is the signal — color reserved for the recommended option.</text>
-      </svg>
+        <text x="608" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(-293.7349 62.9379)  translate(608 489) scale(0.7813) translate(-608 -501)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="608" dy="0">One coral. Position is the signal — color reserved for the </tspan><tspan x="608" dy="1.25em">recommended option.</tspan></text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

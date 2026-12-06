@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1600px; min-width:1600px; max-width:none; height:914px; }
   </style>
 </head>
 <body>
@@ -58,10 +61,8 @@
     <p class="eyebrow">Venn · Diagram Design</p>
     <h1>Good design · Desirable × Feasible × Viable</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="venn-dark-title venn-dark-desc">
-      <title id="venn-dark-title">Good design · Desirable × Feasible × Viable</title>
-      <desc id="venn-dark-desc">Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1600 914" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="venn-dark-title venn-dark-desc" width="1600" height="914" data-reading-size="24pt" style=""><title id="venn-dark-title">Good design · Desirable × Feasible × Viable</title><desc id="venn-dark-desc">Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
           </pattern>
@@ -71,10 +72,13 @@
           <clipPath id="clip-center-2">
             <circle cx="428" cy="320" r="140"/>
           </clipPath>
-        </defs>
+        </defs><g transform="scale(1.6) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="571.25" fill="#2d3142"/>
+        <rect width="1000" height="571.25" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Three set circles (stroke + very-low-opacity tint; tints compound in overlaps) -->
         <!-- Desirable — top, ink -->
@@ -92,41 +96,42 @@
         </g>
 
         <!-- Set labels -->
-        <text x="500" y="20" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Desirable</text>
-        <text x="500" y="36" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">PEOPLE WANT IT</text>
+        <text x="500" y="20" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1006 15) scale(0.625) translate(-500 -9)" style="font-size: 24pt; letter-spacing: 0px;">Desirable</text>
+        <text x="500" y="36" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 10.7143)  translate(500 33) scale(0.625) translate(-500 -25.5)" style="font-size: 24pt; letter-spacing: 0px;">PEOPLE WANT IT</text>
 
-        <text x="152" y="400" fill="#bfc0c0" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start">Feasible</text>
-        <text x="152" y="416" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.14em">WE CAN BUILD IT</text>
+        <text x="152" y="400" fill="#bfc0c0" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="start" data-reading-role="main" transform="translate(0 0)  translate(152 395) scale(0.625) translate(-152 -389)" style="font-size: 24pt; letter-spacing: 0px;">Feasible</text>
+        <text x="152" y="416" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 10.7143)  translate(151 413) scale(0.625) translate(-152 -405.5)" style="font-size: 24pt; letter-spacing: 0px;">WE CAN BUILD IT</text>
 
-        <text x="848" y="400" fill="#949eb2" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Viable</text>
-        <text x="848" y="416" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em">BUSINESS SUSTAINS</text>
+        <text x="848" y="400" fill="#949eb2" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(848.2021 395) scale(0.625) translate(-848 -389)" style="font-size: 24pt; letter-spacing: 0px;">Viable</text>
+        <text x="848" y="416" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 10.7143)  translate(848 413) scale(0.625) translate(-848 -405.5)" style="font-size: 24pt; letter-spacing: 0px;">BUSINESS SUSTAINS</text>
 
         <!-- Pairwise intersection labels -->
-        <text x="360" y="232" fill="#bfc0c0" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Prototype</text>
-        <text x="360" y="248" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">no business model</text>
+        <text x="360" y="232" fill="#bfc0c0" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(360.1572 228) scale(0.625) translate(-360 -221)" style="font-size: 24pt; letter-spacing: 0px;">Prototype</text>
+        <text x="360" y="248" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(360.0234 245) scale(0.625) translate(-360 -237.5)" style="font-size: 24pt; letter-spacing: 0px;">no business model</text>
 
-        <text x="640" y="232" fill="#bfc0c0" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Vaporware</text>
-        <text x="640" y="248" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">can't build it</text>
+        <text x="640" y="232" fill="#bfc0c0" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(639.6602 228) scale(0.625) translate(-639.5 -221)" style="font-size: 24pt; letter-spacing: 0px;">Vaporware</text>
+        <text x="640" y="248" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(640.0229 245) scale(0.625) translate(-640 -237.5)" style="font-size: 24pt; letter-spacing: 0px;">can't build it</text>
 
-        <text x="500" y="368" fill="#bfc0c0" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Internal tool</text>
-        <text x="500" y="384" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">nobody wants it</text>
+        <text x="500" y="368" fill="#bfc0c0" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500 364) scale(0.625) translate(-500 -357)" style="font-size: 24pt; letter-spacing: 0px;">Internal tool</text>
+        <text x="500" y="384" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(500.0205 381) scale(0.625) translate(-500 -373.5)" style="font-size: 24pt; letter-spacing: 0px;">nobody wants it</text>
 
         <!-- Focal: all-three center -->
-        <text x="500" y="260" fill="#f08a59" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Shippable</text>
-        <text x="500" y="276" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">THE SWEET SPOT</text>
+        <text x="500" y="260" fill="#f08a59" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(7.1429 0)  translate(500.1021 255) scale(0.625) translate(-500 -249)" style="font-size: 24pt; letter-spacing: 0px;">Shippable</text>
+        <text x="500" y="276" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 10.7143)  translate(500 273) scale(0.625) translate(-500 -265.5)" style="font-size: 24pt; letter-spacing: 0px;">THE SWEET SPOT</text>
 
         <!-- Legend strip -->
         <line x1="40" y1="456" x2="960" y2="456" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-        <text x="40" y="472" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="472" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-26.25 19.6875)  translate(40 469.5) scale(0.625) translate(-40 -461.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <circle cx="52" cy="488" r="6" fill="none" stroke="#f08a59" stroke-width="1.2"/>
-        <text x="68" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">All three — ship it</text>
+        <circle cx="52" cy="488" r="6" fill="none" stroke="#f08a59" stroke-width="1.2" transform="translate(54.9844 0.75) "/>
+        <text x="68" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(51.9844 -0.125)  translate(67 489) scale(0.625) translate(-67 -481)" style="font-size: 24pt; letter-spacing: 0px;">All three — ship it</text>
 
-        <circle cx="192" cy="488" r="6" fill="none" stroke="#bfc0c0" stroke-width="1"/>
-        <text x="208" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Two of three — incomplete</text>
+        <circle cx="192" cy="488" r="6" fill="none" stroke="#bfc0c0" stroke-width="1" transform="translate(112.0313 0.75) "/>
+        <text x="208" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(108.6563 -0.125)  translate(207 489) scale(0.625) translate(-208 -481)" style="font-size: 24pt; letter-spacing: 0px;">Two of three — incomplete</text>
 
-        <text x="380" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Coral marks the intersection that earns the work. The others name the traps.</text>
-      </svg>
+        <text x="380" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(-366.25 44.75)  translate(380 489) scale(0.625) translate(-380 -501)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="380" dy="0">Coral marks the intersection that earns the work. The others name the </tspan><tspan x="380" dy="1.25em">traps.</tspan></text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

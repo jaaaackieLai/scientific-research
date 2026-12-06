@@ -108,6 +108,9 @@
       flex-wrap: wrap;
       gap: 0.5rem;
     }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2304px; min-width:2304px; max-width:none; height:908px; }
   </style>
 </head>
 <body>
@@ -118,126 +121,128 @@
       <p class="subtitle">Five stages from signup to the first invoice. The customer still sees Retry payment; the failure is a backstage dunning-job timeout sitting below the line of visibility.</p>
     </div>
     <div class="diagram-container">
-      <svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="service-blueprint-full-title service-blueprint-full-desc">
-        <title id="service-blueprint-full-title">Trial to paid — what the customer never sees</title>
-        <desc id="service-blueprint-full-desc">Service blueprint of a trial-to-paid path across five stages, with customer and frontstage actions above a line of visibility and a focal backstage dunning-job timeout under Hit the limit.</desc>
-        <defs>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2304 908" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="service-blueprint-full-title service-blueprint-full-desc" width="2304" height="908" data-reading-size="24pt" style=""><title id="service-blueprint-full-title">Trial to paid — what the customer never sees</title><desc id="service-blueprint-full-desc">Service blueprint of a trial-to-paid path across five stages, with customer and frontstage actions above a line of visibility and a focal backstage dunning-job timeout under Hit the limit.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.8) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1280" height="504.4444" fill="#f5f5f5"/>
+        <rect width="1280" height="504.4444" fill="url(#dots)" opacity="0.55"/>
         <rect x="96" y="272" width="1104" height="120" fill="rgba(45,49,66,0.03)"/>
         <rect x="96" y="24" width="208" height="48" fill="none" data-stage="sign-up"/>
-        <text x="200" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">STAGE 1</text>
-        <text x="200" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Sign up</text>
+        <text x="200" y="40" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(200 37.5) scale(0.5556) translate(-200 -31)" style="font-size: 20pt; letter-spacing: 0px;">STAGE 1</text>
+        <text x="200" y="60" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.2914)  translate(200.3311 56) scale(0.5556) translate(-200 -49)" style="font-size: 24pt; letter-spacing: 0px;">Sign up</text>
         <rect x="320" y="24" width="208" height="48" fill="none" data-stage="activate"/>
-        <text x="424" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">STAGE 2</text>
-        <text x="424" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Activate</text>
+        <text x="424" y="40" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(424 37.5) scale(0.5556) translate(-424 -31)" style="font-size: 20pt; letter-spacing: 0px;">STAGE 2</text>
+        <text x="424" y="60" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.2914)  translate(423.6631 56) scale(0.5556) translate(-423.5 -49)" style="font-size: 24pt; letter-spacing: 0px;">Activate</text>
         <rect x="544" y="24" width="208" height="48" fill="none" data-stage="hit-limit"/>
-        <text x="648" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">STAGE 3</text>
-        <text x="648" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Hit the limit</text>
+        <text x="648" y="40" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(648 37.5) scale(0.5556) translate(-648 -31)" style="font-size: 20pt; letter-spacing: 0px;">STAGE 3</text>
+        <text x="648" y="60" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.2914)  translate(648.4961 56) scale(0.5556) translate(-648.1719 -49)" style="font-size: 24pt; letter-spacing: 0px;">Hit the limit</text>
         <rect x="768" y="24" width="208" height="48" fill="none" data-stage="upgrade"/>
-        <text x="872" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">STAGE 4</text>
-        <text x="872" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Upgrade</text>
+        <text x="872" y="40" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(872 37.5) scale(0.5556) translate(-872.1687 -31)" style="font-size: 20pt; letter-spacing: 0px;">STAGE 4</text>
+        <text x="872" y="60" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.2914)  translate(872.1563 56) scale(0.5556) translate(-872 -49)" style="font-size: 24pt; letter-spacing: 0px;">Upgrade</text>
         <rect x="992" y="24" width="208" height="48" fill="none" data-stage="invoice"/>
-        <text x="1096" y="40" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">STAGE 5</text>
-        <text x="1096" y="60" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">First invoice</text>
+        <text x="1096" y="40" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(1096 37.5) scale(0.5556) translate(-1096 -31)" style="font-size: 20pt; letter-spacing: 0px;">STAGE 5</text>
+        <text x="1096" y="60" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.2914)  translate(1096.1631 56) scale(0.5556) translate(-1096 -49)" style="font-size: 24pt; letter-spacing: 0px;">First invoice</text>
         <line x1="96" y1="196" x2="1200" y2="196" stroke="rgba(45,49,66,0.18)" stroke-width="1" data-role="interaction"/>
         <line x1="96" y1="268" x2="1200" y2="268" stroke="rgba(45,49,66,0.55)" stroke-width="2" data-role="visibility"/>
         <line x1="96" y1="340" x2="1200" y2="340" stroke="rgba(45,49,66,0.18)" stroke-width="1" data-role="internal-interaction"/>
         <g data-layer="evidence">
-          <text x="88" y="107" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em">EVIDENCE</text>
+          <text x="88" y="107" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em" data-reading-role="main" transform="translate(0 0)  translate(88 104.5) scale(0.5556) translate(-88 -96.5)" style="font-size: 24pt; letter-spacing: 0px;">EVIDENCE</text>
           <rect x="96" y="80" width="208" height="48" rx="4" fill="#ffffff"/>
           <rect x="96" y="80" width="208" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="sign-up" data-name="Welcome email"/>
-          <text x="200" y="108" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Welcome email</text>
+          <text x="200" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(199.6621 104) scale(0.5556) translate(-200 -97)" style="font-size: 24pt; letter-spacing: 0px;">Welcome email</text>
           <rect x="320" y="80" width="208" height="48" rx="4" fill="#ffffff"/>
           <rect x="320" y="80" width="208" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="activate" data-name="Product UI"/>
-          <text x="424" y="108" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Product UI</text>
+          <text x="424" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(424 104) scale(0.5556) translate(-424 -97)" style="font-size: 24pt; letter-spacing: 0px;">Product UI</text>
           <rect x="544" y="80" width="208" height="48" rx="4" fill="#ffffff"/>
           <rect x="544" y="80" width="208" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="hit-limit" data-name="Paywall"/>
-          <text x="648" y="108" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Paywall</text>
+          <text x="648" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(648.1621 104) scale(0.5556) translate(-648 -97)" style="font-size: 24pt; letter-spacing: 0px;">Paywall</text>
           <rect x="768" y="80" width="208" height="48" rx="4" fill="#ffffff"/>
           <rect x="768" y="80" width="208" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="upgrade" data-name="Checkout form"/>
-          <text x="872" y="108" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Checkout form</text>
+          <text x="872" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(872.001 104) scale(0.5556) translate(-872 -97)" style="font-size: 24pt; letter-spacing: 0px;">Checkout form</text>
           <rect x="992" y="80" width="208" height="48" rx="4" fill="#ffffff"/>
           <rect x="992" y="80" width="208" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="invoice" data-name="PDF invoice"/>
-          <text x="1096" y="108" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">PDF invoice</text>
+          <text x="1096" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(1096.1631 104) scale(0.5556) translate(-1096 -97)" style="font-size: 24pt; letter-spacing: 0px;">PDF invoice</text>
         </g>
         <g data-layer="customer">
-          <text x="88" y="163" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em">CUSTOMER</text>
+          <text x="88" y="163" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em" data-reading-role="main" transform="translate(0 0)  translate(88 160.5) scale(0.5556) translate(-88 -152.5)" style="font-size: 24pt; letter-spacing: 0px;">CUSTOMER</text>
           <rect x="96" y="128" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="96" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="sign-up" data-name="Create account"/>
-          <text x="200" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Create account</text>
+          <text x="200" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(200.3281 160) scale(0.5556) translate(-200.0547 -153)" style="font-size: 24pt; letter-spacing: 0px;">Create account</text>
           <rect x="320" y="128" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="320" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="activate" data-name="Use product"/>
-          <text x="424" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Use product</text>
+          <text x="424" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(424.3311 160) scale(0.5556) translate(-424.0547 -153)" style="font-size: 24pt; letter-spacing: 0px;">Use product</text>
           <rect x="544" y="128" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="544" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="hit-limit" data-name="Retry payment"/>
-          <text x="648" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Retry payment</text>
+          <text x="648" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(648.332 160) scale(0.5556) translate(-648.0547 -153)" style="font-size: 24pt; letter-spacing: 0px;">Retry payment</text>
           <rect x="768" y="128" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="768" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="upgrade" data-name="Pick plan"/>
-          <text x="872" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Pick plan</text>
+          <text x="872" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(872.1572 160) scale(0.5556) translate(-872 -153)" style="font-size: 24pt; letter-spacing: 0px;">Pick plan</text>
           <rect x="992" y="128" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="992" y="128" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="invoice" data-name="Read bill"/>
-          <text x="1096" y="164" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Read bill</text>
+          <text x="1096" y="164" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(1096.1621 160) scale(0.5556) translate(-1096 -153)" style="font-size: 24pt; letter-spacing: 0px;">Read bill</text>
         </g>
         <g data-layer="frontstage">
-          <text x="88" y="235" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em">FRONTSTAGE</text>
+          <text x="88" y="235" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em" data-reading-role="main" transform="translate(10.2986 0)  translate(88 232.5) scale(0.5556) translate(-88 -224.5)" style="font-size: 24pt; letter-spacing: 0px;">FRONTSTAGE</text>
           <rect x="96" y="200" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="96" y="200" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="sign-up" data-name="Welcome"/>
-          <text x="200" y="236" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Welcome</text>
+          <text x="200" y="236" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(199.6611 232) scale(0.5556) translate(-200 -225)" style="font-size: 24pt; letter-spacing: 0px;">Welcome</text>
           <rect x="320" y="200" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="320" y="200" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="activate" data-name="In-app nags"/>
-          <text x="424" y="236" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">In-app nags</text>
+          <text x="424" y="236" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(424 232) scale(0.5556) translate(-424 -225)" style="font-size: 24pt; letter-spacing: 0px;">In-app nags</text>
           <rect x="544" y="200" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="544" y="200" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="hit-limit" data-name="Pay modal"/>
-          <text x="648" y="236" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Pay modal</text>
+          <text x="648" y="236" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(648.1631 232) scale(0.5556) translate(-648 -225)" style="font-size: 24pt; letter-spacing: 0px;">Pay modal</text>
           <rect x="768" y="200" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="768" y="200" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="upgrade" data-name="Checkout"/>
-          <text x="872" y="236" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Checkout</text>
+          <text x="872" y="236" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(872.3291 232) scale(0.5556) translate(-872.0547 -225)" style="font-size: 24pt; letter-spacing: 0px;">Checkout</text>
           <rect x="992" y="200" width="208" height="64" rx="4" fill="#ffffff"/>
           <rect x="992" y="200" width="208" height="64" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-stage="invoice" data-name="Receipt"/>
-          <text x="1096" y="236" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Receipt</text>
+          <text x="1096" y="236" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(1096.333 232) scale(0.5556) translate(-1096.0547 -225)" style="font-size: 24pt; letter-spacing: 0px;">Receipt</text>
         </g>
         <g data-layer="backstage">
-          <text x="88" y="307" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em">BACKSTAGE</text>
+          <text x="88" y="307" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em" data-reading-role="main" transform="translate(0.5243 0)  translate(88 304.5) scale(0.5556) translate(-88 -296.5)" style="font-size: 24pt; letter-spacing: 0px;">BACKSTAGE</text>
           <rect x="96" y="272" width="208" height="64" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="sign-up" data-name="CRM write"/>
-          <text x="200" y="308" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">CRM write</text>
+          <text x="200" y="308" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(200.1621 304) scale(0.5556) translate(-200 -297)" style="font-size: 24pt; letter-spacing: 0px;">CRM write</text>
           <rect x="320" y="272" width="208" height="64" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="activate" data-name="Usage meter"/>
-          <text x="424" y="308" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Usage meter</text>
+          <text x="424" y="308" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(424.498 304) scale(0.5556) translate(-424.6719 -297)" style="font-size: 24pt; letter-spacing: 0px;">Usage meter</text>
           <rect x="544" y="272" width="208" height="64" rx="4" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1" data-stage="hit-limit" data-name="dunning-job timeout" data-focal="true"/>
-          <text x="648" y="300" fill="#bf4520" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">dunning-job timeout</text>
-          <text x="648" y="318" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">dunning-job · 4h</text>
+          <text x="648" y="300" fill="#bf4520" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(648.502 296) scale(0.5556) translate(-648.1719 -289)" style="font-size: 24pt; letter-spacing: 0px;">dunning-job timeout</text>
+          <text x="648" y="318" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(648.3008 315.5) scale(0.5556) translate(-648 -309)" style="font-size: 20pt; letter-spacing: 0px;">dunning-job · 4h</text>
           <rect x="768" y="272" width="208" height="64" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="upgrade" data-name="Tax calc"/>
-          <text x="872" y="308" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Tax calc</text>
+          <text x="872" y="308" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(872.4941 304) scale(0.5556) translate(-872 -297)" style="font-size: 24pt; letter-spacing: 0px;">Tax calc</text>
           <rect x="992" y="272" width="208" height="64" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="invoice" data-name="Ledger"/>
-          <text x="1096" y="308" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Ledger</text>
+          <text x="1096" y="308" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(1096.4971 304) scale(0.5556) translate(-1096.6719 -297)" style="font-size: 24pt; letter-spacing: 0px;">Ledger</text>
         </g>
         <g data-layer="support">
-          <text x="88" y="371" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em">SUPPORT</text>
+          <text x="88" y="371" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.12em" data-reading-role="main" transform="translate(0 0)  translate(88 368.5) scale(0.5556) translate(-88 -360.5)" style="font-size: 24pt; letter-spacing: 0px;">SUPPORT</text>
           <rect x="96" y="344" width="208" height="48" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="sign-up" data-name="Email"/>
-          <text x="200" y="372" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Email</text>
+          <text x="200" y="372" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(200.1621 368) scale(0.5556) translate(-200 -361)" style="font-size: 24pt; letter-spacing: 0px;">Email</text>
           <rect x="320" y="344" width="208" height="48" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="activate" data-name="Analytics"/>
-          <text x="424" y="372" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Analytics</text>
+          <text x="424" y="372" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(423.5 368) scale(0.5556) translate(-423.5 -361)" style="font-size: 24pt; letter-spacing: 0px;">Analytics</text>
           <rect x="544" y="344" width="208" height="48" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="hit-limit" data-name="Card processor"/>
-          <text x="648" y="372" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">Card processor</text>
+          <text x="648" y="372" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(648.502 368) scale(0.5556) translate(-648.6719 -361)" style="font-size: 24pt; letter-spacing: 0px;">Card processor</text>
           <rect x="768" y="344" width="208" height="48" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="upgrade" data-name="—"/>
-          <text x="872" y="372" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">—</text>
+          <text x="872" y="372" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(872 368) scale(0.5556) translate(-872 -361)" style="font-size: 24pt; letter-spacing: 0px;">—</text>
           <rect x="992" y="344" width="208" height="48" rx="4" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" data-stage="invoice" data-name="GL"/>
-          <text x="1096" y="372" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle">GL</text>
+          <text x="1096" y="372" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(1096.1592 368) scale(0.5556) translate(-1096 -361)" style="font-size: 24pt; letter-spacing: 0px;">GL</text>
         </g>
         <line x1="96" y1="448" x2="1200" y2="448" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="96" y="468" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-        <line x1="96" y1="492" x2="124" y2="492" stroke="rgba(45,49,66,0.55)" stroke-width="2"/>
-        <text x="132" y="496" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Line of visibility</text>
-        <rect x="280" y="484" width="16" height="10" rx="2" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="304" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Backstage layer</text>
-        <rect x="456" y="484" width="16" height="10" rx="2" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1"/>
-        <text x="480" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Focal cell · timeout</text>
-      </svg>
+        <text x="96" y="468" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-83.7778 16.8884)  translate(96 465.5) scale(0.5556) translate(-96 -457.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
+        <line x1="96" y1="492" x2="124" y2="492" stroke="rgba(45,49,66,0.55)" stroke-width="2" transform="translate(-6.0388 -9.7778) "/>
+        <text x="132" y="496" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-9.0388 -10.8894)  translate(132 493) scale(0.5556) translate(-132 -485)" style="font-size: 24pt; letter-spacing: 0px;">Line of visibility</text>
+        <rect x="280" y="484" width="16" height="10" rx="2" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="1" transform="translate(-17.53 -6.7778) "/>
+        <text x="304" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-20.53 -8.8894)  translate(304 491) scale(0.5556) translate(-304 -483)" style="font-size: 24pt; letter-spacing: 0px;">Backstage layer</text>
+        <rect x="456" y="484" width="16" height="10" rx="2" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1" transform="translate(-26.1296 -6.7778) "/>
+        <text x="480" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-29.1296 -8.8894)  translate(480 491) scale(0.5556) translate(-480 -483)" style="font-size: 24pt; letter-spacing: 0px;">Focal cell · timeout</text>
+      </g></svg>
+</div>
     </div>
     <div class="cards">
       <div class="card">

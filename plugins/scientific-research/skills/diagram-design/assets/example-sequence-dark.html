@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2240px; min-width:2240px; max-width:none; height:1232px; }
   </style>
 </head>
 <body>
@@ -58,10 +61,8 @@
     <p class="eyebrow">Sequence · Diagram Design</p>
     <h1>Article request, cold cache</h1>
 
-    <svg viewBox="0 0 1000 584" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sequence-dark-title sequence-dark-desc">
-      <title id="sequence-dark-title">Article request, cold cache</title>
-      <desc id="sequence-dark-desc">Sequence diagram showing a cold-cache article request moving from reader and browser through Cloudflare to an Astro origin and analytics beacon.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2240 1232" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sequence-dark-title sequence-dark-desc" width="2240" height="1232" data-reading-size="24pt" style=""><title id="sequence-dark-title">Article request, cold cache</title><desc id="sequence-dark-desc">Sequence diagram showing a cold-cache article request moving from reader and browser through Cloudflare to an Astro origin and analytics beacon.</desc><defs>
           <!-- Dot grid background -->
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
@@ -77,11 +78,14 @@
           <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
             <polygon points="0 0, 8 3, 0 6" fill="#739fdf"/>
           </marker>
-        </defs>
+        </defs><g transform="scale(2.24) translate(0 0)">
+
+
+
 
         <!-- Background: paper + dot grid -->
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+        <rect width="1000" height="550" fill="#2d3142"/>
+        <rect width="1000" height="550" fill="url(#dots)" opacity="0.55"/>
 
         <!-- =================================================================
              LIFELINES — dashed vertical lines from each actor, behind everything.
@@ -129,28 +133,28 @@
              ================================================================= -->
 
         <!-- M1 label -->
-        <rect x="188" y="160" width="104" height="12" rx="2" fill="#2d3142"/>
-        <text x="240" y="170" fill="#739fdf" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GET /ARTICLES/SLUG</text>
+        <rect x="167.9967" y="158.2943" width="144.1489" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="240" y="170" fill="#739fdf" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(240 167.5) scale(0.4464) translate(-240 -159.5)" style="font-size: 24pt; letter-spacing: 0px;">GET /ARTICLES/SLUG</text>
 
         <!-- M2 label -->
-        <rect x="416" y="216" width="100" height="12" rx="2" fill="#2d3142"/>
-        <text x="466" y="226" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CACHE MISS · ORIGIN</text>
+        <rect x="390.067" y="214.2943" width="152.0001" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="466" y="226" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(466 223.5) scale(0.4464) translate(-466 -215.5)" style="font-size: 24pt; letter-spacing: 0px;">CACHE MISS · ORIGIN</text>
 
         <!-- M3 label (to the right of the self-loop) -->
-        <rect x="632" y="292" width="72" height="12" rx="2" fill="#2d3142"/>
-        <text x="668" y="302" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RENDER MDX</text>
+        <rect x="627.3122" y="290.2943" width="81.3393" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="668" y="302" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(668 299.5) scale(0.4464) translate(-668.2031 -291.5)" style="font-size: 24pt; letter-spacing: 0px;">RENDER MDX</text>
 
         <!-- M4 label -->
-        <rect x="420" y="336" width="96" height="12" rx="2" fill="#2d3142"/>
-        <text x="468" y="346" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">200 · HTML + MAX-AGE</text>
+        <rect x="388.1451" y="334.2943" width="159.7098" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="468" y="346" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(468 343.5) scale(0.4464) translate(-468 -335.5)" style="font-size: 24pt; letter-spacing: 0px;">200 · HTML + MAX-AGE</text>
 
         <!-- M5 label (coral · primary response) -->
-        <rect x="192" y="392" width="96" height="12" rx="2" fill="#2d3142"/>
-        <text x="240" y="402" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">200 · EDGE-CACHED</text>
+        <rect x="171.9185" y="390.2943" width="136.2977" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="240" y="402" fill="#f08a59" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(240 399.5) scale(0.4464) translate(-240 -391.5)" style="font-size: 24pt; letter-spacing: 0px;">200 · EDGE-CACHED</text>
 
         <!-- M6 label (placed between Astro and Analytics lifelines, a clear gap) -->
-        <rect x="648" y="448" width="96" height="12" rx="2" fill="#2d3142"/>
-        <text x="696" y="458" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PAGEVIEW BEACON</text>
+        <rect x="635.7701" y="446.2943" width="120.5953" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="696" y="458" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(696 455.5) scale(0.4464) translate(-696 -447.5)" style="font-size: 24pt; letter-spacing: 0px;">PAGEVIEW BEACON</text>
 
         <!-- =================================================================
              ACTOR BOXES — drawn after arrows/labels.
@@ -160,63 +164,64 @@
         <!-- Actor 1: Reader (external / soft) -->
         <rect x="56" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
         <rect x="56" y="72" width="144" height="56" rx="6" fill="rgba(191,192,192,0.10)" stroke="#949eb2" stroke-width="1"/>
-        <rect x="64" y="80" width="28" height="12" rx="2" fill="transparent" stroke="rgba(142,140,131,0.40)" stroke-width="0.8"/>
-        <text x="78" y="89" fill="#949eb2" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">EXT</text>
-        <text x="128" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Reader</text>
-        <text x="128" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Browser</text>
+        <rect x="64" y="79.1247" width="28" height="15.7857" rx="2" fill="transparent" stroke="rgba(142,140,131,0.40)" stroke-width="0.8"/>
+        <text x="78" y="89" fill="#949eb2" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(78 87) scale(0.4464) translate(-78 -80)" style="font-size: 20pt; letter-spacing: 0px;">EXT</text>
+        <text x="128" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(128.665 100) scale(0.4464) translate(-128.7734 -93)" style="font-size: 24pt; letter-spacing: 0px;">Reader</text>
+        <text x="128" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(128.0244 116) scale(0.4464) translate(-128 -110)" style="font-size: 20pt; letter-spacing: 0px;">Browser</text>
 
         <!-- Actor 2: Cloudflare (cloud / muted) -->
         <rect x="280" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
         <rect x="280" y="72" width="144" height="56" rx="6" fill="rgba(245,245,245,0.03)" stroke="rgba(245,245,245,0.30)" stroke-width="1"/>
-        <rect x="288" y="80" width="32" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.22)" stroke-width="0.8"/>
-        <text x="304" y="89" fill="#949eb2" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">EDGE</text>
-        <text x="352" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Cloudflare</text>
-        <text x="352" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Pages · cache</text>
+        <rect x="288" y="79.1247" width="32" height="15.7857" rx="2" fill="transparent" stroke="rgba(245,245,245,0.22)" stroke-width="0.8"/>
+        <text x="304" y="89" fill="#949eb2" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(304 87) scale(0.4464) translate(-304 -80)" style="font-size: 20pt; letter-spacing: 0px;">EDGE</text>
+        <text x="352" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(3.4286 0)  translate(352.1602 100) scale(0.4464) translate(-352 -93)" style="font-size: 24pt; letter-spacing: 0px;">Cloudflare</text>
+        <text x="352" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(352.0254 116) scale(0.4464) translate(-352 -110)" style="font-size: 20pt; letter-spacing: 0px;">Pages · cache</text>
 
         <!-- Actor 3: Astro Origin (focal / coral) -->
         <rect x="504" y="72" width="160" height="56" rx="6" fill="#2d3142"/>
         <rect x="504" y="72" width="160" height="56" rx="6" fill="rgba(240,138,89,0.08)" stroke="#f08a59" stroke-width="1"/>
-        <rect x="512" y="80" width="32" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
-        <text x="528" y="89" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ORIG</text>
-        <text x="584" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Astro Origin</text>
-        <text x="584" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">SSR + MDX</text>
+        <rect x="512" y="79.1247" width="32" height="15.7857" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+        <text x="528" y="89" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(527.5 87) scale(0.4464) translate(-528 -80)" style="font-size: 20pt; letter-spacing: 0px;">ORIG</text>
+        <text x="584" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(3.4286 0)  translate(583.5 100) scale(0.4464) translate(-583.5 -93)" style="font-size: 24pt; letter-spacing: 0px;">Astro Origin</text>
+        <text x="584" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(584.5195 116) scale(0.4464) translate(-584.1702 -110)" style="font-size: 20pt; letter-spacing: 0px;">SSR + MDX</text>
 
         <!-- Actor 4: Analytics (optional / dashed) -->
         <rect x="728" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
         <rect x="728" y="72" width="144" height="56" rx="6" fill="rgba(245,245,245,0.02)" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="4,3"/>
-        <rect x="736" y="80" width="28" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.22)" stroke-width="0.8"/>
-        <text x="750" y="89" fill="#949eb2" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ASY</text>
-        <text x="800" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Analytics</text>
-        <text x="800" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Beacon · async</text>
+        <rect x="736" y="79.1247" width="28" height="15.7857" rx="2" fill="transparent" stroke="rgba(245,245,245,0.22)" stroke-width="0.8"/>
+        <text x="750" y="89" fill="#949eb2" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(749.7914 87) scale(0.4464) translate(-750.1656 -80)" style="font-size: 20pt; letter-spacing: 0px;">ASY</text>
+        <text x="800" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(799.6611 100) scale(0.4464) translate(-799.5 -93)" style="font-size: 24pt; letter-spacing: 0px;">Analytics</text>
+        <text x="800" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(800.0229 116) scale(0.4464) translate(-800 -110)" style="font-size: 20pt; letter-spacing: 0px;">Beacon · async</text>
 
         <!-- =================================================================
              LEGEND — horizontal strip at the bottom.
              Separator at y=504, eyebrow at y=520, items at y=540–548.
              ================================================================= -->
         <line x1="56" y1="504" x2="944" y2="504" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-        <text x="56" y="520" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="56" y="520" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-46.1786 12.6342)  translate(56 517.5) scale(0.4464) translate(-56 -509.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
         <!-- Item 1: Actor swatch (coral focal) -->
-        <rect x="56" y="540" width="14" height="10" rx="2" fill="rgba(240,138,89,0.08)" stroke="#f08a59" stroke-width="1"/>
-        <text x="76" y="548" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Focal actor</text>
+        <rect x="56" y="540" width="14" height="10" rx="2" fill="rgba(240,138,89,0.08)" stroke="#f08a59" stroke-width="1" transform="translate(16.256 -15.1786) "/>
+        <text x="76" y="548" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(14.2738 -15.089)  translate(76 545) scale(0.4464) translate(-76 -537)" style="font-size: 24pt; letter-spacing: 0px;">Focal actor</text>
 
         <!-- Item 2: Activation bar swatch -->
-        <rect x="188" y="536" width="4" height="18" fill="rgba(245,245,245,0.06)" stroke="#bfc0c0" stroke-width="0.8"/>
-        <text x="200" y="548" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Activation</text>
+        <rect x="188" y="536" width="4" height="18" fill="rgba(245,245,245,0.06)" stroke="#bfc0c0" stroke-width="0.8" transform="translate(-10.67 -14.1786) "/>
+        <text x="200" y="548" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-13.0985 -14.089)  translate(199 545) scale(0.4464) translate(-199 -537)" style="font-size: 24pt; letter-spacing: 0px;">Activation</text>
 
         <!-- Item 3: Request arrow (link-blue) -->
-        <line x1="308" y1="546" x2="336" y2="546" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)"/>
-        <text x="344" y="548" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">HTTP request</text>
+        <line x1="308" y1="546" x2="336" y2="546" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)" transform="translate(-44.5053 -16.1786) "/>
+        <text x="344" y="548" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-48.4874 -15.089)  translate(344 545) scale(0.4464) translate(-344 -537)" style="font-size: 24pt; letter-spacing: 0px;">HTTP request</text>
 
         <!-- Item 4: Return / async (muted dashed) -->
-        <line x1="476" y1="546" x2="504" y2="546" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
-        <text x="512" y="548" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Return / async</text>
+        <line x1="476" y1="546" x2="504" y2="546" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)" transform="translate(-75.6539 -16.1786) "/>
+        <text x="512" y="548" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-79.636 -15.089)  translate(512 545) scale(0.4464) translate(-512 -537)" style="font-size: 24pt; letter-spacing: 0px;">Return / async</text>
 
         <!-- Item 5: Primary response (coral) -->
-        <line x1="652" y1="546" x2="680" y2="546" stroke="#f08a59" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
-        <text x="688" y="548" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Primary response</text>
+        <line x1="652" y1="546" x2="680" y2="546" stroke="#f08a59" stroke-width="1.4" marker-end="url(#arrow-accent)" transform="translate(-111.5306 -16.1786) "/>
+        <text x="688" y="548" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-115.5127 -15.089)  translate(688 545) scale(0.4464) translate(-688 -537)" style="font-size: 24pt; letter-spacing: 0px;">Primary response</text>
 
-      </svg>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

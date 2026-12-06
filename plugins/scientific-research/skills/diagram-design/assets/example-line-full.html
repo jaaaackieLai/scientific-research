@@ -26,6 +26,9 @@
     .card h3 { font-size: 0.875rem; font-weight: 600; }
     .card p { color: var(--color-muted); font-size: 0.8125rem; line-height: 1.55; }
     .footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(45,49,66,0.10); font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--color-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+
+    .reading-viewport { max-width:100%; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:720px; }
   </style>
 </head>
 <body>
@@ -36,50 +39,60 @@
       <p class="subtitle">Signup volume by acquisition channel over eight weeks. Organic search is both the largest and fastest-growing channel; Direct is the stable baseline.</p>
     </div>
     <div class="diagram-container">
-      <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="line-full-title line-full-desc">
-        <title id="line-full-title">Weekly signups · Organic leads the growth</title>
-        <desc id="line-full-desc">Line chart showing weekly signups from organic, direct, and referral channels across weeks W1 through W8.</desc>
-        <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/></pattern></defs>
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
-        <text transform="rotate(-90 24 230)" x="24" y="230" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">SIGNUPS / WEEK</text>
-        <line x1="80" y1="357" x2="960" y2="357" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-        <line x1="80" y1="293" x2="960" y2="293" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-        <line x1="80" y1="230" x2="960" y2="230" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-        <line x1="80" y1="167" x2="960" y2="167" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-        <line x1="80" y1="103" x2="960" y2="103" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-        <line x1="80" y1="40"  x2="960" y2="40"  stroke="rgba(45,49,66,0.06)" stroke-width="0.8"/>
-        <line x1="80" y1="40" x2="80" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-        <line x1="80" y1="420" x2="960" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-        <text x="72" y="361" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">40</text>
-        <text x="72" y="297" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">80</text>
-        <text x="72" y="234" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">120</text>
-        <text x="72" y="171" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">160</text>
-        <text x="72" y="107" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">200</text>
-        <text x="72" y="44"  fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">240</text>
-        <polyline points="80,349 200,338 320,344 440,325 560,333 680,312 800,322 920,301" fill="none" stroke="#5e7a9b" stroke-width="1.2" stroke-linejoin="round"/>
-        <polyline points="80,293 200,290 320,281 440,278 560,284 680,274 800,270 920,265" fill="none" stroke="#7c8f6f" stroke-width="1.2" stroke-linejoin="round"/>
-        <polygon points="80,230 200,206 320,186 440,164 560,175 680,138 800,111 920,88 920,420 80,420" fill="rgba(191,69,32,0.06)"/>
-        <polyline points="80,230 200,206 320,186 440,164 560,175 680,138 800,111 920,88" fill="none" stroke="#bf4520" stroke-width="1.8" stroke-linejoin="round"/>
-        <circle cx="80" cy="230" r="4" fill="#bf4520"/><circle cx="200" cy="206" r="4" fill="#bf4520"/><circle cx="320" cy="186" r="4" fill="#bf4520"/><circle cx="440" cy="164" r="4" fill="#bf4520"/>
-        <circle cx="560" cy="175" r="4" fill="#bf4520"/><circle cx="680" cy="138" r="4" fill="#bf4520"/><circle cx="800" cy="111" r="4" fill="#bf4520"/><circle cx="920" cy="88" r="4" fill="#bf4520"/>
-        <text x="80" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W1</text>
-        <text x="200" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W2</text>
-        <text x="320" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W3</text>
-        <text x="440" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W4</text>
-        <text x="560" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W5</text>
-        <text x="680" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W6</text>
-        <text x="800" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W7</text>
-        <text x="920" y="440" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">W8</text>
-        <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-        <line x1="40" y1="492" x2="64" y2="492" stroke="#bf4520" stroke-width="1.8"/><circle cx="52" cy="492" r="4" fill="#bf4520"/>
-        <text x="72" y="496" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Organic · focal</text>
-        <line x1="200" y1="492" x2="224" y2="492" stroke="#7c8f6f" stroke-width="1.2"/>
-        <text x="232" y="496" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Direct</text>
-        <line x1="316" y1="492" x2="340" y2="492" stroke="#5e7a9b" stroke-width="1.2"/>
-        <text x="348" y="496" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Referral</text>
-      </svg>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg data-reading-size="24pt" id="new-line" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="line-full-title line-full-desc"><title id="line-full-title">Weekly signups · Organic leads the growth</title>
+        <desc id="line-full-desc">Line chart showing weekly signups from organic, direct, and referral channels across weeks W1 through W8.</desc><defs>
+<marker id="line-tip" viewBox="0 0 12 12" markerWidth="4.2" markerHeight="4.2" refX="11" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#4f5d75"/></marker>
+<marker id="line-hot" viewBox="0 0 12 12" markerWidth="4.2" markerHeight="4.2" refX="11" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#bf4520"/></marker>
+<pattern id="paper-line" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#d8dadd"/></pattern></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#f5f5f5" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="url(#paper-line)" stroke-width="1"/>
+<text x="50" y="35" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="600" font-style="normal" data-role="main" fill="#2d3142">SIGNUPS / WEEK</text>
+<path d="M 127 458.667 L 1203 458.667" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="458.667" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">40</text>
+<path d="M 127 383.333 L 1203 383.333" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="383.333" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">80</text>
+<path d="M 127 308 L 1203 308" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="308" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">120</text>
+<path d="M 127 232.667 L 1203 232.667" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="232.667" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">160</text>
+<path d="M 127 157.333 L 1203 157.333" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="157.333" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">200</text>
+<path d="M 127 82 L 1203 82" fill="none" stroke="#ced0d4" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="82" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">240</text>
+<path d="M 127 82 L 127 534" fill="none" stroke="#4f5d75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 127 534 L 1203 534" fill="none" stroke="#4f5d75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="127,534 127,308 278,279.75 429,255.267 580,228.9 731,242.083 882,198.767 1033,166.75 1184,138.5 1184,534" fill="#bf4520" fill-opacity=".055"/>
+<polyline points="127,449.25 278,436.067 429,443.6 580,421 731,430.417 882,405.933 1033,417.233 1184,392.75" fill="none" stroke="#5e7a9b" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="127,383.333 278,379.567 429,368.267 580,364.5 731,372.033 882,360.733 1033,355.083 1184,349.433" fill="none" stroke="#7c8f6f" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="127,308 278,279.75 429,255.267 580,228.9 731,242.083 882,198.767 1033,166.75 1184,138.5" fill="none" stroke="#bf4520" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="127" cy="308" r="6" fill="#bf4520"/>
+<circle cx="278" cy="279.75" r="6" fill="#bf4520"/>
+<circle cx="429" cy="255.267" r="6" fill="#bf4520"/>
+<circle cx="580" cy="228.9" r="6" fill="#bf4520"/>
+<circle cx="731" cy="242.083" r="6" fill="#bf4520"/>
+<circle cx="882" cy="198.767" r="6" fill="#bf4520"/>
+<circle cx="1033" cy="166.75" r="6" fill="#bf4520"/>
+<circle cx="1184" cy="138.5" r="6" fill="#bf4520"/>
+<text x="127" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W1</text>
+<text x="278" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W2</text>
+<text x="429" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W3</text>
+<text x="580" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W4</text>
+<text x="731" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W5</text>
+<text x="882" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W6</text>
+<text x="1033" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W7</text>
+<text x="1184" y="568" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="main" fill="#4f5d75">W8</text>
+<path d="M 28 610 L 1252 610" fill="none" stroke="#ced0d4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44" y="660" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="600" font-style="normal" data-role="legend" fill="#2d3142">LEGEND</text>
+<path d="M 232 660 L 298 660" fill="none" stroke="#bf4520" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="265" cy="660" r="6" fill="#bf4520"/>
+<text x="314" y="660" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="legend" fill="#2d3142">Organic · focal</text>
+<path d="M 650 660 L 716 660" fill="none" stroke="#7c8f6f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="732" y="660" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="legend" fill="#2d3142">Direct</text>
+<path d="M 977 660 L 1043 660" fill="none" stroke="#5e7a9b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1059" y="660" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="400" font-style="normal" data-role="legend" fill="#2d3142">Referral</text>
+</svg>
+</div>
     </div>
     <div class="cards">
       <div class="card">

@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 840px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2356px; min-width:2356px; max-width:none; height:1698px; }
   </style>
 </head>
 <body>
@@ -58,10 +61,8 @@
     <p class="eyebrow">Sequence · Diagram Design · Special</p>
     <h1>Bearer call with refresh</h1>
 
-    <svg viewBox="0 0 960 720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sequence-oauth-dark-title sequence-oauth-dark-desc">
-      <title id="sequence-oauth-dark-title">Bearer call with refresh</title>
-      <desc id="sequence-oauth-dark-desc">Client calls API with a bearer token. An ALT fragment shows either a valid 200 response or a 401 path that refreshes via Auth and retries.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2356 1698" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sequence-oauth-dark-title sequence-oauth-dark-desc" width="2356" height="1698" data-reading-size="24pt" style=""><title id="sequence-oauth-dark-title">Bearer call with refresh</title><desc id="sequence-oauth-dark-desc">Client calls API with a bearer token. An ALT fragment shows either a valid 200 response or a 401 path that refreshes via Auth and retries.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
         </pattern>
@@ -78,10 +79,13 @@
         <marker id="arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
           <polyline points="0 0, 8 3, 0 6" fill="none" stroke="#bfc0c0" stroke-width="1.2"/>
         </marker>
-      </defs>
+      </defs><g transform="scale(2.4533) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#2d3142"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="960.3391" height="692.129" fill="#2d3142"/>
+      <rect width="960.3391" height="692.129" fill="url(#dots)" opacity="0.55"/>
 
       <line x1="160" y1="128" x2="160" y2="624" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
       <line x1="480" y1="128" x2="480" y2="624" stroke="rgba(245,245,245,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
@@ -94,95 +98,93 @@
       <rect x="476" y="496" width="8" height="64" fill="rgba(245,245,245,0.06)" stroke="#bfc0c0" stroke-width="0.8"/>
 
       <line x1="160" y1="176" x2="476" y2="176" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)"/>
-      <rect x="248" y="160" width="128" height="12" rx="2" fill="#2d3142"/>
-      <text x="312" y="170" fill="#739fdf" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GET /RESOURCE + BEARER</text>
+      <rect x="231.91" y="158.9646" width="160.1801" height="16.6305" rx="2" fill="#2d3142"/>
+      <text x="312" y="170" fill="#739fdf" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(312 167.5) scale(0.4076) translate(-312 -159.5)" style="font-size: 24pt; letter-spacing: 0px;">GET /RESOURCE + BEARER</text>
 
-      <rect x="88" y="208" width="752" height="360" rx="4"
-            fill="rgba(245,245,245,0.04)" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-      <rect x="88" y="208" width="40" height="16" rx="2"
-            fill="#2d3142" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-      <text x="108" y="220" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">ALT</text>
+      <rect x="88" y="208" width="752" height="360" rx="4" fill="rgba(245,245,245,0.04)" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
+      <rect x="88" y="208" width="40" height="16.9836" rx="2" fill="#2d3142" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
+      <text x="108" y="220" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em" data-reading-role="note" transform="translate(0 0)  translate(107.5 217.5) scale(0.4076) translate(-107.5 -211)" style="font-size: 20pt; letter-spacing: 0px;">ALT</text>
 
-      <text x="100" y="244" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.04em">[token valid]</text>
+      <text x="100" y="244" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.04em" data-reading-role="main" transform="translate(0 0)  translate(100 241.5) scale(0.4076) translate(-100 -233.5)" style="font-size: 24pt; letter-spacing: 0px;">[token valid]</text>
 
       <line x1="476" y1="272" x2="168" y2="272" stroke="#f08a59" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
-      <rect x="256" y="256" width="88" height="12" rx="2" fill="#2d3142"/>
-      <text x="300" y="266" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">200 · BODY</text>
+      <rect x="256" y="256" width="88" height="14.9836" rx="2" fill="#2d3142"/>
+      <text x="300" y="266" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(300 263.5) scale(0.4076) translate(-300.671 -257)" style="font-size: 20pt; letter-spacing: 0px;">200 · BODY</text>
 
-      <line x1="96" y1="312" x2="832" y2="312"
-            stroke="rgba(245,245,245,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
+      <line x1="96" y1="312" x2="832" y2="312" stroke="rgba(245,245,245,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
 
-      <text x="100" y="336" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.04em">[else · 401]</text>
+      <text x="100" y="336" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.04em" data-reading-role="main" transform="translate(0 0)  translate(100 333.5) scale(0.4076) translate(-100 -325.5)" style="font-size: 24pt; letter-spacing: 0px;">[else · 401]</text>
 
       <!-- M3: 401 return dashed -->
       <line x1="476" y1="368" x2="168" y2="368" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
-      <rect x="272" y="352" width="56" height="12" rx="2" fill="#2d3142"/>
-      <text x="300" y="362" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">401</text>
+      <rect x="272" y="352" width="56" height="14.9836" rx="2" fill="#2d3142"/>
+      <text x="300" y="362" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(299.5 359.5) scale(0.4076) translate(-300 -353)" style="font-size: 20pt; letter-spacing: 0px;">401</text>
 
       <line x1="164" y1="416" x2="796" y2="416" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)"/>
-      <rect x="408" y="400" width="128" height="12" rx="2" fill="#2d3142"/>
-      <text x="472" y="410" fill="#739fdf" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">POST /TOKEN · REFRESH</text>
+      <rect x="408" y="400" width="128" height="14.9836" rx="2" fill="#2d3142"/>
+      <text x="472" y="410" fill="#739fdf" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(472 407.5) scale(0.4076) translate(-472 -401)" style="font-size: 20pt; letter-spacing: 0px;">POST /TOKEN · REFRESH</text>
 
       <line x1="796" y1="456" x2="168" y2="456" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
-      <rect x="424" y="440" width="96" height="12" rx="2" fill="#2d3142"/>
-      <text x="472" y="450" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">200 · NEW ACCESS</text>
+      <rect x="423.0037" y="440" width="98.0088" height="14.9837" rx="2" fill="#2d3142"/>
+      <text x="472" y="450" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(472 447.5) scale(0.4076) translate(-472 -441)" style="font-size: 20pt; letter-spacing: 0px;">200 · NEW ACCESS</text>
 
       <line x1="164" y1="504" x2="476" y2="504" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)"/>
-      <rect x="248" y="488" width="112" height="12" rx="2" fill="#2d3142"/>
-      <text x="304" y="498" fill="#739fdf" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">GET /RESOURCE · RETRY</text>
+      <rect x="239.8113" y="488" width="128.8631" height="14.9836" rx="2" fill="#2d3142"/>
+      <text x="304" y="498" fill="#739fdf" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(304 495.5) scale(0.4076) translate(-304.6638 -489)" style="font-size: 20pt; letter-spacing: 0px;">GET /RESOURCE · RETRY</text>
 
       <!-- M7: retry 200 return dashed -->
       <line x1="476" y1="544" x2="168" y2="544" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
-      <rect x="256" y="528" width="88" height="12" rx="2" fill="#2d3142"/>
-      <text x="300" y="538" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">200 · BODY</text>
+      <rect x="256" y="528" width="88" height="14.9836" rx="2" fill="#2d3142"/>
+      <text x="300" y="538" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(300 535.5) scale(0.4076) translate(-300.671 -529)" style="font-size: 20pt; letter-spacing: 0px;">200 · BODY</text>
 
       <line x1="164" y1="600" x2="796" y2="600" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
-      <rect x="424" y="584" width="96" height="12" rx="2" fill="#2d3142"/>
-      <text x="472" y="594" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">AUDIT · ASYNC</text>
+      <rect x="422.8794" y="582.9646" width="97.1206" height="16.6305" rx="2" fill="#2d3142"/>
+      <text x="472" y="594" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(471.5 591.5) scale(0.4076) translate(-471.5 -583.5)" style="font-size: 24pt; letter-spacing: 0px;">AUDIT · ASYNC</text>
 
       <rect x="88" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
       <rect x="88" y="72" width="144" height="56" rx="6" fill="rgba(191,192,192,0.10)" stroke="#949eb2" stroke-width="1"/>
-      <rect x="96" y="80" width="32" height="12" rx="2" fill="transparent" stroke="rgba(148,158,178,0.40)" stroke-width="0.8"/>
-      <text x="112" y="89" fill="#949eb2" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">APP</text>
-      <text x="160" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Client</text>
-      <text x="160" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">SPA · SDK</text>
+      <rect x="96" y="79.8532" width="32" height="14.6305" rx="2" fill="transparent" stroke="rgba(148,158,178,0.40)" stroke-width="0.8"/>
+      <text x="112" y="89" fill="#949eb2" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(111.5 87) scale(0.4076) translate(-111.5 -80)" style="font-size: 20pt; letter-spacing: 0px;">APP</text>
+      <text x="160" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(160.4971 100) scale(0.4076) translate(-160.1719 -93)" style="font-size: 24pt; letter-spacing: 0px;">Client</text>
+      <text x="160" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(160.0195 116) scale(0.4076) translate(-160.1702 -110)" style="font-size: 20pt; letter-spacing: 0px;">SPA · SDK</text>
 
       <rect x="408" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
       <rect x="408" y="72" width="144" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
-      <rect x="416" y="80" width="32" height="12" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
-      <text x="432" y="89" fill="#f08a59" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">API</text>
-      <text x="480" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Resource API</text>
-      <text x="480" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">Bearer gate</text>
+      <rect x="416" y="79.8532" width="32" height="14.6305" rx="2" fill="transparent" stroke="rgba(240,138,89,0.50)" stroke-width="0.8"/>
+      <text x="432" y="89" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(431.5 87) scale(0.4076) translate(-431.5 -80)" style="font-size: 20pt; letter-spacing: 0px;">API</text>
+      <text x="480" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.4286)  translate(480 100) scale(0.4076) translate(-480 -93)" style="font-size: 24pt; letter-spacing: 0px;">Resource API</text>
+      <text x="480" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.4286)  translate(480.0225 116) scale(0.4076) translate(-480 -110)" style="font-size: 20pt; letter-spacing: 0px;">Bearer gate</text>
 
       <rect x="728" y="72" width="144" height="56" rx="6" fill="#2d3142"/>
       <rect x="728" y="72" width="144" height="56" rx="6" fill="rgba(245,245,245,0.04)" stroke="#f5f5f5" stroke-width="1"/>
-      <rect x="736" y="80" width="36" height="12" rx="2" fill="transparent" stroke="rgba(245,245,245,0.30)" stroke-width="0.8"/>
-      <text x="754" y="89" fill="#bfc0c0" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">AUTH</text>
-      <text x="800" y="104" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Auth</text>
-      <text x="800" y="119" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">token · refresh</text>
+      <rect x="736" y="79.8532" width="36" height="14.6305" rx="2" fill="transparent" stroke="rgba(245,245,245,0.30)" stroke-width="0.8"/>
+      <text x="754" y="89" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(753.5 87) scale(0.4076) translate(-753.5 -80)" style="font-size: 20pt; letter-spacing: 0px;">AUTH</text>
+      <text x="800" y="104" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(799.5 100) scale(0.4076) translate(-799.5 -93)" style="font-size: 24pt; letter-spacing: 0px;">Auth</text>
+      <text x="800" y="119" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(800.0205 116) scale(0.4076) translate(-800 -110)" style="font-size: 20pt; letter-spacing: 0px;">token · refresh</text>
 
       <line x1="56" y1="648" x2="904" y2="648" stroke="rgba(245,245,245,0.12)" stroke-width="0.8"/>
-      <text x="56" y="664" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+      <text x="56" y="664" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-47.0325 11.1877)  translate(56 661.5) scale(0.4076) translate(-56 -653.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-      <rect x="56" y="680" width="14" height="10" rx="2" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1"/>
-      <text x="76" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Focal / success</text>
+      <rect x="56" y="680" width="14" height="10" rx="2" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1" transform="translate(9.8576 -12.5325) "/>
+      <text x="76" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(7.5262 -12.5161)  translate(76 685) scale(0.4076) translate(-76 -677)" style="font-size: 24pt; letter-spacing: 0px;">Focal / success</text>
 
-      <rect x="200" y="676" width="28" height="18" rx="2" fill="rgba(245,245,245,0.04)" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-      <text x="208" y="688" fill="#bfc0c0" font-size="7" font-family="'Geist Mono', monospace">ALT</text>
-      <text x="236" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Fragment</text>
+      <rect x="200" y="676" width="28" height="18" rx="2" fill="rgba(245,245,245,0.04)" stroke="rgba(245,245,245,0.22)" stroke-width="1" transform="translate(24.0996 -11.0325) "/>
+      <text x="208" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="legend" transform="translate(-18.6826 -13.3123)  translate(207 686) scale(0.4076) translate(-207 -677.5)" style="font-size: 24pt; letter-spacing: 0px;">ALT</text>
+      <text x="236" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(19.7681 -11.0161)  translate(236 685) scale(0.4076) translate(-236 -677)" style="font-size: 24pt; letter-spacing: 0px;">Fragment</text>
 
-      <line x1="320" y1="684" x2="348" y2="684" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)"/>
-      <text x="356" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">HTTP call</text>
+      <line x1="320" y1="684" x2="348" y2="684" stroke="#739fdf" stroke-width="1.2" marker-end="url(#arrow-link)" transform="translate(5.806 -11.5325) "/>
+      <text x="356" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(1.4745 -12.5161)  translate(356 685) scale(0.4076) translate(-356 -677)" style="font-size: 24pt; letter-spacing: 0px;">HTTP call</text>
 
-      <line x1="448" y1="684" x2="476" y2="684" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
-      <text x="484" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Return</text>
+      <line x1="448" y1="684" x2="476" y2="684" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)" transform="translate(-19.5647 -11.5325) "/>
+      <text x="484" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-23.8961 -12.5161)  translate(484 685) scale(0.4076) translate(-484 -677)" style="font-size: 24pt; letter-spacing: 0px;">Return</text>
 
-      <line x1="560" y1="684" x2="588" y2="684" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
-      <text x="596" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Async open</text>
+      <line x1="560" y1="684" x2="588" y2="684" stroke="#bfc0c0" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)" transform="translate(-46.8966 -11.5325) "/>
+      <text x="596" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-49.6357 -12.5161)  translate(595 685) scale(0.4076) translate(-595 -677)" style="font-size: 24pt; letter-spacing: 0px;">Async open</text>
 
-      <line x1="696" y1="684" x2="724" y2="684" stroke="#f08a59" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
-      <text x="732" y="688" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Headline</text>
-    </svg>
+      <line x1="696" y1="684" x2="724" y2="684" stroke="#f08a59" stroke-width="1.4" marker-end="url(#arrow-accent)" transform="translate(-68.2129 -11.5325) "/>
+      <text x="732" y="688" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-72.5444 -12.5161)  translate(732 685) scale(0.4076) translate(-732 -677)" style="font-size: 24pt; letter-spacing: 0px;">Headline</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

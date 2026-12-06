@@ -21,6 +21,9 @@
     .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
     h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
     svg { width: 100%; min-width: 760px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:909px; }
   </style>
 </head>
 <body>
@@ -33,27 +36,28 @@
          so area = π·1.96·v, exactly proportional. scripts/verify-bubble.py
          derives all three maps from the values each bubble declares and flags
          any bubble that disagrees with its peers. -->
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bubble-title bubble-desc">
-      <title id="bubble-title">The biggest risk is not the slowest service</title>
-      <desc id="bubble-desc">Bubble chart of nine services by p95 latency and error rate on zero-based axes, bubble area proportional to requests per second; Payments carries near-peak traffic at the highest error rate.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 909" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bubble-title bubble-desc" width="1280" height="909" data-reading-size="24pt" style=""><title id="bubble-title">The biggest risk is not the slowest service</title><desc id="bubble-desc">Bubble chart of nine services by p95 latency and error rate on zero-based axes, bubble area proportional to requests per second; Payments carries near-peak traffic at the highest error rate.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(1.28) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#f5f5f5"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="710.1563" fill="#f5f5f5"/>
+      <rect width="1000" height="710.1563" fill="url(#dots)" opacity="0.55"/>
 
       <!-- Axis captions -->
-      <text transform="rotate(-90 24 230)" x="24" y="230" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">ERROR RATE, %</text>
-      <text x="520" y="492" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">P95 LATENCY, MS</text>
+      <text transform="translate(0 0) rotate(-90 24 230) translate(24.0811 228) scale(0.7813) translate(-24.2031 -219.5)" x="24" y="230" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;">ERROR RATE, %</text>
+      <text x="520" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" transform="translate(0 -5.0156)  translate(520 490) scale(0.7813) translate(-520 -481.5)" style="font-size: 24pt; letter-spacing: 0px;">P95 LATENCY, MS</text>
 
       <!-- Gridlines, same positions as the parent scatter -->
       <line x1="80" y1="325" x2="960" y2="325" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="80" y1="230" x2="960" y2="230" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="80" y1="135" x2="960" y2="135" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-      <line x1="80" y1="40"  x2="960" y2="40"  stroke="rgba(45,49,66,0.06)" stroke-width="0.8"/>
+      <line x1="80" y1="40" x2="960" y2="40" stroke="rgba(45,49,66,0.06)" stroke-width="0.8"/>
       <line x1="256" y1="40" x2="256" y2="420" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="432" y1="40" x2="432" y2="420" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="608" y1="40" x2="608" y2="420" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
@@ -68,18 +72,18 @@
            the tick claims to sit at. verify-bubble.py cross-checks each against
            the scale the bubbles themselves describe, so the printed axis and
            the drawn positions cannot drift apart. -->
-      <text data-tick="y" data-value="1" x="72" y="329" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">1</text>
-      <text data-tick="y" data-value="2" x="72" y="234" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">2</text>
-      <text data-tick="y" data-value="3" x="72" y="139" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">3</text>
-      <text data-tick="y" data-value="4" x="72" y="44"  fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">4</text>
-      <text data-tick="y" data-value="0" x="72" y="424" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">0</text>
+      <text data-tick="y" data-value="1" x="72" y="329" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 326.5) scale(0.7813) translate(-72 -318.5)" style="font-size: 24pt; letter-spacing: 0px;">1</text>
+      <text data-tick="y" data-value="2" x="72" y="234" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 231.5) scale(0.7813) translate(-72 -223.5)" style="font-size: 24pt; letter-spacing: 0px;">2</text>
+      <text data-tick="y" data-value="3" x="72" y="139" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 136.5) scale(0.7813) translate(-72 -128.5)" style="font-size: 24pt; letter-spacing: 0px;">3</text>
+      <text data-tick="y" data-value="4" x="72" y="44" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 41.5) scale(0.7813) translate(-72.4062 -33.5)" style="font-size: 24pt; letter-spacing: 0px;">4</text>
+      <text data-tick="y" data-value="0" x="72" y="424" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 421.5) scale(0.7813) translate(-72 -413.5)" style="font-size: 24pt; letter-spacing: 0px;">0</text>
 
-      <text data-tick="x" data-value="0"   x="80"  y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">0</text>
-      <text data-tick="x" data-value="100" x="256" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">100</text>
-      <text data-tick="x" data-value="200" x="432" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">200</text>
-      <text data-tick="x" data-value="300" x="608" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">300</text>
-      <text data-tick="x" data-value="400" x="784" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">400</text>
-      <text data-tick="x" data-value="500" x="960" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">500</text>
+      <text data-tick="x" data-value="0" x="80" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(3.5714 0)  translate(80.2969 437.5) scale(0.7813) translate(-80 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">0</text>
+      <text data-tick="x" data-value="100" x="256" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(256.2969 437.5) scale(0.7813) translate(-256 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">100</text>
+      <text data-tick="x" data-value="200" x="432" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(432.2969 437.5) scale(0.7813) translate(-432 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">200</text>
+      <text data-tick="x" data-value="300" x="608" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(608.2969 437.5) scale(0.7813) translate(-608 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">300</text>
+      <text data-tick="x" data-value="400" x="784" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(783.7969 437.5) scale(0.7813) translate(-784 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">400</text>
+      <text data-tick="x" data-value="500" x="960" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(960.2969 437.5) scale(0.7813) translate(-960 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">500</text>
 
       <!-- ─── BUBBLES, drawn LARGEST FIRST so a small bubble can never be buried
            under a big one. AREA carries the third value, never radius: a radius
@@ -123,25 +127,26 @@
            giant that is healthy and the sliver that is slow. Each label is
            bound to its bubble by data-name, so verify-bubble.py can prove it
            sits nearer its own bubble than anyone else's. -->
-      <rect x="506" y="99" width="64" height="12" rx="2" fill="#f5f5f5"/>
-      <text data-name="Payments" data-role="label" x="538" y="108" fill="#2d3142" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">PAYMENTS</text>
+      <rect x="480.7308" y="89.1412" width="114.6563" height="32.125" rx="2" fill="#f5f5f5"/>
+      <text data-name="Payments" data-role="label" x="538" y="108" fill="#2d3142" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em" data-reading-role="main" transform="translate(0 0)  translate(538.0589 105.5) scale(0.7813) translate(-538 -97.5)" style="font-size: 24pt; letter-spacing: 0px;">PAYMENTS</text>
 
-      <rect x="198" y="316" width="64" height="12" rx="2" fill="#f5f5f5"/>
-      <text data-name="Gateway" data-role="label" x="230" y="325" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">GATEWAY</text>
+      <rect x="179.4454" y="306.1412" width="102.1582" height="32.125" rx="2" fill="#f5f5f5"/>
+      <text data-name="Gateway" data-role="label" x="230" y="325" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em" data-reading-role="main" transform="translate(0 0)  translate(230.0572 322.5) scale(0.7813) translate(-230.2031 -314.5)" style="font-size: 24pt; letter-spacing: 0px;">GATEWAY</text>
 
-      <rect x="858" y="347" width="64" height="12" rx="2" fill="#f5f5f5"/>
-      <text data-name="Reports" data-role="label" x="890" y="356" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">REPORTS</text>
+      <rect x="839.6041" y="337.1412" width="100.9063" height="32.125" rx="2" fill="#f5f5f5"/>
+      <text data-name="Reports" data-role="label" x="890" y="356" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em" data-reading-role="main" transform="translate(0 0)  translate(890.0572 353.5) scale(0.7813) translate(-890 -345.5)" style="font-size: 24pt; letter-spacing: 0px;">REPORTS</text>
 
       <!-- Legend -->
       <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-      <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-      <text x="960" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end">P95 VS ERROR RATE, BUBBLE AREA ∝ REQUESTS PER SECOND · BOTH AXES START AT ZERO · ILLUSTRATIVE FIGURES, NOT MEASURED SERVICES</text>
+      <text x="40" y="478" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.8125 59.5782)  translate(40 475.5) scale(0.7813) translate(-40 -467.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
+      <text x="960" y="478" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end" data-reading-role="legend" transform="translate(-183.1137 171.2677)  translate(960.1137 475.5) scale(0.7813) translate(-960 -507.5)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="960" dy="0">P95 VS ERROR RATE, BUBBLE AREA ∝ REQUESTS PER SECOND · </tspan><tspan x="960" dy="1.25em">BOTH AXES START AT ZERO · ILLUSTRATIVE FIGURES, NOT </tspan><tspan x="960" dy="1.25em">MEASURED SERVICES</tspan></text>
 
-      <circle cx="52" cy="490" r="6" fill="rgba(191,69,32,0.15)" stroke="#bf4520" stroke-width="1.2"/>
-      <text x="68" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Payments · focal, highest error rate at near-peak traffic</text>
-      <circle cx="660" cy="490" r="5" fill="rgba(45,49,66,0.23)" stroke="#4f5d75" stroke-width="1"/>
-      <text x="676" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Service · faintest fill is the largest bubble</text>
-    </svg>
+      <circle cx="52" cy="490" r="6" fill="rgba(191,69,32,0.15)" stroke="#bf4520" stroke-width="1.2" transform="translate(80.4756 44.2818) "/>
+      <text x="68" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(77.5068 43.6875)  translate(68 491) scale(0.7813) translate(-68 -483)" style="font-size: 24pt; letter-spacing: 0px;">Payments · focal, highest error rate at near-peak traffic</text>
+      <circle cx="660" cy="490" r="5" fill="rgba(45,49,66,0.23)" stroke="#4f5d75" stroke-width="1" transform="translate(-637.8125 85.0006) "/>
+      <text x="676" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-641.7813 84.4062)  translate(676 491) scale(0.7813) translate(-676 -483)" style="font-size: 24pt; letter-spacing: 0px;">Service · faintest fill is the largest bubble</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:726px; }
   </style>
 </head>
 <body>
@@ -58,17 +61,18 @@
     <p class="eyebrow">Quadrant · Diagram Design</p>
     <h1>Content ideas · Impact × Effort</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="quadrant-dark-title quadrant-dark-desc">
-      <title id="quadrant-dark-title">Content ideas · Impact × Effort</title>
-      <desc id="quadrant-dark-desc">Impact-effort matrix showing eight content projects across do first, major projects, quick wins, and avoid quadrants.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 726" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="quadrant-dark-title quadrant-dark-desc" width="1280" height="726" data-reading-size="24pt" style=""><title id="quadrant-dark-title">Content ideas · Impact × Effort</title><desc id="quadrant-dark-desc">Impact-effort matrix showing eight content projects across do first, major projects, quick wins, and avoid quadrants.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.28) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="567.1875" fill="#2d3142"/>
+        <rect width="1000" height="567.1875" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Quadrant backgrounds (very subtle, only coral on DO FIRST) -->
         <rect x="120" y="80" width="380" height="170" fill="rgba(240,138,89,0.03)"/>
@@ -78,58 +82,59 @@
         <line x1="500" y1="80" x2="500" y2="420" stroke="rgba(245,245,245,0.45)" stroke-width="1"/>
 
         <!-- Axis end labels -->
-        <text x="880" y="266" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em">HIGH EFFORT →</text>
-        <text x="120" y="266" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">← LOW EFFORT</text>
-        <text x="512" y="80" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">↑ HIGH IMPACT</text>
-        <text x="512" y="432" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">↓ LOW IMPACT</text>
+        <text x="880" y="266" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(880 263.5) scale(0.7813) translate(-880.4062 -255.5)" style="font-size: 24pt; letter-spacing: 0px;">HIGH EFFORT →</text>
+        <text x="120" y="266" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(119 263.5) scale(0.7813) translate(-120 -255.5)" style="font-size: 24pt; letter-spacing: 0px;">← LOW EFFORT</text>
+        <text x="512" y="80" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(512 77.5) scale(0.7813) translate(-512 -69.5)" style="font-size: 24pt; letter-spacing: 0px;">↑ HIGH IMPACT</text>
+        <text x="512" y="432" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(512 429.5) scale(0.7813) translate(-512 -421.5)" style="font-size: 24pt; letter-spacing: 0px;">↓ LOW IMPACT</text>
 
         <!-- Quadrant corner labels -->
-        <text x="140" y="104" fill="#f08a59" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.18em" font-weight="600">DO FIRST</text>
-        <text x="860" y="104" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">MAJOR PROJECTS</text>
-        <text x="140" y="412" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.18em">QUICK WINS</text>
-        <text x="860" y="412" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em">AVOID</text>
+        <text x="140" y="104" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" font-weight="600" data-reading-role="note" transform="translate(0 0)  translate(140 101) scale(0.7813) translate(-140 -95)" style="font-size: 20pt; letter-spacing: 0px;">DO FIRST</text>
+        <text x="860" y="104" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 10.7143)  translate(860 101) scale(0.7813) translate(-860 -93.5)" style="font-size: 24pt; letter-spacing: 0px;">MAJOR PROJECTS</text>
+        <text x="140" y="412" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(139 409) scale(0.7813) translate(-140 -401.5)" style="font-size: 24pt; letter-spacing: 0px;">QUICK WINS</text>
+        <text x="860" y="412" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 7.1429)  translate(860 409) scale(0.7813) translate(-860 -401.5)" style="font-size: 24pt; letter-spacing: 0px;">AVOID</text>
 
         <!-- Items: TL (Do First) -->
         <!-- coral focal -->
         <circle cx="220" cy="140" r="6" fill="#f08a59"/>
-        <text x="232" y="144" fill="#f5f5f5" font-size="11" font-weight="600" font-family="'Geist', sans-serif">Schematic skill v4</text>
+        <text x="232" y="144" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(232 140) scale(0.7813) translate(-232 -133)" style="font-size: 24pt; letter-spacing: 0px;">Schematic skill v4</text>
 
         <circle cx="320" cy="200" r="4" fill="#f5f5f5"/>
-        <text x="332" y="204" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Update changelog</text>
+        <text x="332" y="204" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-35.3325 0)  translate(332 200) scale(0.7813) translate(-332 -193)" style="font-size: 24pt; letter-spacing: 0px;">Update changelog</text>
 
         <!-- Items: TR (Major Projects) -->
         <circle cx="620" cy="140" r="4" fill="#f5f5f5"/>
-        <text x="632" y="144" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Design v4 refresh</text>
+        <text x="632" y="144" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 7.1429)  translate(632 140) scale(0.7813) translate(-632 -133)" style="font-size: 24pt; letter-spacing: 0px;">Design v4 refresh</text>
 
         <circle cx="760" cy="180" r="4" fill="#f5f5f5"/>
-        <text x="772" y="184" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">New publication</text>
+        <text x="772" y="184" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(772 180) scale(0.7813) translate(-772 -173)" style="font-size: 24pt; letter-spacing: 0px;">New publication</text>
 
         <!-- Items: BL (Quick Wins) -->
         <circle cx="260" cy="320" r="4" fill="#f5f5f5"/>
-        <text x="272" y="324" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Fix footer link</text>
+        <text x="272" y="324" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(272 320) scale(0.7813) translate(-272 -313)" style="font-size: 24pt; letter-spacing: 0px;">Fix footer link</text>
 
         <circle cx="360" cy="380" r="4" fill="#f5f5f5"/>
-        <text x="372" y="384" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Update OG tags</text>
+        <text x="372" y="384" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(372 380) scale(0.7813) translate(-372 -373)" style="font-size: 24pt; letter-spacing: 0px;">Update OG tags</text>
 
         <!-- Items: BR (Avoid) -->
         <circle cx="640" cy="380" r="4" fill="#f5f5f5"/>
-        <text x="652" y="384" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Rewrite build pipeline</text>
+        <text x="652" y="384" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(652 380) scale(0.7813) translate(-652 -373)" style="font-size: 24pt; letter-spacing: 0px;">Rewrite build pipeline</text>
 
         <circle cx="780" cy="320" r="4" fill="#f5f5f5"/>
-        <text x="792" y="324" fill="#bfc0c0" font-size="11" font-family="'Geist', sans-serif">Port to Nuxt</text>
+        <text x="792" y="324" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(792 320) scale(0.7813) translate(-792 -313)" style="font-size: 24pt; letter-spacing: 0px;">Port to Nuxt</text>
 
         <!-- Legend -->
         <line x1="40" y1="456" x2="960" y2="456" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-        <text x="40" y="472" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="472" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.8125 26.4838)  translate(40 469.5) scale(0.7813) translate(-40 -461.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <circle cx="52" cy="488" r="6" fill="#f08a59"/>
-        <text x="68" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Start tomorrow</text>
+        <circle cx="52" cy="488" r="6" fill="#f08a59" transform="translate(80.4756 7.1875) "/>
+        <text x="68" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(77.5068 6.5932)  translate(68 489) scale(0.7813) translate(-68 -481)" style="font-size: 24pt; letter-spacing: 0px;">Start tomorrow</text>
 
-        <circle cx="192" cy="488" r="4" fill="#f5f5f5"/>
-        <text x="208" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Candidate project</text>
+        <circle cx="192" cy="488" r="4" fill="#f5f5f5" transform="translate(148.9434 7.1875) "/>
+        <text x="208" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(143.9746 6.5932)  translate(208 489) scale(0.7813) translate(-208 -481)" style="font-size: 24pt; letter-spacing: 0px;">Candidate project</text>
 
-        <text x="336" y="492" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Position is the signal. Colour is reserved for the single action item.</text>
-      </svg>
+        <text x="336" y="492" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(-318.8125 47.3119)  translate(336 489) scale(0.7813) translate(-336 -481)" style="font-size: 24pt; letter-spacing: 0px;">Position is the signal. Colour is reserved for the single action item.</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

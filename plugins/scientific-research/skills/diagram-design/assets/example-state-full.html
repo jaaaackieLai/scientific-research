@@ -28,6 +28,9 @@
     .card li { margin-bottom: 0.3rem; padding-left: 0.875rem; position: relative; }
     .card li::before { content: '—'; position: absolute; left: 0; color: rgba(45,49,66,0.25); font-size: 0.75rem; }
     .footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(45,49,66,0.10); font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--color-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2240px; min-width:2240px; max-width:none; height:1031px; }
   </style>
 </head>
 <body>
@@ -39,19 +42,20 @@
     </div>
 
     <div class="diagram-container">
-      <svg viewBox="0 0 1000 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="state-full-title state-full-desc">
-        <title id="state-full-title">Article lifecycle</title>
-        <desc id="state-full-desc">State machine showing an article moving from Draft through In Review and Published to Archived, including rejection and revision.</desc>
-        <defs>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2240 1031" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="state-full-title state-full-desc" width="2240" height="1031" data-reading-size="24pt" style=""><title id="state-full-title">Article lifecycle</title><desc id="state-full-desc">State machine showing an article moving from Draft through In Review and Published to Archived, including rejection and revision.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
           <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
           <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
-        </defs>
+        </defs><g transform="scale(2.24) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="460.2679" fill="#f5f5f5"/>
+        <rect width="1000" height="460.2679" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Transitions (drawn first) -->
         <!-- Start → Draft -->
@@ -68,61 +72,62 @@
         <path d="M 420 160 C 420 96, 200 96, 200 160" fill="none" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
 
         <!-- Transition labels -->
-        <rect x="172" y="184" width="48" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="196" y="194" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CREATE</text>
+        <rect x="172" y="183.6247" width="48" height="15.7857" rx="2" fill="#f5f5f5"/>
+        <text x="196" y="194" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(196 191.5) scale(0.4464) translate(-196 -185)" style="font-size: 20pt; letter-spacing: 0px;">CREATE</text>
 
-        <rect x="288" y="184" width="48" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="312" y="194" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SUBMIT</text>
+        <rect x="287.106" y="182.2943" width="49.9346" height="18.7857" rx="2" fill="#f5f5f5"/>
+        <text x="312" y="194" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(312 191.5) scale(0.4464) translate(-312 -183.5)" style="font-size: 24pt; letter-spacing: 0px;">SUBMIT</text>
 
-        <rect x="500" y="184" width="60" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="530" y="194" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">APPROVE</text>
+        <rect x="499.8995" y="182.2943" width="60.1005" height="18.7857" rx="2" fill="#f5f5f5"/>
+        <text x="530" y="194" fill="#bf4520" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(529.5 191.5) scale(0.4464) translate(-529.5 -183.5)" style="font-size: 24pt; letter-spacing: 0px;">APPROVE</text>
 
-        <rect x="612" y="264" width="56" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="640" y="274" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">EXPIRE</text>
+        <rect x="612" y="262.2943" width="56" height="18.7857" rx="2" fill="#f5f5f5"/>
+        <text x="640" y="274" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(640 271.5) scale(0.4464) translate(-640 -263.5)" style="font-size: 24pt; letter-spacing: 0px;">EXPIRE</text>
 
-        <rect x="620" y="416" width="40" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="640" y="426" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">PURGE</text>
+        <rect x="619.0279" y="414.2944" width="41.9442" height="18.7857" rx="2" fill="#f5f5f5"/>
+        <text x="640" y="426" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(640 423.5) scale(0.4464) translate(-640 -415.5)" style="font-size: 24pt; letter-spacing: 0px;">PURGE</text>
 
         <!-- Reject label on curved path -->
-        <rect x="276" y="92" width="80" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="316" y="102" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">REJECT · REVISE</text>
+        <rect x="255.7701" y="90.2943" width="120.4598" height="18.7857" rx="2" fill="#f5f5f5"/>
+        <text x="316" y="102" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(316 99.5) scale(0.4464) translate(-316 -91.5)" style="font-size: 24pt; letter-spacing: 0px;">REJECT · REVISE</text>
 
         <!-- Start dot (filled ink) -->
         <circle cx="60" cy="200" r="6" fill="#2d3142"/>
 
         <!-- State: Draft -->
         <rect x="120" y="160" width="160" height="80" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="128" y="168" width="40" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-        <text x="148" y="177" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
-        <text x="200" y="208" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Draft</text>
-        <text x="200" y="224" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">unpublished</text>
+        <rect x="128" y="167.1247" width="40" height="15.7857" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="148" y="177" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(148 175) scale(0.4464) translate(-148 -168)" style="font-size: 20pt; letter-spacing: 0px;">STATE</text>
+        <text x="200" y="208" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 6.8571)  translate(200.1675 203) scale(0.4464) translate(-200.1719 -197)" style="font-size: 24pt; letter-spacing: 0px;">Draft</text>
+        <text x="200" y="224" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 6.8571)  translate(200.0225 221) scale(0.4464) translate(-200 -215)" style="font-size: 20pt; letter-spacing: 0px;">unpublished</text>
 
         <!-- State: In Review -->
         <rect x="340" y="160" width="160" height="80" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="348" y="168" width="40" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-        <text x="368" y="177" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
-        <text x="420" y="208" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">In Review</text>
-        <text x="420" y="224" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">awaiting approval</text>
+        <rect x="348" y="167.1247" width="40" height="15.7857" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="368" y="177" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(368 175) scale(0.4464) translate(-368 -168)" style="font-size: 20pt; letter-spacing: 0px;">STATE</text>
+        <text x="420" y="208" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(420.5479 203) scale(0.4464) translate(-420.5547 -197)" style="font-size: 24pt; letter-spacing: 0px;">In Review</text>
+        <text x="420" y="224" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(420.0234 221) scale(0.4464) translate(-420 -215)" style="font-size: 20pt; letter-spacing: 0px;">awaiting approval</text>
 
         <!-- State: Published (focal coral) -->
         <rect x="560" y="160" width="160" height="80" rx="8" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <rect x="568" y="168" width="40" height="12" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
-        <text x="588" y="177" fill="#bf4520" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
-        <text x="640" y="208" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Published</text>
-        <text x="640" y="224" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">live on site</text>
+        <rect x="568" y="167.1247" width="40" height="15.7857" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
+        <text x="588" y="177" fill="#bf4520" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(588 175) scale(0.4464) translate(-588 -168)" style="font-size: 20pt; letter-spacing: 0px;">STATE</text>
+        <text x="640" y="208" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(640 203) scale(0.4464) translate(-640 -197)" style="font-size: 24pt; letter-spacing: 0px;">Published</text>
+        <text x="640" y="224" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(640.02 221) scale(0.4464) translate(-640 -215)" style="font-size: 20pt; letter-spacing: 0px;">live on site</text>
 
         <!-- State: Archived -->
         <rect x="560" y="300" width="160" height="100" rx="8" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <rect x="568" y="308" width="40" height="12" rx="2" fill="transparent" stroke="rgba(79,93,117,0.50)" stroke-width="0.8"/>
-        <text x="588" y="317" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
-        <text x="640" y="348" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Archived</text>
-        <text x="640" y="364" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">noindex · hidden</text>
-        <text x="640" y="382" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">redirect retained</text>
+        <rect x="568" y="307.1247" width="40" height="15.7857" rx="2" fill="transparent" stroke="rgba(79,93,117,0.50)" stroke-width="0.8"/>
+        <text x="588" y="317" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(588 315) scale(0.4464) translate(-588 -308)" style="font-size: 20pt; letter-spacing: 0px;">STATE</text>
+        <text x="640" y="348" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(639.5 343) scale(0.4464) translate(-639.5 -337)" style="font-size: 24pt; letter-spacing: 0px;">Archived</text>
+        <text x="640" y="364" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(640.0259 361) scale(0.4464) translate(-640 -355)" style="font-size: 20pt; letter-spacing: 0px;">noindex · hidden</text>
+        <text x="640" y="382" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(640.0234 379) scale(0.4464) translate(-640 -373)" style="font-size: 20pt; letter-spacing: 0px;">redirect retained</text>
 
         <!-- End ring dot -->
         <circle cx="640" cy="440" r="8" fill="none" stroke="#2d3142" stroke-width="1"/>
         <circle cx="640" cy="440" r="5" fill="#2d3142"/>
-      </svg>
+      </g></svg>
+</div>
     </div>
 
     <div class="cards">

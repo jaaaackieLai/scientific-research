@@ -1,0 +1,391 @@
+{
+  "groups": {
+    "架構與流程": [
+      {
+        "id": "architecture",
+        "name": "架構圖",
+        "en": "Architecture",
+        "topic": "內容網站",
+        "read": "沿箭頭看讀者請求經過哪些元件，再看外框圈住哪些服務。"
+      },
+      {
+        "id": "flowchart",
+        "name": "決策流程圖",
+        "en": "Flowchart",
+        "topic": "要把這項工作寫成技能嗎？",
+        "read": "沿著「是」或「否」走，就能看見不同條件導向哪個結果。"
+      },
+      {
+        "id": "architecture-delta",
+        "name": "架構差異圖",
+        "en": "Architecture delta",
+        "topic": "訂單系統改版",
+        "read": "對照改版前後的兩幅圖，找出新增、移除與改接的元件。"
+      },
+      {
+        "id": "data-flow",
+        "name": "資料流圖",
+        "en": "Data flow",
+        "topic": "分析資料管線",
+        "read": "從資料來源開始，追蹤各個角色如何處理與交付資料。"
+      },
+      {
+        "id": "layers",
+        "name": "分層圖",
+        "en": "Layer stack",
+        "topic": "AI 應用程式",
+        "read": "逐層看各層負責的工作，以及上層使用哪些下層能力。"
+      },
+      {
+        "id": "process",
+        "name": "作業流程圖",
+        "en": "Process",
+        "topic": "四個團隊處理一筆訂單",
+        "read": "沿處理順序往下讀，留意每一步將什麼交給下一步。"
+      },
+      {
+        "id": "swimlane",
+        "name": "泳道圖",
+        "en": "Swimlane",
+        "topic": "文章發布流程",
+        "read": "先找到負責人的泳道。箭頭跨過泳道時，工作就換手了。"
+      },
+      {
+        "id": "sequence",
+        "name": "序列圖",
+        "en": "Sequence",
+        "topic": "快取未命中時讀取文章",
+        "read": "由上往下看訊息順序。橫向箭頭指出誰發送、誰接收。"
+      },
+      {
+        "id": "state",
+        "name": "狀態機圖",
+        "en": "State machine",
+        "topic": "文章生命週期",
+        "read": "每個節點代表文章的一種狀態。箭頭標明改變狀態的事件。"
+      }
+    ],
+    "系統與資料平台": [
+      {
+        "id": "it-state",
+        "name": "IT 現況圖",
+        "en": "IT current-state",
+        "topic": "零售商的既有報表系統",
+        "read": "從各部門使用的系統，看資料目前如何轉交。"
+      },
+      {
+        "id": "high-level",
+        "name": "資料平台全貌圖",
+        "en": "High-Level",
+        "topic": "端到端資料平台",
+        "read": "先辨識平台邊界，再找運算、儲存與服務的位置。"
+      },
+      {
+        "id": "deployment",
+        "name": "部署圖",
+        "en": "Deployment",
+        "topic": "正式環境的結帳服務",
+        "read": "沿環境與主機的邊界，找出每個服務實際在哪裡執行。"
+      },
+      {
+        "id": "dp-integration",
+        "name": "資料平台整合圖",
+        "en": "DP integration",
+        "topic": "資料平台的來源與使用端",
+        "read": "從來源經過平台核心，追蹤資料最後送往哪個使用端。"
+      },
+      {
+        "id": "medallion",
+        "name": "資料品質分層圖",
+        "en": "Medallion",
+        "topic": "五層電商分析資料",
+        "read": "看原始資料如何逐層整理，以及各層能提供何種資料。"
+      }
+    ],
+    "結構與關係": [
+      {
+        "id": "nested",
+        "name": "包含關係圖",
+        "en": "Nested",
+        "topic": "專案指引的適用範圍",
+        "read": "觀察外框包住哪些內框。包含關係代表規則的適用範圍。"
+      },
+      {
+        "id": "tree",
+        "name": "樹狀圖",
+        "en": "Tree",
+        "topic": "技能分類",
+        "read": "從根節點循分支找子類別。每條線連接一組上下層分類。"
+      },
+      {
+        "id": "org-chart",
+        "name": "組織圖",
+        "en": "Org chart",
+        "topic": "代理團隊的責任分工",
+        "read": "先找負責人，再往下看任務分派給哪些角色。"
+      },
+      {
+        "id": "dependency",
+        "name": "依賴關係圖",
+        "en": "Dependency graph",
+        "topic": "TypeScript 套件依賴",
+        "read": "沿連線追蹤套件依賴，找出多個套件共同使用的元件。"
+      },
+      {
+        "id": "er",
+        "name": "實體關係圖",
+        "en": "ER / data model",
+        "topic": "內容平台的資料模型",
+        "read": "先讀實體名稱，再從連線兩端看實體間的關係與數量。"
+      },
+      {
+        "id": "uml-class",
+        "name": "UML 類別圖",
+        "en": "UML class",
+        "topic": "支付系統的類別",
+        "read": "方框列出類別與操作。連線區分類別間的繼承與組合。"
+      },
+      {
+        "id": "db-schema",
+        "name": "資料庫結構圖",
+        "en": "Database schema",
+        "topic": "商務與帳務資料表",
+        "read": "從欄位、資料型別與外鍵，找出資料表如何相連。"
+      },
+      {
+        "id": "dp-security-matrix",
+        "name": "資料平台權限矩陣",
+        "en": "DP security matrix",
+        "topic": "資料平台的存取權限",
+        "read": "找出角色所在的列，再沿欄核對各元件允許的操作。"
+      }
+    ],
+    "時程與使用者體驗": [
+      {
+        "id": "timeline",
+        "name": "時間軸",
+        "en": "Timeline",
+        "topic": "十四個月的產品里程碑",
+        "read": "依事件在時間軸上的位置，讀出先後次序與間隔。"
+      },
+      {
+        "id": "gantt",
+        "name": "甘特圖",
+        "en": "Gantt",
+        "topic": "十二週的產品上市計畫",
+        "read": "橫條兩端標示起訖時間。上下對照可看出任務是否重疊。"
+      },
+      {
+        "id": "kanban",
+        "name": "看板",
+        "en": "Kanban",
+        "topic": "平台團隊的工作",
+        "read": "每一欄代表工作狀態。看卡片集中在哪裡，以及哪些卡片受阻。"
+      },
+      {
+        "id": "journey",
+        "name": "使用者旅程圖",
+        "en": "User journey",
+        "topic": "從試用到付費的第一週",
+        "read": "按階段對照使用者的行動與感受，找出體驗轉折。"
+      },
+      {
+        "id": "service-blueprint",
+        "name": "服務藍圖",
+        "en": "Service blueprint",
+        "topic": "試用轉付費的幕後流程",
+        "read": "沿可見性分界線，對照使用者看到的服務與幕後作業。"
+      },
+      {
+        "id": "story-map",
+        "name": "使用者故事地圖",
+        "en": "Story map",
+        "topic": "報表功能的首版範圍",
+        "read": "先讀使用流程，再看發布分界線決定哪些功能進入首版。"
+      }
+    ],
+    "概念與決策": [
+      {
+        "id": "loop",
+        "name": "循環圖",
+        "en": "Loop",
+        "topic": "自我改進的循環",
+        "read": "沿箭頭走一圈，找出哪個步驟把結果送回起點。"
+      },
+      {
+        "id": "fishbone",
+        "name": "魚骨圖",
+        "en": "Fishbone",
+        "topic": "結帳延遲的成因",
+        "read": "從主幹旁的分支讀出候選原因，再看它們指向哪個問題。"
+      },
+      {
+        "id": "venn",
+        "name": "文氏圖",
+        "en": "Venn",
+        "topic": "好設計的三項條件",
+        "read": "每個圓代表一個集合。重疊區代表同時符合的條件。"
+      },
+      {
+        "id": "quadrant",
+        "name": "象限圖",
+        "en": "Quadrant",
+        "topic": "內容提案的影響與成本",
+        "read": "先讀兩個座標軸，再看各提案落在哪個象限。"
+      },
+      {
+        "id": "pyramid",
+        "name": "金字塔圖／漏斗圖",
+        "en": "Pyramid / funnel",
+        "topic": "內容的長期價值",
+        "read": "本例採金字塔構圖。由底往上讀，可區分內容的不同層級。"
+      },
+      {
+        "id": "wardley",
+        "name": "Wardley 價值鏈圖",
+        "en": "Wardley map",
+        "topic": "AI 助理產品",
+        "read": "縱向看元件與使用者的距離，橫向看元件的成熟程度。"
+      }
+    ],
+    "空間與組裝": [
+      {
+        "id": "exploded",
+        "name": "軸測分解圖",
+        "en": "Exploded axonometric",
+        "topic": "應用程式的三層結構",
+        "read": "各層沿同一軸線拉開，可以看見組成部分與堆疊順序。"
+      },
+      {
+        "id": "axonometric-plan",
+        "name": "軸測平面圖",
+        "en": "Axonometric plan",
+        "topic": "辦公室座位配置",
+        "read": "順著地面與隔間辨識區域，查看團隊之間的空間位置。"
+      }
+    ],
+    "數值與分布": [
+      {
+        "id": "bar",
+        "name": "長條圖",
+        "en": "Bar chart",
+        "topic": "八個開發週期的完成量",
+        "read": "比較各長條的長度，找出完成量最高與最低的週期。"
+      },
+      {
+        "id": "waterfall",
+        "name": "瀑布圖",
+        "en": "Waterfall",
+        "topic": "兩個年度的雲端預算",
+        "read": "從起始總額沿著增減項目往右讀，到達最終總額。"
+      },
+      {
+        "id": "treemap",
+        "name": "矩形式樹狀圖",
+        "en": "Treemap",
+        "topic": "六大洲的人口占比",
+        "read": "面積表示人口占比。先比較大區塊，再看區塊內部。"
+      },
+      {
+        "id": "heatmap",
+        "name": "熱圖",
+        "en": "Heatmap",
+        "topic": "各服務的持續整合失敗率",
+        "read": "先找服務與開發週期的交點，再依色階讀出失敗率。"
+      },
+      {
+        "id": "line",
+        "name": "折線圖",
+        "en": "Line chart",
+        "topic": "每週的註冊人數",
+        "read": "沿著同一條線看時間趨勢，再比較不同來源的變化。"
+      },
+      {
+        "id": "scatter",
+        "name": "散佈圖",
+        "en": "Scatter plot",
+        "topic": "十二個團隊的部署指標",
+        "read": "每一點代表一個團隊。點的位置顯示兩項指標的關係。"
+      },
+      {
+        "id": "sankey",
+        "name": "桑基圖",
+        "en": "Sankey",
+        "topic": "持續整合的運算時間",
+        "read": "流帶寬度代表運算時間。沿著分流看時間用到哪裡。"
+      },
+      {
+        "id": "radar",
+        "name": "雷達圖",
+        "en": "Radar / Spider",
+        "topic": "儲存後端的能力比較",
+        "read": "每條輻射軸代表一項能力。沿同一軸比較不同方案。"
+      },
+      {
+        "id": "polar",
+        "name": "極座標圖",
+        "en": "Polar chart",
+        "topic": "各時段的請求量",
+        "read": "沿圓周讀時段，再依離圓心的距離比較請求量。"
+      }
+    ]
+  },
+  "variants": {
+    "architecture": {
+      "import-drawio": "匯入 draw.io 訂單平台",
+      "paved-road": "安全部署路徑",
+      "architecture-containment": "管理範圍與網路邊界",
+      "datalake": "開放式資料湖"
+    },
+    "axonometric-plan": {
+      "axonometric-plan-warehouse": "倉儲空間",
+      "axonometric-plan-coffee-shop": "咖啡店",
+      "axonometric-plan-campus": "校園"
+    },
+    "scatter": {
+      "bubble": "氣泡圖",
+      "beeswarm": "蜂群圖"
+    },
+    "line": {
+      "ridgeline": "山脊圖",
+      "bump": "排名變化圖",
+      "slopegraph": "斜率圖",
+      "streamgraph": "河流圖"
+    },
+    "data-flow": {
+      "queue": "佇列與瓶頸"
+    },
+    "exploded": {
+      "exploded-ai-stack": "AI 代理堆疊",
+      "exploded-phone": "手機拆解",
+      "exploded-keyboard": "機械鍵盤",
+      "exploded-unboxing": "開箱順序"
+    },
+    "flowchart": {
+      "import-excalidraw": "匯入 Excalidraw 潛在客戶流程",
+      "import-mermaid": "匯入 Mermaid 請求驗證",
+      "policy-trace": "政策判斷分歧"
+    },
+    "high-level": {
+      "high-level-vertical": "垂直排列"
+    },
+    "loop": {
+      "loop-terminal": "終端機外觀"
+    },
+    "treemap": {
+      "marimekko": "馬賽克圖"
+    },
+    "quadrant": {
+      "quadrant-consultant": "四象限決策"
+    },
+    "sequence": {
+      "sequence-oauth": "OAuth 授權"
+    },
+    "state": {
+      "state-lifecycle": "生命週期階段"
+    },
+    "tree": {
+      "tree-block-decomposition": "模組分解"
+    }
+  }
+}

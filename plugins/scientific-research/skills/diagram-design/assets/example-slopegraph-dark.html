@@ -21,6 +21,9 @@
     .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
     h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
     svg { width: 100%; min-width: 760px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1440px; min-width:1440px; max-width:none; height:950px; }
   </style>
 </head>
 <body>
@@ -28,62 +31,63 @@
     <p class="eyebrow">Slopegraph · Diagram Design</p>
     <h1>One service went the other way</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="slopegraph-dark-title slopegraph-dark-desc">
-      <title id="slopegraph-dark-title">One service went the other way</title>
-      <desc id="slopegraph-dark-desc">Slopegraph of p95 response time by service before and after a caching layer, on one shared 100-to-550-millisecond scale; four services got faster and the recommender got slower, crossing three of them.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1440 950" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="slopegraph-dark-title slopegraph-dark-desc" width="1440" height="950" data-reading-size="24pt" style=""><title id="slopegraph-dark-title">One service went the other way</title><desc id="slopegraph-dark-desc">Slopegraph of p95 response time by service before and after a caching layer, on one shared 100-to-550-millisecond scale; four services got faster and the recommender got slower, crossing three of them.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(1.44) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#2d3142"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="659.7222" fill="#2d3142"/>
+      <rect width="1000" height="659.7222" fill="url(#dots)" opacity="0.55"/>
 
       <!-- Both axes carry the SAME 100-550 ms scale. That is the whole claim of a
            slopegraph and the only thing that makes one slope comparable with
            another; scripts/verify-slopegraph.py enforces it against the values
            each line declares. -->
-      <text transform="rotate(-90 24 230)" x="24" y="230" fill="#bfc0c0" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">P95 RESPONSE TIME, MS</text>
+      <text transform="translate(0 0) rotate(-90 24 230) translate(24 228) scale(0.6944) translate(-24 -219.5)" x="24" y="230" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;">P95 RESPONSE TIME, MS</text>
 
       <!-- No gridlines: every endpoint prints its own value, so a gridline would
            be ink carrying nothing. The two axis rules are the scale. -->
       <line x1="320" y1="40" x2="320" y2="420" stroke="rgba(245,245,245,0.25)" stroke-width="1"/>
-      <text data-axis="from" data-state="BEFORE" x="320" y="440" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">BEFORE</text>
+      <text data-axis="from" data-state="BEFORE" x="320" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(320 437) scale(0.6944) translate(-320 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">BEFORE</text>
       <line x1="680" y1="40" x2="680" y2="420" stroke="rgba(245,245,245,0.25)" stroke-width="1"/>
-      <text data-axis="to" data-state="AFTER" x="680" y="440" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">AFTER</text>
+      <text data-axis="to" data-state="AFTER" x="680" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" transform="translate(0 21.4286)  translate(679.5 437) scale(0.6944) translate(-679.5 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">AFTER</text>
 
       <line data-series="Search" data-from="512" data-to="208" x1="320" y1="72.1" x2="680" y2="328.8" stroke="rgba(245,245,245,0.80)" stroke-width="1.2"/>
       <circle cx="320" cy="72.1" r="3" fill="rgba(245,245,245,0.80)"/>
       <circle cx="680" cy="328.8" r="3" fill="rgba(245,245,245,0.80)"/>
-      <text data-series="Search" data-end="from" data-role="name" x="272" y="75.6" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end">Search</text>
-      <text data-series="Search" data-end="from" x="304" y="75.6" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end">512</text>
-      <text data-series="Search" data-end="to" x="696" y="332.3" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">208</text>
-      <text data-series="Search" data-end="to" data-role="name" x="728" y="332.3" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif">Search</text>
+      <text data-series="Search" data-end="from" data-role="name" x="272" y="75.6" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(272 71.6) scale(0.6944) translate(-272 -64.6)" style="font-size: 24pt; letter-spacing: 0px;">Search</text>
+      <text data-series="Search" data-end="from" x="304" y="75.6" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(10.7143 0)  translate(304.0371 72.6) scale(0.6944) translate(-304 -65.1)" style="font-size: 24pt; letter-spacing: 0px;">512</text>
+      <text data-series="Search" data-end="to" x="696" y="332.3" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(-10.7143 0)  translate(696 329.3) scale(0.6944) translate(-696 -321.8)" style="font-size: 24pt; letter-spacing: 0px;">208</text>
+      <text data-series="Search" data-end="to" data-role="name" x="728" y="332.3" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(728 328.3) scale(0.6944) translate(-728 -321.3)" style="font-size: 24pt; letter-spacing: 0px;">Search</text>
 
       <line data-series="Catalog" data-from="376" data-to="164" x1="320" y1="186.9" x2="680" y2="366" stroke="rgba(245,245,245,0.74)" stroke-width="1.2"/>
       <circle cx="320" cy="186.9" r="3" fill="rgba(245,245,245,0.74)"/>
       <circle cx="680" cy="366" r="3" fill="rgba(245,245,245,0.74)"/>
-      <text data-series="Catalog" data-end="from" data-role="name" x="272" y="190.4" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end">Catalog</text>
-      <text data-series="Catalog" data-end="from" x="304" y="190.4" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end">376</text>
-      <text data-series="Catalog" data-end="to" x="696" y="369.5" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">164</text>
-      <text data-series="Catalog" data-end="to" data-role="name" x="728" y="369.5" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif">Catalog</text>
+      <text data-series="Catalog" data-end="from" data-role="name" x="272" y="190.4" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(272 186.4) scale(0.6944) translate(-272 -179.4)" style="font-size: 24pt; letter-spacing: 0px;">Catalog</text>
+      <text data-series="Catalog" data-end="from" x="304" y="190.4" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(10.7143 0)  translate(304.0371 187.4) scale(0.6944) translate(-304 -179.9)" style="font-size: 24pt; letter-spacing: 0px;">376</text>
+      <text data-series="Catalog" data-end="to" x="696" y="369.5" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(-10.7143 0)  translate(696 366.5) scale(0.6944) translate(-696 -359)" style="font-size: 24pt; letter-spacing: 0px;">164</text>
+      <text data-series="Catalog" data-end="to" data-role="name" x="728" y="369.5" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(728 365.5) scale(0.6944) translate(-728 -358.5)" style="font-size: 24pt; letter-spacing: 0px;">Catalog</text>
 
       <line data-series="Checkout" data-from="291" data-to="143" x1="320" y1="258.7" x2="680" y2="383.7" stroke="rgba(245,245,245,0.68)" stroke-width="1.2"/>
       <circle cx="320" cy="258.7" r="3" fill="rgba(245,245,245,0.68)"/>
       <circle cx="680" cy="383.7" r="3" fill="rgba(245,245,245,0.68)"/>
-      <text data-series="Checkout" data-end="from" data-role="name" x="272" y="262.2" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end">Checkout</text>
-      <text data-series="Checkout" data-end="from" x="304" y="262.2" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end">291</text>
-      <text data-series="Checkout" data-end="to" x="696" y="387.2" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">143</text>
-      <text data-series="Checkout" data-end="to" data-role="name" x="728" y="387.2" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif">Checkout</text>
+      <text data-series="Checkout" data-end="from" data-role="name" x="272" y="262.2" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(272.9302 258.2) scale(0.6944) translate(-272.1094 -251.2)" style="font-size: 24pt; letter-spacing: 0px;">Checkout</text>
+      <text data-series="Checkout" data-end="from" x="304" y="262.2" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(10.7143 0)  translate(304.0371 259.2) scale(0.6944) translate(-304 -251.7)" style="font-size: 24pt; letter-spacing: 0px;">291</text>
+      <text data-series="Checkout" data-end="to" x="696" y="387.2" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(-14.2857 14.2857)  translate(696 384.2) scale(0.6944) translate(-696 -376.7)" style="font-size: 24pt; letter-spacing: 0px;">143</text>
+      <text data-series="Checkout" data-end="to" data-role="name" x="728" y="387.2" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 14.2857)  translate(728 383.2) scale(0.6944) translate(-728 -376.2)" style="font-size: 24pt; letter-spacing: 0px;">Checkout</text>
 
       <line data-series="Auth" data-from="154" data-to="121" x1="320" y1="374.4" x2="680" y2="402.3" stroke="rgba(245,245,245,0.62)" stroke-width="1.2"/>
       <circle cx="320" cy="374.4" r="3" fill="rgba(245,245,245,0.62)"/>
       <circle cx="680" cy="402.3" r="3" fill="rgba(245,245,245,0.62)"/>
-      <text data-series="Auth" data-end="from" data-role="name" x="272" y="377.9" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end">Auth</text>
-      <text data-series="Auth" data-end="from" x="304" y="377.9" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end">154</text>
-      <text data-series="Auth" data-end="to" x="696" y="405.8" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">121</text>
-      <text data-series="Auth" data-end="to" data-role="name" x="728" y="405.8" fill="#f5f5f5" font-size="11" font-weight="500" font-family="'Geist', sans-serif">Auth</text>
+      <text data-series="Auth" data-end="from" data-role="name" x="272" y="377.9" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(272 373.9) scale(0.6944) translate(-272 -366.9)" style="font-size: 24pt; letter-spacing: 0px;">Auth</text>
+      <text data-series="Auth" data-end="from" x="304" y="377.9" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(10.7143 0)  translate(304.0371 374.9) scale(0.6944) translate(-304.4062 -367.4)" style="font-size: 24pt; letter-spacing: 0px;">154</text>
+      <text data-series="Auth" data-end="to" x="696" y="405.8" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(-25 25)  translate(696 402.8) scale(0.6944) translate(-696 -395.3)" style="font-size: 24pt; letter-spacing: 0px;">121</text>
+      <text data-series="Auth" data-end="to" data-role="name" x="728" y="405.8" fill="#f5f5f5" font-size="24pt" font-weight="500" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 25)  translate(727 401.8) scale(0.6944) translate(-727 -394.8)" style="font-size: 24pt; letter-spacing: 0px;">Auth</text>
 
       <!-- Recommender FOCAL -- and it is the series that got WORSE. The accent marks
            the editorially focal line, never the winner. Focus is carried by STROKE
@@ -97,23 +101,24 @@
       <line data-series="Recommender" data-from="238" data-to="431" x1="320" y1="303.5" x2="680" y2="140.5" stroke="#f08a59" stroke-width="2.4"/>
       <circle cx="320" cy="303.5" r="4" fill="#f08a59"/>
       <circle cx="680" cy="140.5" r="4" fill="#f08a59"/>
-      <text data-series="Recommender" data-end="from" data-role="name" x="272" y="307" fill="#f5f5f5" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Recommender</text>
-      <text data-series="Recommender" data-end="from" x="304" y="307" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end">238</text>
-      <text data-series="Recommender" data-end="to" x="696" y="144" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">431</text>
-      <text data-series="Recommender" data-end="to" data-role="name" x="728" y="144" fill="#f5f5f5" font-size="11" font-weight="600" font-family="'Geist', sans-serif">Recommender</text>
+      <text data-series="Recommender" data-end="from" data-role="name" x="272" y="307" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(272.7119 303) scale(0.6944) translate(-273.5469 -296)" style="font-size: 24pt; letter-spacing: 0px;">Recommender</text>
+      <text data-series="Recommender" data-end="from" x="304" y="307" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(10.7143 0)  translate(304.0371 304) scale(0.6944) translate(-304 -296.5)" style="font-size: 24pt; letter-spacing: 0px;">238</text>
+      <text data-series="Recommender" data-end="to" x="696" y="144" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(-7.1429 0)  translate(695 141) scale(0.6944) translate(-696 -133.5)" style="font-size: 24pt; letter-spacing: 0px;">431</text>
+      <text data-series="Recommender" data-end="to" data-role="name" x="728" y="144" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(728 140) scale(0.6944) translate(-728 -133)" style="font-size: 24pt; letter-spacing: 0px;">Recommender</text>
 
       <!-- Legend -->
       <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-      <text x="40" y="478" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-      <text x="960" y="478" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end">P95 RESPONSE TIME IN MS, LOWER IS BETTER · SAME 100-550 SCALE ON BOTH AXES · ILLUSTRATIVE FIGURES, NOT A MEASURED RELEASE</text>
+      <text x="40" y="478" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-24.7222 27.6786)  translate(40 475.5) scale(0.6944) translate(-40 -467.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
+      <text x="960" y="478" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end" data-reading-role="legend" transform="translate(-260.5817 127.2879)  translate(960 475.5) scale(0.6944) translate(-960 -507.5)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="960" dy="0">P95 RESPONSE TIME IN MS, LOWER IS BETTER · SAME 100-550 </tspan><tspan x="960" dy="1.25em">SCALE ON BOTH AXES · ILLUSTRATIVE FIGURES, NOT A </tspan><tspan x="960" dy="1.25em">MEASURED RELEASE</tspan></text>
 
-      <line x1="40" y1="492" x2="64" y2="492" stroke="#f08a59" stroke-width="2.4"/>
-      <circle cx="52" cy="492" r="4" fill="#f08a59"/>
-      <text x="72" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Recommender · focal, the only regression</text>
-      <line x1="320" y1="492" x2="344" y2="492" stroke="rgba(245,245,245,0.80)" stroke-width="1.2"/>
-      <circle cx="332" cy="492" r="3" fill="rgba(245,245,245,0.80)"/>
-      <text x="352" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Other services · strongest tone was slowest before</text>
-    </svg>
+      <line x1="40" y1="492" x2="64" y2="492" stroke="#f08a59" stroke-width="2.4" transform="translate(72.2014 10.9698) "/>
+      <circle cx="52" cy="492" r="4" fill="#f08a59" transform="translate(72.2014 10.9698) "/>
+      <text x="72" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(70.4514 9.8314)  translate(72 493) scale(0.6944) translate(-72 -485)" style="font-size: 24pt; letter-spacing: 0px;">Recommender · focal, the only regression</text>
+      <line x1="320" y1="492" x2="344" y2="492" stroke="rgba(245,245,245,0.80)" stroke-width="1.2" transform="translate(-304.7222 47.3864) "/>
+      <circle cx="332" cy="492" r="3" fill="rgba(245,245,245,0.80)" transform="translate(-304.7222 47.3864) "/>
+      <text x="352" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-306.4722 46.2481)  translate(352 493) scale(0.6944) translate(-352 -485)" style="font-size: 24pt; letter-spacing: 0px;">Other services · strongest tone was slowest before</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

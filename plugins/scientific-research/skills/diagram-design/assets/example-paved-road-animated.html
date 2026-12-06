@@ -174,6 +174,9 @@
       white-space: nowrap;
       border: 0;
     }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2580px; min-width:2580px; max-width:none; height:1379px; }
   </style>
 </head>
 <body>
@@ -189,147 +192,149 @@
     </header>
 
     <div class="diagram-wrap">
-      <svg role="img" aria-labelledby="paved-road-animated-title paved-road-animated-desc" viewBox="0 0 1160 620" xmlns="http://www.w3.org/2000/svg" data-motion-primitive="secure-paved-road">
-        <title id="paved-road-animated-title">Secure Paved Road Architecture</title>
-        <desc id="paved-road-animated-desc">Interactive step-by-step demonstration of authorized paved-road deployment versus blocked unauthorized bypass attempts at trust boundaries.</desc>
-        <rect width="1160" height="620" fill="#f5f5f5"/>
-        <defs>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg role="img" aria-labelledby="paved-road-animated-title paved-road-animated-desc" viewBox="0 0 2580 1379" xmlns="http://www.w3.org/2000/svg" data-motion-primitive="secure-paved-road" width="2580" height="1379" data-reading-size="24pt" style=""><title id="paved-road-animated-title">Secure Paved Road Architecture</title><desc id="paved-road-animated-desc">Interactive step-by-step demonstration of authorized paved-road deployment versus blocked unauthorized bypass attempts at trust boundaries.</desc><defs>
           <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2d3142" />
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#2d3142"/>
           </marker>
           <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#bf4520" />
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#bf4520"/>
           </marker>
-        </defs>
+        </defs><g transform="scale(2.2234) translate(0 0)">
+
+
+        <rect width="1160" height="620" fill="#f5f5f5"/>
+
 
         <!-- Base Layout: Trust Zone 1 - Public Ingress -->
-        <rect x="40" y="40" width="240" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1" />
-        <text x="60" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11" letter-spacing="1.6">PUBLIC INGRESS ZONE</text>
+        <rect x="40" y="40" width="240" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+        <text x="60" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="24pt" letter-spacing="1.6" data-reading-role="main" transform="translate(0 0)  translate(60 68.5) scale(0.4498) translate(-60 -61.5)" style="font-size: 24pt; letter-spacing: 0px;">PUBLIC INGRESS ZONE</text>
 
         <!-- Node: Developer Client -->
-        <rect x="60" y="96" width="200" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="76" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Developer Workstation</text>
-        <text x="76" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Identity: dev_alice (mTLS)</text>
+        <rect x="60" y="96" width="200" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="76" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(76 123) scale(0.4498) translate(-76 -117)" style="font-size: 24pt; letter-spacing: 0px;">Developer Workstation</text>
+        <text x="76" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(76 144.5) scale(0.4498) translate(-76 -139)" style="font-size: 20pt; letter-spacing: 0px;">Identity: dev_alice (mTLS)</text>
 
         <!-- Node: Unauthorized Attacker -->
-        <rect x="60" y="325" width="200" height="72" rx="6" fill="#ffffff" stroke="#bf4520" stroke-width="1.5" />
-        <text x="76" y="357" fill="#bf4520" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Unauthorized Attacker</text>
-        <text x="76" y="377" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="11">Bypass Attempt (No Key)</text>
+        <rect x="60" y="325" width="200" height="72" rx="6" fill="#ffffff" stroke="#bf4520" stroke-width="1.5"/>
+        <text x="76" y="357" fill="#bf4520" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(76 352) scale(0.4498) translate(-76 -346)" style="font-size: 24pt; letter-spacing: 0px;">Unauthorized Attacker</text>
+        <text x="76" y="377" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(76 373.5) scale(0.4498) translate(-76 -368)" style="font-size: 20pt; letter-spacing: 0px;">Bypass Attempt (No Key)</text>
 
         <!-- Base Layout: Trust Zone 2 - Corporate CI/CD & Governance -->
-        <rect x="330" y="40" width="380" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1" />
-        <text x="350" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11" letter-spacing="1.6">CORPORATE GOVERNANCE ZONE</text>
+        <rect x="330" y="40" width="380" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+        <text x="350" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="24pt" letter-spacing="1.6" data-reading-role="main" transform="translate(0 0)  translate(350 68.5) scale(0.4498) translate(-350 -61.5)" style="font-size: 24pt; letter-spacing: 0px;">CORPORATE GOVERNANCE ZONE</text>
 
         <!-- Node: CI/CD Pipeline -->
-        <rect x="350" y="96" width="340" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="370" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">CI/CD Paved Road Pipeline</text>
-        <text x="370" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Build: Signed Artifact &amp; Policy Check</text>
+        <rect x="350" y="96" width="340" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="370" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(370 123) scale(0.4498) translate(-370 -117)" style="font-size: 24pt; letter-spacing: 0px;">CI/CD Paved Road Pipeline</text>
+        <text x="370" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(370 144.5) scale(0.4498) translate(-370 -139)" style="font-size: 20pt; letter-spacing: 0px;">Build: Signed Artifact &amp; Policy Check</text>
 
         <!-- Node: Privileged Security Gate -->
-        <rect x="350" y="210" width="340" height="76" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="370" y="238" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Privileged Security Gate</text>
-        <text x="370" y="258" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Policy: OPA Signature &amp; Vulnerability Scan</text>
+        <rect x="350" y="210" width="340" height="76" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="370" y="238" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(370 233) scale(0.4498) translate(-370 -227)" style="font-size: 24pt; letter-spacing: 0px;">Privileged Security Gate</text>
+        <text x="370" y="258" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(370 254.5) scale(0.4498) translate(-370 -249)" style="font-size: 20pt; letter-spacing: 0px;">Policy: OPA Signature &amp; Vulnerability Scan</text>
 
         <!-- Node: Boundary Firewall & WAF (Left side x=350..560) -->
-        <rect x="350" y="325" width="210" height="72" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5" />
-        <text x="366" y="355" fill="#bf4520" font-family="'Geist', sans-serif" font-size="13" font-weight="600">Boundary Firewall &amp; WAF</text>
-        <text x="366" y="375" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="10.5" font-weight="600">Status: × BLOCKED</text>
+        <rect x="350" y="325" width="210" height="72" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5"/>
+        <text x="366" y="355" fill="#bf4520" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(366 350.5) scale(0.4498) translate(-366 -344)" style="font-size: 24pt; letter-spacing: 0px;">Boundary Firewall &amp; WAF</text>
+        <text x="366" y="375" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="20pt" font-weight="600" data-reading-role="note" transform="translate(0 0)  translate(366 371.5) scale(0.4498) translate(-366 -366)" style="font-size: 20pt; letter-spacing: 0px;">Status: × BLOCKED</text>
 
         <!-- Node: Audit Log Service -->
-        <rect x="350" y="435" width="340" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="370" y="465" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Centralized Audit Log Service</text>
-        <text x="370" y="485" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Storage: Immutable SIEM Audit Trail</text>
+        <rect x="350" y="435" width="340" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="370" y="465" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(370 460) scale(0.4498) translate(-370 -454)" style="font-size: 24pt; letter-spacing: 0px;">Centralized Audit Log Service</text>
+        <text x="370" y="485" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(370 481.5) scale(0.4498) translate(-370 -476)" style="font-size: 20pt; letter-spacing: 0px;">Storage: Immutable SIEM Audit Trail</text>
 
         <!-- Base Layout: Trust Zone 3 - Isolated Production Runtime -->
-        <rect x="760" y="40" width="360" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1" />
-        <text x="780" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11" letter-spacing="1.6">ISOLATED PRODUCTION RUNTIME</text>
+        <rect x="760" y="40" width="360" height="490" rx="8" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
+        <text x="780" y="72" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="24pt" letter-spacing="1.6" data-reading-role="main" transform="translate(0 0)  translate(780 68.5) scale(0.4498) translate(-780 -61.5)" style="font-size: 24pt; letter-spacing: 0px;">ISOLATED PRODUCTION RUNTIME</text>
 
         <!-- Node: Production API Gateway -->
-        <rect x="780" y="96" width="320" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="800" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Production API Gateway</text>
-        <text x="800" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Status: ADMITTED [TLS 1.3 Strict]</text>
+        <rect x="780" y="96" width="320" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="800" y="128" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(800 123) scale(0.4498) translate(-800 -117)" style="font-size: 24pt; letter-spacing: 0px;">Production API Gateway</text>
+        <text x="800" y="148" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(800 144.5) scale(0.4498) translate(-800 -139)" style="font-size: 20pt; letter-spacing: 0px;">Status: ADMITTED [TLS 1.3 Strict]</text>
 
         <!-- Node: Production Database -->
-        <rect x="780" y="210" width="320" height="76" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="800" y="238" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Isolated Core Database</text>
-        <text x="800" y="258" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Access: Paved Road Only (KMS Encrypted)</text>
+        <rect x="780" y="210" width="320" height="76" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="800" y="238" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(800 233) scale(0.4498) translate(-800 -227)" style="font-size: 24pt; letter-spacing: 0px;">Isolated Core Database</text>
+        <text x="800" y="258" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(799 254.5) scale(0.4498) translate(-799 -249)" style="font-size: 20pt; letter-spacing: 0px;">Access: Paved Road Only (KMS Encrypted)</text>
 
         <!-- Node: Security Operations Center -->
-        <rect x="780" y="435" width="320" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-        <text x="800" y="465" fill="#2d3142" font-family="'Geist', sans-serif" font-size="14" font-weight="600">Security Operations Center</text>
-        <text x="800" y="485" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="11">Monitoring: Real-time Alerting Active</text>
+        <rect x="780" y="435" width="320" height="72" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+        <text x="800" y="465" fill="#2d3142" font-family="'Geist', sans-serif" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(800 460) scale(0.4498) translate(-800 -454)" style="font-size: 24pt; letter-spacing: 0px;">Security Operations Center</text>
+        <text x="800" y="485" fill="#4f5d75" font-family="'Geist Mono', monospace" font-size="20pt" data-reading-role="note" transform="translate(0 0)  translate(800 481.5) scale(0.4498) translate(-800 -476)" style="font-size: 20pt; letter-spacing: 0px;">Monitoring: Real-time Alerting Active</text>
 
         <!-- STEP 1: Authorized Developer Code Ingress -->
-        <g data-motion-item data-step="1" aria-label="Step 1: Developer workstation pushes signed code commit into CI/CD Paved Road pipeline">
-          <path d="M 260 132 L 350 132" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
-          <rect x="275" y="104" width="60" height="18" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1" />
-          <text x="305" y="117" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9" font-weight="600">GIT PUSH</text>
+        <g data-motion-item="" data-step="1" aria-label="Step 1: Developer workstation pushes signed code commit into CI/CD Paved Road pipeline">
+          <path d="M 260 132 L 350 132" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
+          <rect x="271.5243" y="104" width="66.0803" height="19.6224" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+          <text x="305" y="117" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(304.522 114) scale(0.4498) translate(-305 -106.5)" style="font-size: 24pt; letter-spacing: 0px;">GIT PUSH</text>
         </g>
 
         <!-- STEP 2: CI/CD Build & Cryptographic Signing -->
-        <g data-motion-item data-step="2" aria-label="Step 2: CI/CD pipeline builds binary and generates cryptographic provenance signature">
-          <path d="M 520 168 L 520 210" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
-          <rect x="440" y="178" width="160" height="20" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1" />
-          <text x="520" y="192" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9" font-weight="600">PROVENANCE [SIGNED]</text>
+        <g data-motion-item="" data-step="2" aria-label="Step 2: CI/CD pipeline builds binary and generates cryptographic provenance signature">
+          <path d="M 520 168 L 520 210" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
+          <rect x="440" y="178" width="160" height="20" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+          <text x="520" y="192" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(520 189) scale(0.4498) translate(-520 -181.5)" style="font-size: 24pt; letter-spacing: 0px;">PROVENANCE [SIGNED]</text>
         </g>
 
         <!-- STEP 3: Security Gate Approval → Production Gateway → Database Deployment -->
-        <g data-motion-item data-step="3" aria-label="Step 3: Security gate verifies OPA policy, approves artifact, and deploys via Production API Gateway to Isolated Core Database">
+        <g data-motion-item="" data-step="3" aria-label="Step 3: Security gate verifies OPA policy, approves artifact, and deploys via Production API Gateway to Isolated Core Database">
           <!-- Gate ✓ PASS → Production API Gateway (elbow through the gutter between zones at x=735) -->
-          <path d="M 690 248 H 727 Q 735 248 735 240 V 140 Q 735 132 743 132 H 780" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
-          <rect x="702.5" y="181" width="65" height="18" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1" />
-          <text x="735" y="194" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9" font-weight="600">✓ PASS</text>
+          <path d="M 690 248 H 727 Q 735 248 735 240 V 140 Q 735 132 743 132 H 780" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
+          <rect x="702.5" y="181" width="65" height="19.6224" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+          <text x="735" y="194" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(734.5249 191) scale(0.4498) translate(-734.5 -183.5)" style="font-size: 24pt; letter-spacing: 0px;">✓ PASS</text>
           <!-- Production API Gateway → Isolated Core Database (vertical: gateway bottom to db top) -->
-          <path d="M 940 168 L 940 210" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
+          <path d="M 940 168 L 940 210" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
         </g>
 
         <!-- STEP 4: Unauthorized Bypass Attempt Blocked at Boundary Firewall -->
-        <g data-motion-item data-step="4" aria-label="Step 4: Unauthorized attacker connection attempt is blocked at trust boundary firewall">
-          <path d="M 260 361 L 350 361" fill="none" stroke="#bf4520" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-accent)" />
-          <rect x="272" y="345" width="65" height="18" rx="3" fill="#ffffff" stroke="#bf4520" stroke-width="1" />
-          <text x="304" y="358" text-anchor="middle" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="8.5" font-weight="600">BYPASS</text>
+        <g data-motion-item="" data-step="4" aria-label="Step 4: Unauthorized attacker connection attempt is blocked at trust boundary firewall">
+          <path d="M 260 361 L 350 361" fill="none" stroke="#bf4520" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-accent)"/>
+          <rect x="272" y="345" width="65" height="19.6224" rx="3" fill="#ffffff" stroke="#bf4520" stroke-width="1"/>
+          <text x="304" y="358" text-anchor="middle" fill="#bf4520" font-family="'Geist Mono', monospace" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(304.1599 355) scale(0.4498) translate(-304 -347.5)" style="font-size: 24pt; letter-spacing: 0px;">BYPASS</text>
         </g>
 
         <!-- STEP 5: Audit Log & SIEM Security Monitoring Record -->
-        <g data-motion-item data-step="5" aria-label="Step 5: Immutable SIEM audit log records both authorized deployment and blocked attack attempt">
+        <g data-motion-item="" data-step="5" aria-label="Step 5: Immutable SIEM audit log records both authorized deployment and blocked attack attempt">
           <!-- Gate Audit Trail (Runs cleanly down the right side x=620, clear of Firewall node x=350..560!) -->
-          <path d="M 620 286 L 620 435" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
+          <path d="M 620 286 L 620 435" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
           <!-- WAF Audit Trail (Runs directly down x=455 into Audit Log) -->
-          <path d="M 455 397 L 455 435" fill="none" stroke="#bf4520" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-accent)" />
+          <path d="M 455 397 L 455 435" fill="none" stroke="#bf4520" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-accent)"/>
           <!-- SOC Monitoring Link (Data flows FROM Audit Log TO SOC for real-time monitoring) -->
-          <path d="M 690 471 L 780 471" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
+          <path d="M 690 471 L 780 471" fill="none" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
           <!-- Audit Badge Chip -->
-          <rect x="570" y="350" width="100" height="20" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1" />
-          <text x="620" y="364" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9" font-weight="600">AUDIT LOGGED</text>
+          <rect x="570" y="350" width="100" height="20" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+          <text x="620" y="364" text-anchor="middle" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(619.52 361) scale(0.4498) translate(-619.5 -353.5)" style="font-size: 24pt; letter-spacing: 0px;">AUDIT LOGGED</text>
         </g>
 
         <!-- Precision SVG Legend Footer (Exact visual mini-arrows and mini-rects) -->
-        <g data-motion-decorative aria-hidden="true">
+        <g data-motion-decorative="" aria-hidden="true">
           <!-- Flow Line 1: Authorized Paved Road -->
-          <line x1="40" y1="584" x2="65" y2="584" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)" />
-          <text x="73" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Authorized Paved Road</text>
+          <line x1="40" y1="584" x2="65" y2="584" stroke="#2d3142" stroke-width="2" marker-end="url(#arrow-ink)"/>
+          <text x="73" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(72 584.5) scale(0.4498) translate(-72 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Authorized Paved Road</text>
 
           <!-- Flow Line 2: Blocked Bypass Attempt -->
-          <line x1="225" y1="584" x2="250" y2="584" stroke="#bf4520" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow-accent)" />
-          <text x="258" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Blocked Bypass Attempt</text>
+          <line x1="225" y1="584" x2="250" y2="584" stroke="#bf4520" stroke-width="2" stroke-dasharray="3 3" marker-end="url(#arrow-accent)"/>
+          <text x="258" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(258 584.5) scale(0.4498) translate(-258 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Blocked Bypass Attempt</text>
 
           <!-- Box 1: Paved Road Node -->
-          <rect x="425" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1.5" />
-          <text x="447" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Paved Road Node</text>
+          <rect x="425" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1.5"/>
+          <text x="447" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(447 584.5) scale(0.4498) translate(-447 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Paved Road Node</text>
 
           <!-- Box 2: Attacker Node (White Fill + Orange Border) -->
-          <rect x="565" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#bf4520" stroke-width="1.5" />
-          <text x="587" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Attacker Node</text>
+          <rect x="565" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#bf4520" stroke-width="1.5"/>
+          <text x="587" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(586 584.5) scale(0.4498) translate(-586 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Attacker Node</text>
 
           <!-- Box 3: Firewall Blocked Node (Orange Tint Fill + Orange Border) -->
-          <rect x="690" y="577" width="16" height="12" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5" />
-          <text x="712" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Firewall Blocked</text>
+          <rect x="690" y="577" width="16" height="12" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5"/>
+          <text x="712" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(712 584.5) scale(0.4498) translate(-712 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Firewall Blocked</text>
 
           <!-- Box 4: Action / Status Chip (White Chip + Solid Border) -->
-          <rect x="830" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1" />
-          <text x="852" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="9.5">Action / Status Chip</text>
+          <rect x="830" y="577" width="16" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+          <text x="852" y="588" fill="#2d3142" font-family="'Geist Mono', monospace" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(851 584.5) scale(0.4498) translate(-851 -577.5)" style="font-size: 24pt; letter-spacing: 0px;">Action / Status Chip</text>
         </g>
-      </svg>
+      </g></svg>
+</div>
     </div>
 
     <!-- Pinned Motion Controls -->

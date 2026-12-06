@@ -22,6 +22,9 @@
     h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
     .diagram-container { width: 100%; overflow-x: auto; }
     svg { width: 100%; min-width: 760px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1760px; min-width:1760px; max-width:none; height:1101px; }
   </style>
 </head>
 <body>
@@ -30,17 +33,18 @@
     <h1>One pipeline on one runner is a fifth of all CI time</h1>
 
     <div class="diagram-container">
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="marimekko-title marimekko-desc">
-      <title id="marimekko-title">One pipeline on one runner is a fifth of all CI time</title>
-      <desc id="marimekko-desc">Marimekko chart of 10,000 CI minutes over 30 days, split five pipelines wide and up to three runner operating systems tall; column width is each pipeline's share of all minutes, segment height is each runner's share within its pipeline, and the mobile pipeline's macOS runners alone account for about 20 percent of the total.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1760 1101" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="marimekko-title marimekko-desc" width="1760" height="1101" data-reading-size="24pt" style=""><title id="marimekko-title">One pipeline on one runner is a fifth of all CI time</title><desc id="marimekko-desc">Marimekko chart of 10,000 CI minutes over 30 days, split five pipelines wide and up to three runner operating systems tall; column width is each pipeline's share of all minutes, segment height is each runner's share within its pipeline, and the mobile pipeline's macOS runners alone account for about 20 percent of the total.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(1.76) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#f5f5f5"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="625.5682" fill="#f5f5f5"/>
+      <rect width="1000" height="625.5682" fill="url(#dots)" opacity="0.55"/>
 
       <!-- ─── COLUMNS ─── Five pipelines across 900px of column width (x 40 → 956
            less four 4px gutters), each width the pipeline's share of all 10,000
@@ -56,53 +60,53 @@
       <!-- web · 3,140 min · 31.4% · x 40 w 280 -->
       <rect x="40" y="40" width="280" height="259" rx="2" fill="#f5f5f5"/>
       <rect x="40" y="40" width="280" height="259" rx="2" data-column="web" data-segment="Linux" data-amount="2140" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="web" data-segment="Linux" data-role="label" x="56" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Linux</text>
-      <text data-column="web" data-segment="Linux" data-role="label" x="56" y="86" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">2,140 min · 68%</text>
+      <text data-column="web" data-segment="Linux" data-role="label" x="56" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(56 64) scale(0.5682) translate(-56 -57)" style="font-size: 24pt; letter-spacing: 0px;">Linux</text>
+      <text data-column="web" data-segment="Linux" data-role="label" x="56" y="86" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(56 83) scale(0.5682) translate(-56 -77)" style="font-size: 20pt; letter-spacing: 0px;">2,140 min · 68%</text>
 
       <rect x="40" y="299" width="280" height="46" rx="2" fill="#f5f5f5"/>
       <rect x="40" y="299" width="280" height="46" rx="2" data-column="web" data-segment="macOS" data-amount="380" fill="rgba(45,49,66,0.10)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="web" data-segment="macOS" data-role="label" x="56" y="316" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif">macOS</text>
-      <text data-column="web" data-segment="macOS" data-role="label" x="56" y="331" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">380 min · 12%</text>
+      <text data-column="web" data-segment="macOS" data-role="label" x="56" y="316" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(56 312) scale(0.5682) translate(-56 -305)" style="font-size: 24pt; letter-spacing: 0px;">macOS</text>
+      <text data-column="web" data-segment="macOS" data-role="label" x="56" y="331" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 6.3086)  translate(56 328) scale(0.5682) translate(-56 -322)" style="font-size: 20pt; letter-spacing: 0px;">380 min · 12%</text>
 
       <rect x="40" y="345" width="280" height="75" rx="2" fill="#f5f5f5"/>
       <rect x="40" y="345" width="280" height="75" rx="2" data-column="web" data-segment="Windows" data-amount="620" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="web" data-segment="Windows" data-role="label" x="56" y="373" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Windows</text>
-      <text data-column="web" data-segment="Windows" data-role="label" x="56" y="391" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">620 min · 20%</text>
+      <text data-column="web" data-segment="Windows" data-role="label" x="56" y="373" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(55 369) scale(0.5682) translate(-55 -362)" style="font-size: 24pt; letter-spacing: 0px;">Windows</text>
+      <text data-column="web" data-segment="Windows" data-role="label" x="56" y="391" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(56 388) scale(0.5682) translate(-56 -382)" style="font-size: 20pt; letter-spacing: 0px;">620 min · 20%</text>
 
       <!-- api · 2,800 min · 28.0% · x 324 w 252 · no macOS runners, so no macOS
            segment: a series absent from a column is omitted, never drawn at zero -->
       <rect x="324" y="40" width="252" height="334" rx="2" fill="#f5f5f5"/>
       <rect x="324" y="40" width="252" height="334" rx="2" data-column="api" data-segment="Linux" data-amount="2460" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="api" data-segment="Linux" data-role="label" x="340" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Linux</text>
-      <text data-column="api" data-segment="Linux" data-role="label" x="340" y="86" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">2,460 min · 88%</text>
+      <text data-column="api" data-segment="Linux" data-role="label" x="340" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(340 64) scale(0.5682) translate(-340 -57)" style="font-size: 24pt; letter-spacing: 0px;">Linux</text>
+      <text data-column="api" data-segment="Linux" data-role="label" x="340" y="86" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(340 83) scale(0.5682) translate(-340 -77)" style="font-size: 20pt; letter-spacing: 0px;">2,460 min · 88%</text>
 
       <rect x="324" y="374" width="252" height="46" rx="2" fill="#f5f5f5"/>
       <rect x="324" y="374" width="252" height="46" rx="2" data-column="api" data-segment="Windows" data-amount="340" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="api" data-segment="Windows" data-role="label" x="340" y="391" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif">Windows</text>
-      <text data-column="api" data-segment="Windows" data-role="label" x="340" y="406" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">340 min · 12%</text>
+      <text data-column="api" data-segment="Windows" data-role="label" x="340" y="391" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(339 387) scale(0.5682) translate(-339 -380)" style="font-size: 24pt; letter-spacing: 0px;">Windows</text>
+      <text data-column="api" data-segment="Windows" data-role="label" x="340" y="406" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 6.3086)  translate(340 403) scale(0.5682) translate(-340 -397)" style="font-size: 20pt; letter-spacing: 0px;">340 min · 12%</text>
 
       <!-- mobile · 2,400 min · 24.0% · x 580 w 216 -->
       <rect x="580" y="40" width="216" height="66" rx="2" fill="#f5f5f5"/>
       <rect x="580" y="40" width="216" height="66" rx="2" data-column="mobile" data-segment="Linux" data-amount="420" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="mobile" data-segment="Linux" data-role="label" x="596" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Linux</text>
-      <text data-column="mobile" data-segment="Linux" data-role="label" x="596" y="86" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">420 min · 18%</text>
+      <text data-column="mobile" data-segment="Linux" data-role="label" x="596" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(596 64) scale(0.5682) translate(-596 -57)" style="font-size: 24pt; letter-spacing: 0px;">Linux</text>
+      <text data-column="mobile" data-segment="Linux" data-role="label" x="596" y="86" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(595 83) scale(0.5682) translate(-596 -77)" style="font-size: 20pt; letter-spacing: 0px;">420 min · 18%</text>
 
       <!-- mobile × macOS FOCAL: the one segment the figure is about -->
       <rect x="580" y="106" width="216" height="314" rx="2" fill="#f5f5f5"/>
       <rect x="580" y="106" width="216" height="314" rx="2" data-column="mobile" data-segment="macOS" data-amount="1980" fill="rgba(191,69,32,0.16)" stroke="#bf4520" stroke-width="1.5"/>
-      <text data-column="mobile" data-segment="macOS" data-role="label" x="596" y="134" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif">macOS</text>
-      <text data-column="mobile" data-segment="macOS" data-role="label" x="596" y="152" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">1,980 min · 83% of mobile</text>
+      <text data-column="mobile" data-segment="macOS" data-role="label" x="596" y="134" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(596 129) scale(0.5682) translate(-596 -123)" style="font-size: 24pt; letter-spacing: 0px;">macOS</text>
+      <text data-column="mobile" data-segment="macOS" data-role="label" x="596" y="152" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(-8.4961 3.4286)  translate(596 149) scale(0.5682) translate(-596 -143)" style="font-size: 20pt; letter-spacing: 0px;">1,980 min · 83% of mobile</text>
 
       <!-- infra · 1,400 min · 14.0% · x 800 w 128 -->
       <rect x="800" y="40" width="128" height="304" rx="2" fill="#f5f5f5"/>
       <rect x="800" y="40" width="128" height="304" rx="2" data-column="infra" data-segment="Linux" data-amount="1120" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="infra" data-segment="Linux" data-role="label" x="816" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Linux</text>
-      <text data-column="infra" data-segment="Linux" data-role="label" x="816" y="86" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">1,120 min · 80%</text>
+      <text data-column="infra" data-segment="Linux" data-role="label" x="816" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(816 64) scale(0.5682) translate(-816 -57)" style="font-size: 24pt; letter-spacing: 0px;">Linux</text>
+      <text data-column="infra" data-segment="Linux" data-role="label" x="816" y="86" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(-13.4029 3.4286)  translate(816 83) scale(0.5682) translate(-816 -77)" style="font-size: 20pt; letter-spacing: 0px;">1,120 min · 80%</text>
 
       <rect x="800" y="344" width="128" height="76" rx="2" fill="#f5f5f5"/>
       <rect x="800" y="344" width="128" height="76" rx="2" data-column="infra" data-segment="Windows" data-amount="280" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-column="infra" data-segment="Windows" data-role="label" x="816" y="372" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Windows</text>
-      <text data-column="infra" data-segment="Windows" data-role="label" x="816" y="390" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">280 min · 20%</text>
+      <text data-column="infra" data-segment="Windows" data-role="label" x="816" y="372" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(815 368) scale(0.5682) translate(-815 -361)" style="font-size: 24pt; letter-spacing: 0px;">Windows</text>
+      <text data-column="infra" data-segment="Windows" data-role="label" x="816" y="390" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(816 387) scale(0.5682) translate(-816 -381)" style="font-size: 20pt; letter-spacing: 0px;">280 min · 20%</text>
 
       <!-- docs · 260 min · 2.6% · x 932 w 24. Too narrow for a label, so it carries
            the info mark rather than sideways text and is named in the legend. The
@@ -111,37 +115,38 @@
       <rect x="932" y="40" width="24" height="380" rx="2" fill="#f5f5f5"/>
       <rect x="932" y="40" width="24" height="380" rx="2" data-column="docs" data-segment="Linux" data-amount="260" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
       <circle cx="944" cy="64" r="5" fill="#2d3142"/>
-      <text x="944" y="67" fill="#f5f5f5" font-size="7" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">i</text>
+      <text x="944" y="67" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(944.0703 65) scale(0.5682) translate(-944 -56.5)" style="font-size: 24pt; letter-spacing: 0px;">i</text>
 
       <!-- Column captions, centred under each column, each printing the column's
            share of the whole so the width can be read as a number -->
-      <text data-column="web" data-role="caption" x="180" y="438" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle">web · 31%</text>
-      <text data-column="api" data-role="caption" x="450" y="438" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle">api · 28%</text>
-      <text data-column="mobile" data-role="caption" x="688" y="438" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle">mobile · 24%</text>
-      <text data-column="infra" data-role="caption" x="864" y="438" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle">infra · 14%</text>
-      <text data-column="docs" data-role="caption" x="944" y="438" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle">docs · 3%</text>
+      <text data-column="web" data-role="caption" x="180" y="438" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(179.7498 435) scale(0.5682) translate(-180.2031 -427.5)" style="font-size: 24pt; letter-spacing: 0px;">web · 31%</text>
+      <text data-column="api" data-role="caption" x="450" y="438" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(450.2498 435) scale(0.5682) translate(-450.2031 -427.5)" style="font-size: 24pt; letter-spacing: 0px;">api · 28%</text>
+      <text data-column="mobile" data-role="caption" x="688" y="438" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(688.2556 435) scale(0.5682) translate(-688.2031 -427.5)" style="font-size: 24pt; letter-spacing: 0px;">mobile · 24%</text>
+      <text data-column="infra" data-role="caption" x="864" y="438" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(864.2537 435) scale(0.5682) translate(-864.2031 -427.5)" style="font-size: 24pt; letter-spacing: 0px;">infra · 14%</text>
+      <text data-column="docs" data-role="caption" x="944" y="438" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="middle" data-reading-role="main" transform="translate(0 25)  translate(944.2498 435) scale(0.5682) translate(-944.2031 -427.5)" style="font-size: 24pt; letter-spacing: 0px;">docs · 3%</text>
 
       <!-- Legend -->
       <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-      <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-      <text x="960" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end">WIDTH = PIPELINE SHARE · HEIGHT = RUNNER SHARE WITHIN PIPELINE · AREA = SHARE OF ALL CI MINUTES · 30 DAYS · 10,000 MIN · ILLUSTRATIVE FIGURES</text>
+      <text x="40" y="478" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-27.5 21.8409)  translate(40 475.5) scale(0.5682) translate(-40 -467.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
+      <text x="960" y="478" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end" data-reading-role="legend" transform="translate(-407.8557 103.6144)  translate(960.1213 475.5) scale(0.5682) translate(-960 -507.5)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="960" dy="0">WIDTH = PIPELINE SHARE · HEIGHT = RUNNER SHARE WITHIN </tspan><tspan x="960" dy="1.25em">PIPELINE · AREA = SHARE OF ALL CI MINUTES · 30 DAYS · </tspan><tspan x="960" dy="1.25em">10,000 MIN · ILLUSTRATIVE FIGURES</tspan></text>
 
-      <rect x="40" y="488" width="16" height="10" rx="2" fill="rgba(191,69,32,0.16)" stroke="#bf4520" stroke-width="1"/>
-      <text x="64" y="497" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">mobile × macOS · the focal segment</text>
+      <rect x="40" y="488" width="16" height="10" rx="2" fill="rgba(191,69,32,0.16)" stroke="#bf4520" stroke-width="1" transform="translate(51.8026 3.307) "/>
+      <text x="64" y="497" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(48.9162 2.0568)  translate(64 494) scale(0.5682) translate(-64 -486)" style="font-size: 24pt; letter-spacing: 0px;">mobile × macOS · the focal segment</text>
 
-      <rect x="248" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-segment="Linux" data-role="key" x="272" y="497" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Linux</text>
+      <rect x="248" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.16)" stroke="rgba(45,49,66,0.30)" stroke-width="1" transform="translate(179.7293 3.307) "/>
+      <text data-segment="Linux" data-role="key" x="272" y="497" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(176.8429 2.0568)  translate(272 494) scale(0.5682) translate(-272 -486)" style="font-size: 24pt; letter-spacing: 0px;">Linux</text>
 
-      <rect x="320" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.10)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-segment="macOS" data-role="key" x="344" y="497" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">macOS</text>
+      <rect x="320" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.10)" stroke="rgba(45,49,66,0.30)" stroke-width="1" transform="translate(192.5326 3.307) "/>
+      <text data-segment="macOS" data-role="key" x="344" y="497" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(189.6463 2.0568)  translate(344 494) scale(0.5682) translate(-344 -486)" style="font-size: 24pt; letter-spacing: 0px;">macOS</text>
 
-      <rect x="396" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
-      <text data-segment="Windows" data-role="key" x="420" y="497" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Windows</text>
+      <rect x="396" y="488" width="16" height="10" rx="2" fill="rgba(45,49,66,0.05)" stroke="rgba(45,49,66,0.30)" stroke-width="1" transform="translate(217.5895 3.307) "/>
+      <text data-segment="Windows" data-role="key" x="420" y="497" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(216.7031 2.0568)  translate(419 494) scale(0.5682) translate(-420 -486)" style="font-size: 24pt; letter-spacing: 0px;">Windows</text>
 
-      <circle cx="500" cy="493" r="5" fill="#2d3142"/>
-      <text x="500" y="496" fill="#f5f5f5" font-size="7" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle">i</text>
-      <text x="516" y="497" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">docs · 260 min on Linux, 2.6% — too narrow to label</text>
-    </svg>
+      <circle cx="500" cy="493" r="5" fill="#2d3142" transform="translate(233.7713 4.307) "/>
+      <text x="500" y="496" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="legend" transform="translate(248.8146 3.3409)  translate(500.0703 494) scale(0.5682) translate(-500 -485.5)" style="font-size: 24pt; letter-spacing: 0px;">i</text>
+      <text x="516" y="497" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-503.5 32.5796)  translate(516 494) scale(0.5682) translate(-516 -486)" style="font-size: 24pt; letter-spacing: 0px;">docs · 260 min on Linux, 2.6% — too narrow to label</text>
+    </g></svg>
+</div>
     </div>
   </div>
 </body>

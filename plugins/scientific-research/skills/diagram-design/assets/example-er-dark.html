@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2240px; min-width:2240px; max-width:none; height:1005px; }
   </style>
 </head>
 <body>
@@ -58,145 +61,147 @@
     <p class="eyebrow">ER · Diagram Design</p>
     <h1>Content platform · data model</h1>
 
-    <svg viewBox="0 0 1000 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="er-dark-title er-dark-desc">
-      <title id="er-dark-title">Content platform · data model</title>
-      <desc id="er-dark-desc">Entity-relationship diagram showing authors writing articles and articles connecting to tags and categories.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2240 1005" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="er-dark-title er-dark-desc" width="2240" height="1005" data-reading-size="24pt" style=""><title id="er-dark-title">Content platform · data model</title><desc id="er-dark-desc">Entity-relationship diagram showing authors writing articles and articles connecting to tags and categories.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
           </pattern>
           <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bfc0c0"/></marker>
-        </defs>
+        </defs><g transform="scale(2.24) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="448.6607" fill="#2d3142"/>
+        <rect width="1000" height="448.6607" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Relationship lines (drawn first) -->
         <!-- 1. Author — Article (1:N "writes") -->
-        <line x1="260" y1="240" x2="400" y2="240" stroke="#bfc0c0" stroke-width="1" />
+        <line x1="260" y1="240" x2="400" y2="240" stroke="#bfc0c0" stroke-width="1"/>
         <!-- 2. Article — ArticleTag (1:N) -->
         <path d="M 640,320 H 702 Q 710,320 710,328 H 780" fill="none" stroke="#bfc0c0" stroke-width="1"/>
         <!-- 3. Tag — ArticleTag (1:N, vertical) -->
-        <line x1="880" y1="248" x2="880" y2="280" stroke="#bfc0c0" stroke-width="1" />
+        <line x1="880" y1="248" x2="880" y2="280" stroke="#bfc0c0" stroke-width="1"/>
 
         <!-- Cardinality labels -->
-        <rect x="266" y="232" width="12" height="12" rx="2" fill="#2d3142"/>
-        <text x="272" y="242" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">1</text>
+        <rect x="266" y="229.7943" width="12" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="272" y="242" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(272.25 239) scale(0.4464) translate(-272 -231.5)" style="font-size: 24pt; letter-spacing: 0px;">1</text>
 
-        <rect x="378" y="232" width="16" height="12" rx="2" fill="#2d3142"/>
-        <text x="386" y="242" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">N</text>
+        <rect x="378" y="229.7943" width="16" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="386" y="242" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(386.25 239) scale(0.4464) translate(-386 -231.5)" style="font-size: 24pt; letter-spacing: 0px;">N</text>
 
-        <rect x="646" y="316" width="12" height="12" rx="2" fill="#2d3142"/>
-        <text x="652" y="326" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">1</text>
+        <rect x="646" y="313.7943" width="12" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="652" y="326" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(652.25 323) scale(0.4464) translate(-652 -315.5)" style="font-size: 24pt; letter-spacing: 0px;">1</text>
 
-        <rect x="760" y="324" width="16" height="12" rx="2" fill="#2d3142"/>
-        <text x="768" y="334" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">N</text>
+        <rect x="760" y="321.7944" width="16" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="768" y="334" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(768.25 331) scale(0.4464) translate(-768 -323.5)" style="font-size: 24pt; letter-spacing: 0px;">N</text>
 
-        <rect x="872" y="252" width="16" height="12" rx="2" fill="#2d3142"/>
-        <text x="880" y="262" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">1</text>
+        <rect x="872" y="249.7943" width="16" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="880" y="262" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 0)  translate(880.25 259) scale(0.4464) translate(-880 -251.5)" style="font-size: 24pt; letter-spacing: 0px;">1</text>
 
-        <rect x="872" y="268" width="16" height="12" rx="2" fill="#2d3142"/>
-        <text x="880" y="278" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600">N</text>
+        <rect x="872" y="268" width="16" height="20.1515" rx="2" fill="#2d3142"/>
+        <text x="880" y="278" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" font-weight="600" data-reading-role="main" transform="translate(0 3.5714)  translate(880.25 275) scale(0.4464) translate(-880 -267.5)" style="font-size: 24pt; letter-spacing: 0px;">N</text>
 
         <!-- Relationship labels -->
-        <rect x="304" y="220" width="56" height="14" rx="2" fill="#2d3142"/>
-        <text x="332" y="230" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">WRITES</text>
+        <rect x="304" y="218.2943" width="56" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="332" y="230" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em" data-reading-role="main" transform="translate(0 0)  translate(331.5 227.5) scale(0.4464) translate(-332 -219.5)" style="font-size: 24pt; letter-spacing: 0px;">WRITES</text>
 
-        <rect x="688" y="300" width="56" height="14" rx="2" fill="#2d3142"/>
-        <text x="716" y="310" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">TAGGED</text>
+        <rect x="688" y="298.2943" width="56" height="18.7857" rx="2" fill="#2d3142"/>
+        <text x="716" y="310" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em" data-reading-role="main" transform="translate(0 0)  translate(716 307.5) scale(0.4464) translate(-716 -299.5)" style="font-size: 24pt; letter-spacing: 0px;">TAGGED</text>
 
         <!-- Entity: Author -->
         <rect x="60" y="160" width="200" height="160" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
         <rect x="60" y="160" width="200" height="40" rx="6" fill="rgba(245,245,245,0.04)" stroke="none"/>
         <rect x="60" y="192" width="200" height="8" fill="rgba(245,245,245,0.04)"/>
         <line x1="60" y1="200" x2="260" y2="200" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-        <text x="76" y="176" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">ENTITY</text>
-        <text x="76" y="192" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif">Author</text>
-        <text x="76" y="220" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace"># id</text>
-        <text x="220" y="220" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
-        <text x="76" y="240" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">handle</text>
-        <text x="220" y="240" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="76" y="260" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">name</text>
-        <text x="220" y="260" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="76" y="280" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">bio</text>
-        <text x="220" y="280" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="76" y="300" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">site_url</text>
-        <text x="220" y="300" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
+        <text x="76" y="176" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(76 173.5) scale(0.4464) translate(-76 -167)" style="font-size: 20pt; letter-spacing: 0px;">ENTITY</text>
+        <text x="76" y="192" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 4.1875)  translate(75 187) scale(0.4464) translate(-75 -181)" style="font-size: 24pt; letter-spacing: 0px;">Author</text>
+        <text x="76" y="220" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(75 217) scale(0.4464) translate(-76 -209.5)" style="font-size: 24pt; letter-spacing: 0px;"># id</text>
+        <text x="220" y="220" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(220 217) scale(0.4464) translate(-220 -209.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
+        <text x="76" y="240" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(76 237) scale(0.4464) translate(-76 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">handle</text>
+        <text x="220" y="240" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(220 237) scale(0.4464) translate(-220 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="76" y="260" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(76 257) scale(0.4464) translate(-76 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">name</text>
+        <text x="220" y="260" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(220 257) scale(0.4464) translate(-220 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="76" y="280" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(76 277) scale(0.4464) translate(-76 -269.5)" style="font-size: 24pt; letter-spacing: 0px;">bio</text>
+        <text x="220" y="280" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(220 277) scale(0.4464) translate(-220 -269.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="76" y="300" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(76 297) scale(0.4464) translate(-76 -289.5)" style="font-size: 24pt; letter-spacing: 0px;">site_url</text>
+        <text x="220" y="300" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(220 297) scale(0.4464) translate(-220 -289.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
 
         <!-- Entity: Article (focal coral) -->
         <rect x="400" y="120" width="240" height="240" rx="6" fill="rgba(240,138,89,0.04)" stroke="#f08a59" stroke-width="1"/>
         <rect x="400" y="120" width="240" height="40" rx="6" fill="rgba(240,138,89,0.10)" stroke="none"/>
         <rect x="400" y="152" width="240" height="8" fill="rgba(240,138,89,0.10)"/>
         <line x1="400" y1="160" x2="640" y2="160" stroke="rgba(240,138,89,0.40)" stroke-width="1"/>
-        <text x="416" y="136" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">ENTITY · AGGREGATE ROOT</text>
-        <text x="416" y="152" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif">Article</text>
-        <text x="416" y="180" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace"># id</text>
-        <text x="600" y="180" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
-        <text x="416" y="200" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">title</text>
-        <text x="600" y="200" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="416" y="220" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">slug</text>
-        <text x="600" y="220" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text · unique</text>
-        <text x="416" y="240" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">body_mdx</text>
-        <text x="600" y="240" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="416" y="260" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">published_at</text>
-        <text x="600" y="260" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">timestamp</text>
-        <text x="416" y="280" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">→ author_id</text>
-        <text x="600" y="280" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
-        <text x="416" y="300" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">status</text>
-        <text x="600" y="300" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">enum</text>
-        <text x="416" y="320" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">og_image</text>
-        <text x="600" y="320" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text · url</text>
+        <text x="416" y="136" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(416 133.5) scale(0.4464) translate(-416 -127)" style="font-size: 20pt; letter-spacing: 0px;">ENTITY · AGGREGATE ROOT</text>
+        <text x="416" y="152" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 4.1875)  translate(415 147) scale(0.4464) translate(-415 -141)" style="font-size: 24pt; letter-spacing: 0px;">Article</text>
+        <text x="416" y="180" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(415 177) scale(0.4464) translate(-416 -169.5)" style="font-size: 24pt; letter-spacing: 0px;"># id</text>
+        <text x="600" y="180" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600 177) scale(0.4464) translate(-600 -169.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
+        <text x="416" y="200" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 197) scale(0.4464) translate(-416 -189.5)" style="font-size: 24pt; letter-spacing: 0px;">title</text>
+        <text x="600" y="200" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600 197) scale(0.4464) translate(-600 -189.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="416" y="220" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 217) scale(0.4464) translate(-416 -209.5)" style="font-size: 24pt; letter-spacing: 0px;">slug</text>
+        <text x="600" y="220" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600.4922 217) scale(0.4464) translate(-600 -209.5)" style="font-size: 24pt; letter-spacing: 0px;">text · unique</text>
+        <text x="416" y="240" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 237) scale(0.4464) translate(-416 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">body_mdx</text>
+        <text x="600" y="240" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600 237) scale(0.4464) translate(-600 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="416" y="260" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 257) scale(0.4464) translate(-416 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">published_at</text>
+        <text x="600" y="260" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600.5 257) scale(0.4464) translate(-600 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">timestamp</text>
+        <text x="416" y="280" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(415 277) scale(0.4464) translate(-416 -269.5)" style="font-size: 24pt; letter-spacing: 0px;">→ author_id</text>
+        <text x="600" y="280" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600 277) scale(0.4464) translate(-600 -269.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
+        <text x="416" y="300" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 297) scale(0.4464) translate(-416 -289.5)" style="font-size: 24pt; letter-spacing: 0px;">status</text>
+        <text x="600" y="300" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600.4941 297) scale(0.4464) translate(-600 -289.5)" style="font-size: 24pt; letter-spacing: 0px;">enum</text>
+        <text x="416" y="320" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(416 317) scale(0.4464) translate(-416 -309.5)" style="font-size: 24pt; letter-spacing: 0px;">og_image</text>
+        <text x="600" y="320" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(600.498 317) scale(0.4464) translate(-600 -309.5)" style="font-size: 24pt; letter-spacing: 0px;">text · url</text>
 
         <!-- Entity: Tag -->
         <rect x="780" y="120" width="200" height="128" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
         <rect x="780" y="120" width="200" height="40" rx="6" fill="rgba(245,245,245,0.04)" stroke="none"/>
         <rect x="780" y="152" width="200" height="8" fill="rgba(245,245,245,0.04)"/>
         <line x1="780" y1="160" x2="980" y2="160" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-        <text x="796" y="136" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">ENTITY</text>
-        <text x="796" y="152" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif">Tag</text>
-        <text x="796" y="180" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace"># id</text>
-        <text x="940" y="180" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
-        <text x="796" y="200" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">slug</text>
-        <text x="940" y="200" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text · unique</text>
-        <text x="796" y="220" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">name</text>
-        <text x="940" y="220" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
-        <text x="796" y="240" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">description</text>
-        <text x="940" y="240" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">text</text>
+        <text x="796" y="136" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(796 133.5) scale(0.4464) translate(-796 -127)" style="font-size: 20pt; letter-spacing: 0px;">ENTITY</text>
+        <text x="796" y="152" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 4.1875)  translate(796 147) scale(0.4464) translate(-796 -141)" style="font-size: 24pt; letter-spacing: 0px;">Tag</text>
+        <text x="796" y="180" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(795 177) scale(0.4464) translate(-796 -169.5)" style="font-size: 24pt; letter-spacing: 0px;"># id</text>
+        <text x="940" y="180" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940 177) scale(0.4464) translate(-940 -169.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
+        <text x="796" y="200" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(796 197) scale(0.4464) translate(-796 -189.5)" style="font-size: 24pt; letter-spacing: 0px;">slug</text>
+        <text x="940" y="200" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940.4922 197) scale(0.4464) translate(-940 -189.5)" style="font-size: 24pt; letter-spacing: 0px;">text · unique</text>
+        <text x="796" y="220" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(796 217) scale(0.4464) translate(-796 -209.5)" style="font-size: 24pt; letter-spacing: 0px;">name</text>
+        <text x="940" y="220" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940 217) scale(0.4464) translate(-940 -209.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
+        <text x="796" y="240" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(796 237) scale(0.4464) translate(-796 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">description</text>
+        <text x="940" y="240" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940 237) scale(0.4464) translate(-940 -229.5)" style="font-size: 24pt; letter-spacing: 0px;">text</text>
 
         <!-- Entity: ArticleTag (join) -->
         <rect x="780" y="280" width="200" height="96" rx="6" fill="rgba(245,245,245,0.04)" stroke="#bfc0c0" stroke-width="1" stroke-dasharray="4,3"/>
         <rect x="780" y="280" width="200" height="40" rx="6" fill="rgba(245,245,245,0.06)" stroke="none"/>
         <rect x="780" y="312" width="200" height="8" fill="rgba(245,245,245,0.06)"/>
         <line x1="780" y1="320" x2="980" y2="320" stroke="rgba(245,245,245,0.22)" stroke-width="1"/>
-        <text x="796" y="296" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">JOIN</text>
-        <text x="796" y="312" fill="#f5f5f5" font-size="14" font-weight="600" font-family="'Geist', sans-serif">ArticleTag</text>
-        <text x="796" y="340" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">→ article_id</text>
-        <text x="940" y="340" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
-        <text x="796" y="360" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace">→ tag_id</text>
-        <text x="940" y="360" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end">uuid</text>
+        <text x="796" y="296" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(796 293.5) scale(0.4464) translate(-796 -287)" style="font-size: 20pt; letter-spacing: 0px;">JOIN</text>
+        <text x="796" y="312" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 4.1875)  translate(795 307) scale(0.4464) translate(-795 -301)" style="font-size: 24pt; letter-spacing: 0px;">ArticleTag</text>
+        <text x="796" y="340" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(795 337) scale(0.4464) translate(-796 -329.5)" style="font-size: 24pt; letter-spacing: 0px;">→ article_id</text>
+        <text x="940" y="340" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940 337) scale(0.4464) translate(-940 -329.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
+        <text x="796" y="360" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(795 357) scale(0.4464) translate(-796 -349.5)" style="font-size: 24pt; letter-spacing: 0px;">→ tag_id</text>
+        <text x="940" y="360" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(940 357) scale(0.4464) translate(-940 -349.5)" style="font-size: 24pt; letter-spacing: 0px;">uuid</text>
 
         <!-- Legend -->
         <line x1="40" y1="404" x2="960" y2="404" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-        <text x="40" y="420" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="420" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-30.1786 12.6342)  translate(40 417.5) scale(0.4464) translate(-40 -409.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="40" y="436" width="14" height="10" rx="2" fill="rgba(240,138,89,0.04)" stroke="#f08a59" stroke-width="1"/>
-        <text x="60" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Aggregate root</text>
+        <rect x="40" y="436" width="14" height="10" rx="2" fill="rgba(240,138,89,0.04)" stroke="#f08a59" stroke-width="1" transform="translate(32.256 -11.1786) "/>
+        <text x="60" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(31.8274 -11.089)  translate(59 441) scale(0.4464) translate(-59 -433)" style="font-size: 24pt; letter-spacing: 0px;">Aggregate root</text>
 
-        <rect x="180" y="436" width="14" height="10" rx="2" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="200" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Entity</text>
+        <rect x="180" y="436" width="14" height="10" rx="2" fill="#393e53" stroke="#f5f5f5" stroke-width="1" transform="translate(21.9574 -11.1786) "/>
+        <text x="200" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(19.9753 -11.089)  translate(200 441) scale(0.4464) translate(-200 -433)" style="font-size: 24pt; letter-spacing: 0px;">Entity</text>
 
-        <rect x="268" y="436" width="14" height="10" rx="2" fill="rgba(245,245,245,0.04)" stroke="#bfc0c0" stroke-width="1" stroke-dasharray="3,2"/>
-        <text x="288" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Join table</text>
+        <rect x="268" y="436" width="14" height="10" rx="2" fill="rgba(245,245,245,0.04)" stroke="#bfc0c0" stroke-width="1" stroke-dasharray="3,2" transform="translate(2.8726 -11.1786) "/>
+        <text x="288" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(0.8904 -11.089)  translate(288 441) scale(0.4464) translate(-288 -433)" style="font-size: 24pt; letter-spacing: 0px;">Join table</text>
 
-        <text x="372" y="444" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace" font-weight="600">#</text>
-        <text x="388" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Primary key</text>
+        <text x="372" y="444" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" font-weight="600" data-reading-role="legend" transform="translate(-5.7436 -10.8658)  translate(371 441) scale(0.4464) translate(-372 -433.5)" style="font-size: 24pt; letter-spacing: 0px;">#</text>
+        <text x="388" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(0.4349 -11.089)  translate(388 441) scale(0.4464) translate(-388 -433)" style="font-size: 24pt; letter-spacing: 0px;">Primary key</text>
 
-        <text x="476" y="444" fill="#f5f5f5" font-size="10" font-family="'Geist Mono', monospace" font-weight="600">→</text>
-        <text x="492" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Foreign key</text>
+        <text x="476" y="444" fill="#f5f5f5" font-size="24pt" font-family="'Geist Mono', monospace" font-weight="600" data-reading-role="legend" transform="translate(4.9885 -10.8658)  translate(475 441) scale(0.4464) translate(-476 -433.5)" style="font-size: 24pt; letter-spacing: 0px;">→</text>
+        <text x="492" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(11.1671 -11.089)  translate(492 441) scale(0.4464) translate(-492 -433)" style="font-size: 24pt; letter-spacing: 0px;">Foreign key</text>
 
-        <text x="584" y="444" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" font-weight="600">1 / N</text>
-        <text x="616" y="444" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Cardinality</text>
-      </svg>
+        <text x="584" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" font-weight="600" data-reading-role="legend" transform="translate(8.955 -10.8658)  translate(584 441) scale(0.4464) translate(-584 -433.5)" style="font-size: 24pt; letter-spacing: 0px;">1 / N</text>
+        <text x="616" y="444" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(31.5384 -11.089)  translate(616 441) scale(0.4464) translate(-616 -433)" style="font-size: 24pt; letter-spacing: 0px;">Cardinality</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

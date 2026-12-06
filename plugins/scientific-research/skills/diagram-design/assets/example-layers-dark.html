@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:691px; }
   </style>
 </head>
 <body>
@@ -58,23 +61,24 @@
     <p class="eyebrow">Layer stack · Diagram Design</p>
     <h1>AI app stack · Where the work actually happens</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="layers-dark-title layers-dark-desc">
-      <title id="layers-dark-title">AI app stack · Where the work actually happens</title>
-      <desc id="layers-dark-desc">Layer stack showing model weights, SDK, prompts, agent harness, and UI surface, with the agent harness highlighted as the focal layer.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 691" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="layers-dark-title layers-dark-desc" width="1280" height="691" data-reading-size="24pt" style=""><title id="layers-dark-title">AI app stack · Where the work actually happens</title><desc id="layers-dark-desc">Layer stack showing model weights, SDK, prompts, agent harness, and UI surface, with the agent harness highlighted as the focal layer.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.28) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="539.8438" fill="#2d3142"/>
+        <rect width="1000" height="539.8438" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Direction column (left margin) -->
-        <text x="60" y="68" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">ABSTRACTION</text>
+        <text x="60" y="68" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(59 65.5) scale(0.7813) translate(-59 -57.5)" style="font-size: 24pt; letter-spacing: 0px;">ABSTRACTION</text>
         <line x1="80" y1="80" x2="80" y2="400" stroke="rgba(245,245,245,0.30)" stroke-width="1"/>
         <polygon points="76,80 84,80 80,72" fill="#bfc0c0"/>
-        <text x="60" y="416" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">SILICON</text>
+        <text x="60" y="416" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(60 413.5) scale(0.7813) translate(-60 -405.5)" style="font-size: 24pt; letter-spacing: 0px;">SILICON</text>
 
         <!-- Stack container hairlines (top + bottom edges) -->
         <line x1="120" y1="80" x2="960" y2="80" stroke="rgba(245,245,245,0.12)" stroke-width="1"/>
@@ -83,41 +87,42 @@
         <!-- L5 — UI (top layer, lifted fill) -->
         <rect x="120" y="80" width="840" height="64" fill="#393e53"/>
         <line x1="120" y1="144" x2="960" y2="144" stroke="rgba(245,245,245,0.12)" stroke-width="1"/>
-        <text x="140" y="116" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">L5</text>
-        <text x="260" y="118" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif">UI surface</text>
-        <text x="940" y="118" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em">chat, editor, canvas</text>
+        <text x="140" y="116" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(140 113.5) scale(0.7813) translate(-140 -107)" style="font-size: 20pt; letter-spacing: 0px;">L5</text>
+        <text x="260" y="118" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(260 112.5) scale(0.7813) translate(-260 -107)" style="font-size: 24pt; letter-spacing: 0px;">UI surface</text>
+        <text x="940" y="118" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(940 115) scale(0.7813) translate(-940 -109)" style="font-size: 20pt; letter-spacing: 0px;">chat, editor, canvas</text>
 
         <!-- L4 — Agent harness (FOCAL, coral tint + coral stroke) -->
         <rect x="120" y="144" width="840" height="64" fill="rgba(240,138,89,0.12)"/>
         <rect x="120" y="144" width="840" height="64" fill="none" stroke="#f08a59" stroke-width="1"/>
-        <text x="140" y="180" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em" font-weight="600">L4</text>
-        <text x="260" y="182" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Agent harness</text>
-        <text x="940" y="182" fill="#f08a59" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em">tools, memory, loop</text>
+        <text x="140" y="180" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" font-weight="600" data-reading-role="note" transform="translate(0 0)  translate(140 177.5) scale(0.7813) translate(-140 -171)" style="font-size: 20pt; letter-spacing: 0px;">L4</text>
+        <text x="260" y="182" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(259 176.5) scale(0.7813) translate(-259 -171)" style="font-size: 24pt; letter-spacing: 0px;">Agent harness</text>
+        <text x="940" y="182" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(940 179) scale(0.7813) translate(-940 -173)" style="font-size: 20pt; letter-spacing: 0px;">tools, memory, loop</text>
 
         <!-- L3 — Prompt layer -->
         <rect x="120" y="208" width="840" height="64" fill="#2d3142"/>
         <line x1="120" y1="272" x2="960" y2="272" stroke="rgba(245,245,245,0.12)" stroke-width="1"/>
-        <text x="140" y="244" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">L3</text>
-        <text x="260" y="246" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Prompt layer</text>
-        <text x="940" y="246" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em">system, few-shot, caching</text>
+        <text x="140" y="244" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(140 241.5) scale(0.7813) translate(-140 -235)" style="font-size: 20pt; letter-spacing: 0px;">L3</text>
+        <text x="260" y="246" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(260 240.5) scale(0.7813) translate(-260 -235)" style="font-size: 24pt; letter-spacing: 0px;">Prompt layer</text>
+        <text x="940" y="246" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(940 243) scale(0.7813) translate(-940.3339 -237)" style="font-size: 20pt; letter-spacing: 0px;">system, few-shot, caching</text>
 
         <!-- L2 — SDK -->
         <rect x="120" y="272" width="840" height="64" fill="#221f1c"/>
         <line x1="120" y1="336" x2="960" y2="336" stroke="rgba(245,245,245,0.12)" stroke-width="1"/>
-        <text x="140" y="308" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">L2</text>
-        <text x="260" y="310" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif">SDK / client</text>
-        <text x="940" y="310" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em">auth, retries, streaming</text>
+        <text x="140" y="308" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(140 305.5) scale(0.7813) translate(-140 -299)" style="font-size: 20pt; letter-spacing: 0px;">L2</text>
+        <text x="260" y="310" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(260 304.5) scale(0.7813) translate(-260 -299)" style="font-size: 24pt; letter-spacing: 0px;">SDK / client</text>
+        <text x="940" y="310" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(940 307) scale(0.7813) translate(-940.3323 -301)" style="font-size: 20pt; letter-spacing: 0px;">auth, retries, streaming</text>
 
         <!-- L1 — Model -->
         <rect x="120" y="336" width="840" height="64" fill="#221f1c"/>
-        <text x="140" y="372" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">L1</text>
-        <text x="260" y="374" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Model weights</text>
-        <text x="940" y="374" fill="#bfc0c0" font-size="10" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em">opus, sonnet, haiku</text>
+        <text x="140" y="372" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(140 369.5) scale(0.7813) translate(-140 -363)" style="font-size: 20pt; letter-spacing: 0px;">L1</text>
+        <text x="260" y="374" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(260 368.5) scale(0.7813) translate(-260 -363)" style="font-size: 24pt; letter-spacing: 0px;">Model weights</text>
+        <text x="940" y="374" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(940 371) scale(0.7813) translate(-940 -365)" style="font-size: 20pt; letter-spacing: 0px;">opus, sonnet, haiku</text>
 
         <!-- Caption -->
-        <text x="120" y="456" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">FOCAL LAYER</text>
-        <text x="240" y="456" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">The harness is where most product differentiation actually lives — tools, memory, and the loop that stitches model calls into useful work.</text>
-      </svg>
+        <text x="120" y="456" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(-102.8125 24.4838)  translate(120 453.5) scale(0.7813) translate(-120 -445.5)" style="font-size: 24pt; letter-spacing: 0px;">FOCAL LAYER</text>
+        <text x="240" y="456" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="main" transform="translate(-19.969 0.000) translate(-44.7988 40.2192)  translate(240 453) scale(0.7813) translate(-240 -465)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="240" dy="0">The harness is where most product differentiation actually lives — </tspan><tspan x="240" dy="1.25em">tools, memory, and the loop that stitches model calls into useful work.</tspan></text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

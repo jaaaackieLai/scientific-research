@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1440px; min-width:1440px; max-width:none; height:772px; }
   </style>
 </head>
 <body>
@@ -58,62 +61,64 @@
     <p class="eyebrow">Pyramid · Diagram Design</p>
     <h1>Content pyramid · what compounds</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pyramid-title pyramid-desc">
-      <title id="pyramid-title">Content pyramid · what compounds</title>
-      <desc id="pyramid-desc">Content pyramid showing short posts, essays, long-form guides, and a flagship book ordered by shipping cadence and leverage.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1440 772" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pyramid-title pyramid-desc" width="1440" height="772" data-reading-size="24pt" style=""><title id="pyramid-title">Content pyramid · what compounds</title><desc id="pyramid-desc">Content pyramid showing short posts, essays, long-form guides, and a flagship book ordered by shipping cadence and leverage.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.44) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="536.1111" fill="#f5f5f5"/>
+        <rect width="1000" height="536.1111" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Left axis: direction of rarity -->
         <line x1="100" y1="40" x2="100" y2="320" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
         <polygon points="96,40 104,40 100,28" fill="rgba(45,49,66,0.45)"/>
-        <text x="80" y="216" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="middle" transform="rotate(-90 80 216)">RARER · FEWER · COMPOUNDS ↑</text>
+        <text x="80" y="216" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="middle" transform="translate(0 0) rotate(-90 80 216) translate(80 213.5) scale(0.6944) translate(-80 -205.5)" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;">RARER · FEWER · COMPOUNDS ↑</text>
 
         <!-- Base layer: Short posts -->
         <polygon points="244,280 756,280 820,344 180,344" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
-        <text x="500" y="308" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Short posts</text>
-        <text x="500" y="324" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">daily · ~200 words</text>
-        <text x="836" y="316" fill="#5a6580" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.08em">~240/yr</text>
+        <text x="500" y="308" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1611 304) scale(0.6944) translate(-500 -297)" style="font-size: 24pt; letter-spacing: 0px;">Short posts</text>
+        <text x="500" y="324" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 14.2857)  translate(500.021 321) scale(0.6944) translate(-500 -313.5)" style="font-size: 24pt; letter-spacing: 0px;">daily · ~200 words</text>
+        <text x="836" y="316" fill="#5a6580" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(836 313) scale(0.6944) translate(-836 -305.5)" style="font-size: 24pt; letter-spacing: 0px;">~240/yr</text>
 
         <!-- L3: Essays -->
         <polygon points="308,216 692,216 756,280 244,280" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
-        <text x="500" y="244" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Essays</text>
-        <text x="500" y="260" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">weekly · 800–1,500 words</text>
-        <text x="776" y="252" fill="#5a6580" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.08em">~48/yr</text>
+        <text x="500" y="244" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1621 240) scale(0.6944) translate(-500 -233)" style="font-size: 24pt; letter-spacing: 0px;">Essays</text>
+        <text x="500" y="260" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 14.2857)  translate(499.522 257) scale(0.6944) translate(-500 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">weekly · 800–1,500 words</text>
+        <text x="776" y="252" fill="#5a6580" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(776 249) scale(0.6944) translate(-776 -241.5)" style="font-size: 24pt; letter-spacing: 0px;">~48/yr</text>
 
         <!-- L2: Long-form guides -->
         <polygon points="372,152 628,152 692,216 308,216" fill="#ececec" stroke="rgba(45,49,66,0.12)" stroke-width="1"/>
-        <text x="500" y="180" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Long-form guides</text>
-        <text x="500" y="196" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">quarterly · 4,000+ words</text>
-        <text x="716" y="188" fill="#5a6580" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.08em">~4/yr</text>
+        <text x="500" y="180" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1572 176) scale(0.6944) translate(-500 -169)" style="font-size: 24pt; letter-spacing: 0px;">Long-form guides</text>
+        <text x="500" y="196" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 14.2857)  translate(500.022 193) scale(0.6944) translate(-500 -185.5)" style="font-size: 24pt; letter-spacing: 0px;">quarterly · 4,000+ words</text>
+        <text x="716" y="188" fill="#5a6580" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(716 185) scale(0.6944) translate(-716 -177.5)" style="font-size: 24pt; letter-spacing: 0px;">~4/yr</text>
 
         <!-- Apex: Flagship book — CORAL FOCAL (true pyramid peak — single triangle, consistent slope with layers below) -->
         <polygon points="500,24 628,152 372,152" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <text x="500" y="120" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Flagship book</text>
-        <text x="500" y="136" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">every 3–5 years</text>
-        <text x="656" y="112" fill="#bf4520" font-size="9" font-family="'Geist Mono', monospace" letter-spacing="0.08em">the apex</text>
+        <text x="500" y="120" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1582 116) scale(0.6944) translate(-500.1016 -109)" style="font-size: 24pt; letter-spacing: 0px;">Flagship book</text>
+        <text x="500" y="136" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 14.2857)  translate(500.0205 133) scale(0.6944) translate(-500 -125.5)" style="font-size: 24pt; letter-spacing: 0px;">every 3–5 years</text>
+        <text x="656" y="112" fill="#bf4520" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" data-reading-role="main" transform="translate(0 0)  translate(656 109) scale(0.6944) translate(-656 -101.5)" style="font-size: 24pt; letter-spacing: 0px;">the apex</text>
 
         <!-- Footnote under pyramid -->
-        <text x="500" y="384" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" text-anchor="middle" font-style="italic">The base funds the apex. The apex defines the base.</text>
+        <text x="500" y="384" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" text-anchor="middle" font-style="italic" data-reading-role="main" transform="translate(0 0)  translate(500 381) scale(0.6944) translate(-500 -373)" style="font-size: 24pt; letter-spacing: 0px;">The base funds the apex. The apex defines the base.</text>
 
         <!-- Legend -->
         <line x1="40" y1="436" x2="960" y2="436" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="40" y="452" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="452" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-24.7222 22.4866)  translate(40 449.5) scale(0.6944) translate(-40 -441.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="40" y="464" width="16" height="12" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <text x="64" y="474" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Apex — rarest, highest leverage</text>
+        <rect x="40" y="464" width="16" height="12" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1" transform="translate(72.2014 1.7778) "/>
+        <text x="64" y="474" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(71.757 0.6394)  translate(63 471) scale(0.6944) translate(-63 -463)" style="font-size: 24pt; letter-spacing: 0px;">Apex — rarest, highest leverage</text>
 
-        <rect x="280" y="464" width="16" height="12" fill="#ececec" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
-        <text x="304" y="474" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Supporting layer — the volume work</text>
+        <rect x="280" y="464" width="16" height="12" fill="#ececec" stroke="rgba(45,49,66,0.25)" stroke-width="1" transform="translate(196.4844 1.7778) "/>
+        <text x="304" y="474" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(194.7344 0.6394)  translate(304 471) scale(0.6944) translate(-304 -463)" style="font-size: 24pt; letter-spacing: 0px;">Supporting layer — the volume work</text>
 
-        <text x="560" y="474" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Layer width is honest: narrower = rarer shipping cadence.</text>
-      </svg>
+        <text x="560" y="474" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(-544.7222 37.056)  translate(560 471) scale(0.6944) translate(-560 -463)" style="font-size: 24pt; letter-spacing: 0px;">Layer width is honest: narrower = rarer shipping cadence.</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

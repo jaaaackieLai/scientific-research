@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2880px; min-width:2880px; max-width:none; height:1329px; }
   </style>
 </head>
 <body>
@@ -58,22 +61,23 @@
     <p class="eyebrow">Tree · Diagram Design</p>
     <h1>Claude Code skill taxonomy</h1>
 
-    <svg viewBox="0 0 1000 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tree-title tree-desc">
-      <title id="tree-title">Claude Code skill taxonomy</title>
-      <desc id="tree-desc">Tree diagram showing a Skills root branching into Design, Engineering, and Research categories and their leaf skills.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2880 1329" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tree-title tree-desc" width="2880" height="1329" data-reading-size="24pt" style=""><title id="tree-title">Claude Code skill taxonomy</title><desc id="tree-desc">Tree diagram showing a Skills root branching into Design, Engineering, and Research categories and their leaf skills.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(2.88) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="461.4583" fill="#f5f5f5"/>
+        <rect width="1000" height="461.4583" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Tier tags (left margin) -->
-        <text x="40" y="108" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">TIER 0 · ROOT</text>
-        <text x="40" y="224" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="start">TIER 1</text>
-        <text x="40" y="324" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="start">TIER 2</text>
+        <text x="40" y="108" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(40 105.5) scale(0.3472) translate(-40 -97.5)" style="font-size: 24pt; letter-spacing: 0px;">TIER 0 · ROOT</text>
+        <text x="40" y="224" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="start" data-reading-role="main" transform="translate(0 0)  translate(40 221.5) scale(0.3472) translate(-40 -213.5)" style="font-size: 24pt; letter-spacing: 0px;">TIER 1</text>
+        <text x="40" y="324" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" text-anchor="start" data-reading-role="main" transform="translate(0 0)  translate(40 321.5) scale(0.3472) translate(-40 -313.5)" style="font-size: 24pt; letter-spacing: 0px;">TIER 2</text>
 
         <!-- Connectors drawn first (behind nodes) -->
         <!-- Root → Tier 1 bus -->
@@ -95,79 +99,80 @@
         <!-- Root node: Skills (coral focal) -->
         <rect x="420" y="80" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="420" y="80" width="160" height="48" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <rect x="428" y="88" width="32" height="12" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
-        <text x="444" y="97" fill="#bf4520" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ROOT</text>
-        <text x="500" y="118" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Skills</text>
+        <rect x="428" y="88" width="32" height="12.8192" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
+        <text x="444" y="97" fill="#bf4520" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(444 95) scale(0.3472) translate(-444 -88)" style="font-size: 20pt; letter-spacing: 0px;">ROOT</text>
+        <text x="500" y="118" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1602 114) scale(0.3472) translate(-500 -107)" style="font-size: 24pt; letter-spacing: 0px;">Skills</text>
 
         <!-- Tier 1: Design -->
         <rect x="140" y="208" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="140" y="208" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="148" y="216" width="28" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-        <text x="162" y="225" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CAT</text>
-        <text x="220" y="240" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Design</text>
-        <text x="220" y="252" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">ui · visual · ux</text>
+        <rect x="148" y="216" width="28" height="12.8192" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="162" y="225" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(162 223) scale(0.3472) translate(-162 -216)" style="font-size: 20pt; letter-spacing: 0px;">CAT</text>
+        <text x="220" y="240" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(220 236) scale(0.3472) translate(-220 -229)" style="font-size: 24pt; letter-spacing: 0px;">Design</text>
+        <text x="220" y="252" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0.6181)  translate(220.0259 249) scale(0.3472) translate(-220.1678 -243)" style="font-size: 20pt; letter-spacing: 0px;">ui · visual · ux</text>
 
         <!-- Tier 1: Engineering -->
         <rect x="420" y="208" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="420" y="208" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="428" y="216" width="28" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-        <text x="442" y="225" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CAT</text>
-        <text x="500" y="240" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Engineering</text>
-        <text x="500" y="252" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">ship · review · test</text>
+        <rect x="428" y="216" width="28" height="12.8192" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="442" y="225" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(442 223) scale(0.3472) translate(-442 -216)" style="font-size: 20pt; letter-spacing: 0px;">CAT</text>
+        <text x="500" y="240" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500 236) scale(0.3472) translate(-500 -229)" style="font-size: 24pt; letter-spacing: 0px;">Engineering</text>
+        <text x="500" y="252" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0.6181)  translate(500.0239 249) scale(0.3472) translate(-500 -243)" style="font-size: 20pt; letter-spacing: 0px;">ship · review · test</text>
 
         <!-- Tier 1: Research -->
         <rect x="700" y="208" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="700" y="208" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="708" y="216" width="28" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-        <text x="722" y="225" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CAT</text>
-        <text x="780" y="240" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Research</text>
-        <text x="780" y="252" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">investigate · analyze</text>
+        <rect x="708" y="216" width="28" height="12.8192" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+        <text x="722" y="225" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(722 223) scale(0.3472) translate(-722 -216)" style="font-size: 20pt; letter-spacing: 0px;">CAT</text>
+        <text x="780" y="240" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(780 236) scale(0.3472) translate(-780 -229)" style="font-size: 24pt; letter-spacing: 0px;">Research</text>
+        <text x="780" y="252" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0.6181)  translate(780.0215 249) scale(0.3472) translate(-780 -243)" style="font-size: 20pt; letter-spacing: 0px;">investigate · analyze</text>
 
         <!-- Tier 2: polish -->
         <rect x="60" y="336" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="60" y="336" width="160" height="48" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="140" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">polish</text>
-        <text x="140" y="372" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">align · space · rhythm</text>
+        <text x="140" y="360" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(140 356) scale(0.3472) translate(-140 -349)" style="font-size: 24pt; letter-spacing: 0px;">polish</text>
+        <text x="140" y="372" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.2914)  translate(140.019 369) scale(0.3472) translate(-140 -363)" style="font-size: 20pt; letter-spacing: 0px;">align · space · rhythm</text>
 
         <!-- Tier 2: critique -->
         <rect x="220" y="336" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="220" y="336" width="160" height="48" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="300" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">critique</text>
-        <text x="300" y="372" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">hierarchy · density</text>
+        <text x="300" y="360" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(300.1621 356) scale(0.3472) translate(-300 -349)" style="font-size: 24pt; letter-spacing: 0px;">critique</text>
+        <text x="300" y="372" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.2914)  translate(300.0186 369) scale(0.3472) translate(-300.1701 -363)" style="font-size: 20pt; letter-spacing: 0px;">hierarchy · density</text>
 
         <!-- Tier 2: review -->
         <rect x="400" y="336" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="400" y="336" width="160" height="48" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="480" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">review</text>
-        <text x="480" y="372" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">pre-land diff · sql</text>
+        <text x="480" y="360" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(480.333 356) scale(0.3472) translate(-480.5547 -349)" style="font-size: 24pt; letter-spacing: 0px;">review</text>
+        <text x="480" y="372" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.2914)  translate(480.0186 369) scale(0.3472) translate(-480 -363)" style="font-size: 20pt; letter-spacing: 0px;">pre-land diff · sql</text>
 
         <!-- Tier 2: ship -->
         <rect x="580" y="336" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="580" y="336" width="160" height="48" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="660" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">ship</text>
-        <text x="660" y="372" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">merge · deploy · verify</text>
+        <text x="660" y="360" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(660.333 356) scale(0.3472) translate(-660 -349)" style="font-size: 24pt; letter-spacing: 0px;">ship</text>
+        <text x="660" y="372" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.2914)  translate(660.0244 369) scale(0.3472) translate(-660.1654 -363)" style="font-size: 20pt; letter-spacing: 0px;">merge · deploy · verify</text>
 
         <!-- Tier 2: investigate -->
         <rect x="760" y="336" width="160" height="48" rx="6" fill="#f5f5f5"/>
         <rect x="760" y="336" width="160" height="48" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="840" y="360" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">investigate</text>
-        <text x="840" y="372" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">root cause · evidence</text>
+        <text x="840" y="360" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(840.1563 356) scale(0.3472) translate(-840 -349)" style="font-size: 24pt; letter-spacing: 0px;">investigate</text>
+        <text x="840" y="372" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 3.2914)  translate(840.0215 369) scale(0.3472) translate(-840 -363)" style="font-size: 20pt; letter-spacing: 0px;">root cause · evidence</text>
 
         <!-- Legend strip -->
         <line x1="40" y1="412" x2="960" y2="412" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="40" y="428" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="428" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-32.3611 8.4933)  translate(40 425.5) scale(0.3472) translate(-40 -417.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="40" y="444" width="14" height="10" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <text x="60" y="452" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Root · focal</text>
+        <rect x="40" y="444" width="14" height="10" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1" transform="translate(16.1007 -15.3611) "/>
+        <text x="60" y="452" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(13.2257 -15.1803)  translate(60 449) scale(0.3472) translate(-60 -441)" style="font-size: 24pt; letter-spacing: 0px;">Root · focal</text>
 
-        <rect x="180" y="444" width="14" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="200" y="452" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Category branch</text>
+        <rect x="180" y="444" width="14" height="10" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1" transform="translate(-37.6286 -15.3611) "/>
+        <text x="200" y="452" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-40.5036 -15.1803)  translate(200 449) scale(0.3472) translate(-200 -441)" style="font-size: 24pt; letter-spacing: 0px;">Category branch</text>
 
-        <rect x="340" y="444" width="14" height="10" rx="2" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8"/>
-        <text x="360" y="452" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Leaf skill</text>
+        <rect x="340" y="444" width="14" height="10" rx="2" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="0.8" transform="translate(-86.5574 -15.3611) "/>
+        <text x="360" y="452" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-89.4324 -15.1803)  translate(360 449) scale(0.3472) translate(-360 -441)" style="font-size: 24pt; letter-spacing: 0px;">Leaf skill</text>
 
-        <text x="500" y="452" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Orthogonal connectors only. Coral marks the root — every branch descends from one idea.</text>
-      </svg>
+        <text x="500" y="452" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(-173.8704 -8.2363)  translate(500 449) scale(0.3472) translate(-500 -461)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="500" dy="0">Orthogonal connectors only. Coral marks the root — every branch </tspan><tspan x="500" dy="1.25em">descends from one idea.</tspan></text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>
