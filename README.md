@@ -12,7 +12,6 @@ This skill pack is here to help with exactly that. It helps you find papers and 
 | --- | --- |
 | paper-search | Search and filter papers by fixed quality criteria; outputs a list of qualifying papers with the reason for each decision |
 | paper-dissector | Deep-read one paper (insight, motivation, problem, method, why it works), always check it against the official code, and write a note into the project's `docs/papers/` |
-| idea-forge | Turn a research problem into one grounded proposal: isolated sub-agents map method-level gaps, freeze the obvious solutions, transfer a mechanism from another field, review it adversarially against those obvious solutions, and write it up; every cited paper must have been read. Adapted from IdeaScientist (arXiv:2610.04074) |
 | article-advice | Review, rewrite, or draft paper sections from your own material, plus cross-section consistency checks; AI-written text always carries an academic-ethics notice |
 | figure-smith | Make or review paper data figures with matplotlib, from templates for bar charts (method comparisons, ablations), line charts (hyperparameter sensitivity), heatmaps (two-hyperparameter sweeps), and scatter plots (overlapping groups, one distribution split into subgroups). Records each project's drawing conventions in `figures/AGENTS.md` when the first figure is made and follows them for every later figure, so one project keeps one style |
 | table-smith | Make or review LaTeX tables of experimental results. Save the source in `tables/`, compile with Tectonic, crop the PDF with 2 mm margins, and render a PNG at configurable DPI (default 200). Supports Windows and Linux. |
@@ -74,4 +73,4 @@ cp -rf "scientific-research/plugins/scientific-research/skills/"* ".agents/skill
 Notes:
 - This copies the current version. After the skills here are updated, copy them again to sync.
 - With this method, skill names have no prefix.
-- idea-forge's and grill-with-docs's sub-agents ship as plugin agents (`plugins/scientific-research/agents/`), which only load with Option 1. A copied skill falls back to general-purpose sub-agents that follow its `roles/` files.
+- grill-with-docs's sub-agent ships as a plugin agent (`plugins/scientific-research/agents/`), which only loads with Option 1. A copied skill falls back to a general-purpose sub-agent that follows its `roles/` file.
