@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1600px; min-width:1600px; max-width:none; height:696px; }
   </style>
 </head>
 <body>
@@ -58,28 +61,29 @@
     <p class="eyebrow">Timeline · Diagram Design</p>
     <h1>Product launch · fourteen months</h1>
 
-    <svg viewBox="0 0 1000 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="timeline-title timeline-desc">
-      <title id="timeline-title">Product launch · fourteen months</title>
-      <desc id="timeline-desc">Timeline showing product milestones from the first post in February 2025 through three design versions and the schematic skill in April 2026.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1600 696" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="timeline-title timeline-desc" width="1600" height="696" data-reading-size="24pt" style=""><title id="timeline-title">Product launch · fourteen months</title><desc id="timeline-desc">Timeline showing product milestones from the first post in February 2025 through three design versions and the schematic skill in April 2026.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.6) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1000" height="435" fill="#f5f5f5"/>
+        <rect width="1000" height="435" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Year markers (background) -->
-        <text x="60" y="340" fill="rgba(45,49,66,0.06)" font-size="72" font-weight="600" font-family="'Geist Mono', monospace">2025</text>
-        <text x="700" y="340" fill="rgba(45,49,66,0.06)" font-size="72" font-weight="600" font-family="'Geist Mono', monospace">2026</text>
+        <text x="60" y="340" fill="rgba(45,49,66,0.06)" font-size="24pt" font-weight="600" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(60 316) scale(0.625) translate(-60 -329.5)" style="font-size: 24pt; letter-spacing: 0px;">2025</text>
+        <text x="700" y="340" fill="rgba(45,49,66,0.06)" font-size="24pt" font-weight="600" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(700 316) scale(0.625) translate(-700 -329.5)" style="font-size: 24pt; letter-spacing: 0px;">2026</text>
 
         <!-- Baseline -->
         <line x1="80" y1="240" x2="920" y2="240" stroke="rgba(79,93,117,0.45)" stroke-width="1"/>
 
         <!-- Year boundary tick (between 2025 and 2026) -->
         <line x1="680" y1="232" x2="680" y2="248" stroke="rgba(45,49,66,0.20)" stroke-width="1"/>
-        <text x="680" y="260" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">JAN '26</text>
+        <text x="680" y="260" fill="#5a6580" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(680 257.5) scale(0.625) translate(-680 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">JAN '26</text>
 
         <!-- Start / end caps -->
         <line x1="80" y1="232" x2="80" y2="248" stroke="rgba(45,49,66,0.20)" stroke-width="1"/>
@@ -88,48 +92,49 @@
         <!-- Event 1: FEB 2025 · First post (below) -->
         <line x1="100" y1="240" x2="100" y2="296" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
         <circle cx="100" cy="240" r="4" fill="#2d3142"/>
-        <text x="100" y="312" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">FEB 2025</text>
-        <text x="100" y="328" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">First post</text>
+        <text x="100" y="312" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(100 309.5) scale(0.625) translate(-100 -301.5)" style="font-size: 24pt; letter-spacing: 0px;">FEB 2025</text>
+        <text x="100" y="328" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(100.5 324) scale(0.625) translate(-100.1719 -317)" style="font-size: 24pt; letter-spacing: 0px;">First post</text>
 
         <!-- Event 2: APR 2025 · Design v1 (above) -->
         <line x1="240" y1="184" x2="240" y2="240" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
         <circle cx="240" cy="240" r="4" fill="#2d3142"/>
-        <text x="240" y="156" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">APR 2025</text>
-        <text x="240" y="172" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Design v1</text>
+        <text x="240" y="156" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(239.5 153.5) scale(0.625) translate(-239.5 -145.5)" style="font-size: 24pt; letter-spacing: 0px;">APR 2025</text>
+        <text x="240" y="172" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(240 168) scale(0.625) translate(-240 -161)" style="font-size: 24pt; letter-spacing: 0px;">Design v1</text>
 
         <!-- Event 3: SEP 2025 · Design v2 (below) -->
         <line x1="500" y1="240" x2="500" y2="296" stroke="rgba(45,49,66,0.30)" stroke-width="1"/>
         <circle cx="500" cy="240" r="4" fill="#2d3142"/>
-        <text x="500" y="312" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">SEP 2025</text>
-        <text x="500" y="328" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Design v2</text>
-        <text x="500" y="344" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">typography pass</text>
+        <text x="500" y="312" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(500 309.5) scale(0.625) translate(-500 -301.5)" style="font-size: 24pt; letter-spacing: 0px;">SEP 2025</text>
+        <text x="500" y="328" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(500.1563 324) scale(0.625) translate(-500 -317)" style="font-size: 24pt; letter-spacing: 0px;">Design v2</text>
+        <text x="500" y="344" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 21.4286)  translate(500.0205 341) scale(0.625) translate(-500 -333.5)" style="font-size: 24pt; letter-spacing: 0px;">typography pass</text>
 
         <!-- Event 4: JAN 2026 · Design v3 (above, coral major) -->
         <line x1="740" y1="160" x2="740" y2="240" stroke="#bf4520" stroke-width="1"/>
         <circle cx="740" cy="240" r="6" fill="#bf4520"/>
-        <text x="740" y="128" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">JAN 2026</text>
-        <text x="740" y="148" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Design v3</text>
-        <text x="740" y="164" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">complexity budget</text>
+        <text x="740" y="128" fill="#bf4520" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(740 125.5) scale(0.625) translate(-740 -117.5)" style="font-size: 24pt; letter-spacing: 0px;">JAN 2026</text>
+        <text x="740" y="148" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(740.1055 143) scale(0.625) translate(-740 -137)" style="font-size: 24pt; letter-spacing: 0px;">Design v3</text>
+        <text x="740" y="164" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 21.4286)  translate(740.0234 161) scale(0.625) translate(-740 -153.5)" style="font-size: 24pt; letter-spacing: 0px;">complexity budget</text>
 
         <!-- Event 5: APR 2026 · now · Diagram Design skill (below, coral) -->
         <line x1="900" y1="240" x2="900" y2="296" stroke="#bf4520" stroke-width="1"/>
         <circle cx="900" cy="240" r="6" fill="#bf4520"/>
-        <text x="900" y="312" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">APR 2026 · NOW</text>
-        <text x="900" y="328" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Schematic skill</text>
-        <text x="900" y="344" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">eight diagram types</text>
+        <text x="900" y="312" fill="#bf4520" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(899.5 309.5) scale(0.625) translate(-899.7031 -301.5)" style="font-size: 24pt; letter-spacing: 0px;">APR 2026 · NOW</text>
+        <text x="900" y="328" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 10.7143)  translate(900 324) scale(0.625) translate(-900 -317)" style="font-size: 24pt; letter-spacing: 0px;">Schematic skill</text>
+        <text x="900" y="344" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(-5.1065 21.4286)  translate(900.0186 341) scale(0.625) translate(-900 -333.5)" style="font-size: 24pt; letter-spacing: 0px;">eight diagram types</text>
 
         <!-- Legend -->
         <line x1="40" y1="376" x2="960" y2="376" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="40" y="392" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="392" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-26.25 19.6875)  translate(40 389.5) scale(0.625) translate(-40 -381.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <circle cx="52" cy="408" r="4" fill="#2d3142"/>
-        <text x="68" y="412" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Event</text>
+        <circle cx="52" cy="408" r="4" fill="#2d3142" transform="translate(52.9844 0.75) "/>
+        <text x="68" y="412" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(46.6094 -0.125)  translate(68 409) scale(0.625) translate(-68 -401)" style="font-size: 24pt; letter-spacing: 0px;">Event</text>
 
-        <circle cx="148" cy="408" r="6" fill="#bf4520"/>
-        <text x="164" y="412" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Major milestone</text>
+        <circle cx="148" cy="408" r="6" fill="#bf4520" transform="translate(45.4453 0.75) "/>
+        <text x="164" y="412" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(41.0703 -0.125)  translate(164 409) scale(0.625) translate(-164 -401)" style="font-size: 24pt; letter-spacing: 0px;">Major milestone</text>
 
-        <text x="296" y="412" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Spacing is proportional to real elapsed time.</text>
-      </svg>
+        <text x="296" y="412" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="legend" transform="translate(71.4922 -0.125)  translate(296 409) scale(0.625) translate(-296 -401)" style="font-size: 24pt; letter-spacing: 0px;">Spacing is proportional to real elapsed time.</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

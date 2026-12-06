@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:720px; }
   </style>
 </head>
 <body>
@@ -58,75 +61,41 @@
     <p class="eyebrow">Nested · Diagram Design</p>
     <h1>The Project Guidance Hierarchy</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="nested-dark-title nested-dark-desc">
-      <title id="nested-dark-title">The Project Guidance Hierarchy</title>
-      <desc id="nested-dark-desc">Nested diagram showing how project guidance inherits broader scopes from the global, vault, business, and marketing levels.</desc>
-        <defs>
-          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-            <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
-          </pattern>
-        </defs>
-
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
-
-        <!-- Level 1: ~/.claude/ (global) — outermost -->
-        <rect x="40" y="60" width="920" height="380" rx="8" fill="rgba(245,245,245,0.015)" stroke="rgba(245,245,245,0.30)" stroke-width="1"/>
-        <!-- Level 2: ~/vault/ -->
-        <rect x="72" y="96" width="856" height="308" rx="8" fill="rgba(245,245,245,0.02)" stroke="rgba(245,245,245,0.35)" stroke-width="1"/>
-        <!-- Level 3: /business -->
-        <rect x="104" y="132" width="792" height="236" rx="8" fill="rgba(245,245,245,0.025)" stroke="rgba(245,245,245,0.45)" stroke-width="1"/>
-        <!-- Level 4: /marketing -->
-        <rect x="136" y="168" width="728" height="164" rx="8" fill="rgba(245,245,245,0.03)" stroke="#bfc0c0" stroke-width="1"/>
-        <!-- Level 5: /project — innermost, coral focal -->
-        <rect x="168" y="204" width="664" height="92" rx="8" fill="rgba(240,138,89,0.08)" stroke="#f08a59" stroke-width="1"/>
-
-        <!-- Level labels on paper-colored masks -->
-        <rect x="56" y="52" width="188" height="16" fill="#2d3142"/>
-        <text x="64" y="64" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">~/.claude/ (global)</text>
-
-        <rect x="88" y="88" width="148" height="16" fill="#2d3142"/>
-        <text x="96" y="100" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">~/vault/ (notes)</text>
-
-        <rect x="120" y="124" width="96" height="16" fill="#2d3142"/>
-        <text x="128" y="136" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">/business</text>
-
-        <rect x="152" y="160" width="108" height="16" fill="#2d3142"/>
-        <text x="160" y="172" fill="#f5f5f5" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">/marketing</text>
-
-        <rect x="184" y="196" width="88" height="16" fill="#2d3142"/>
-        <text x="192" y="208" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em" font-weight="600">/project</text>
-
-        <!-- File-icon glyphs (simple rect with folded corner) inside each level -->
-        <g transform="translate(908, 408)">
-          <path d="M0 0 L16 0 L20 4 L20 20 L0 20 Z" fill="#2d3142" stroke="rgba(245,245,245,0.35)" stroke-width="1"/>
-          <path d="M16 0 L16 4 L20 4" fill="none" stroke="rgba(245,245,245,0.35)" stroke-width="1"/>
-        </g>
-        <g transform="translate(876, 372)">
-          <path d="M0 0 L16 0 L20 4 L20 20 L0 20 Z" fill="#2d3142" stroke="rgba(245,245,245,0.40)" stroke-width="1"/>
-          <path d="M16 0 L16 4 L20 4" fill="none" stroke="rgba(245,245,245,0.40)" stroke-width="1"/>
-        </g>
-        <g transform="translate(844, 336)">
-          <path d="M0 0 L16 0 L20 4 L20 20 L0 20 Z" fill="#2d3142" stroke="rgba(245,245,245,0.50)" stroke-width="1"/>
-          <path d="M16 0 L16 4 L20 4" fill="none" stroke="rgba(245,245,245,0.50)" stroke-width="1"/>
-        </g>
-        <g transform="translate(812, 300)">
-          <path d="M0 0 L16 0 L20 4 L20 20 L0 20 Z" fill="#2d3142" stroke="#bfc0c0" stroke-width="1"/>
-          <path d="M16 0 L16 4 L20 4" fill="none" stroke="#bfc0c0" stroke-width="1"/>
-        </g>
-
-        <!-- Innermost label — human readable -->
-        <text x="500" y="248" fill="#f5f5f5" font-size="16" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">PROJECT GUIDANCE</text>
-        <text x="500" y="272" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">inherits every level above</text>
-
-        <!-- Annotation top-right: italic callout with curved arrow -->
-        <text x="904" y="36" fill="#f5f5f5" font-size="14" font-style="italic" font-family="'Instrument Serif', serif" text-anchor="end">no imports, no configuration</text>
-        <path d="M 820 44 Q 700 84 520 216" fill="none" stroke="rgba(245,245,245,0.40)" stroke-width="1" stroke-dasharray="4,3"/>
-        <circle cx="520" cy="216" r="2" fill="#f5f5f5"/>
-
-        <!-- Annotation bottom-left: italic callout -->
-        <text x="40" y="484" fill="#bfc0c0" font-size="14" font-style="italic" font-family="'Instrument Serif', serif">structure IS the index</text>
-      </svg>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg data-reading-size="24pt" id="new-nested" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="nested-dark-title nested-dark-desc"><title id="nested-dark-title">The Project Guidance Hierarchy</title>
+      <desc id="nested-dark-desc">Nested diagram showing how project guidance inherits broader scopes from the global, vault, business, and marketing levels.</desc><defs>
+<marker id="nested-tip" viewBox="0 0 12 12" markerWidth="4.2" markerHeight="4.2" refX="11" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#c2c9d6"/></marker>
+<marker id="nested-hot" viewBox="0 0 12 12" markerWidth="4.2" markerHeight="4.2" refX="11" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#ff986d"/></marker>
+<pattern id="paper-nested" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#32363d"/></pattern></defs>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#16191d" stroke-width="1"/>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="url(#paper-nested)" stroke-width="1"/>
+<rect x="40" y="77" width="1200" height="551" rx="9" fill="#1b1e23" stroke="#aaadb5" stroke-width="2"/>
+<path d="M1185 602 v-16 h14 l6 6 v15 h-20 z M1199 586 v6 h6" fill="#292c31" stroke="#c2c9d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84" y="146" width="1112" height="453" rx="9" fill="#1f2329" stroke="#969ba4" stroke-width="2"/>
+<path d="M1141 573 v-16 h14 l6 6 v15 h-20 z M1155 557 v6 h6" fill="#292c31" stroke="#c2c9d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="128" y="215" width="1024" height="355" rx="9" fill="#242931" stroke="#808691" stroke-width="2"/>
+<path d="M1097 544 v-16 h14 l6 6 v15 h-20 z M1111 528 v6 h6" fill="#292c31" stroke="#c2c9d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="172" y="284" width="936" height="257" rx="9" fill="#2b3038" stroke="#c2c9d6" stroke-width="2"/>
+<path d="M1053 515 v-16 h14 l6 6 v15 h-20 z M1067 499 v6 h6" fill="#292c31" stroke="#c2c9d6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="216" y="353" width="848" height="159" rx="9" fill="#412e26" stroke="#ff986d" stroke-width="2"/>
+<path d="M 1035 59 Q 1025 139 867 370" fill="none" stroke="#c2c9d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<circle cx="867" cy="370" r="4" fill="#c2c9d6"/>
+<rect x="52" y="58" width="387" height="40" rx="0" fill="#16191d" stroke-width="1"/>
+<text x="64" y="77" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="main" fill="#f4f2ed">~/.claude/ (global)</text>
+<rect x="96" y="127" width="321" height="40" rx="0" fill="#16191d" stroke-width="1"/>
+<text x="108" y="146" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="main" fill="#f4f2ed">~/vault/ (notes)</text>
+<rect x="140" y="196" width="202" height="40" rx="0" fill="#16191d" stroke-width="1"/>
+<text x="152" y="215" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="main" fill="#f4f2ed">/business</text>
+<rect x="184" y="265" width="221" height="40" rx="0" fill="#16191d" stroke-width="1"/>
+<text x="196" y="284" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="main" fill="#f4f2ed">/marketing</text>
+<rect x="228" y="334" width="182" height="40" rx="0" fill="#16191d" stroke-width="1"/>
+<text x="240" y="353" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="main" fill="#ff986d">/project</text>
+<text x="1224" y="36" text-anchor="end" dominant-baseline="central" font-size="24pt" font-family="'Instrument Serif', Georgia, serif" font-weight="400" font-style="italic" data-role="main" fill="#f4f2ed">no imports, no configuration</text>
+<text x="640" y="423" text-anchor="middle" dominant-baseline="central" font-size="24pt" font-family="'Geist', Arial, sans-serif" font-weight="600" font-style="normal" data-role="main" fill="#f4f2ed">PROJECT GUIDANCE</text>
+<text x="640" y="469" text-anchor="middle" dominant-baseline="central" font-size="20pt" font-family="'Geist Mono', Consolas, monospace" font-weight="400" font-style="normal" data-role="note" fill="#c2c9d6">inherits every level above</text>
+<text x="42" y="677" text-anchor="start" dominant-baseline="central" font-size="24pt" font-family="'Instrument Serif', Georgia, serif" font-weight="400" font-style="italic" data-role="main" fill="#c2c9d6">structure IS the index</text>
+</svg>
+</div>
   </div>
 </body>
 </html>

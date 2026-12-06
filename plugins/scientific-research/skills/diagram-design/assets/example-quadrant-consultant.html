@@ -46,6 +46,9 @@
     .card li::before { content: '—'; position: absolute; left: 0; color: rgba(45,49,66,0.25); font-size: 0.75rem; }
 
     .footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(45,49,66,0.10); font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--color-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1440px; min-width:1440px; max-width:none; height:1061px; }
   </style>
 </head>
 <body>
@@ -57,10 +60,8 @@
     </div>
 
     <div class="diagram-container">
-      <svg viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="quadrant-consultant-title quadrant-consultant-desc">
-        <title id="quadrant-consultant-title">Workplace 2030 · Remote × AI automation</title>
-        <desc id="quadrant-consultant-desc">Scenario matrix showing four workplace futures across remote-to-in-person and human-to-AI axes, with agent teams as the headline bet.</desc>
-        <defs>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1440 1061" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="quadrant-consultant-title quadrant-consultant-desc" width="1440" height="1061" data-reading-size="24pt" style=""><title id="quadrant-consultant-title">Workplace 2030 · Remote × AI automation</title><desc id="quadrant-consultant-desc">Scenario matrix showing four workplace futures across remote-to-in-person and human-to-AI axes, with agent teams as the headline bet.</desc><defs>
           <!-- Double-ended axis markers -->
           <marker id="axis-end" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
             <polygon points="0 0, 9 3.5, 0 7" fill="#2d3142"/>
@@ -68,10 +69,13 @@
           <marker id="axis-start" markerWidth="9" markerHeight="7" refX="1" refY="3.5" orient="auto">
             <polygon points="9 0, 0 3.5, 9 7" fill="#2d3142"/>
           </marker>
-        </defs>
+        </defs><g transform="scale(1.44) translate(0 0)">
+
+
+
 
         <!-- Clean paper background, no dot pattern -->
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <rect width="1000" height="736.8056" fill="#f5f5f5"/>
 
         <!-- Focal quadrant tint (TR) — coral at 3% -->
         <rect x="500" y="80" width="400" height="220" fill="rgba(191,69,32,0.04)"/>
@@ -79,61 +83,58 @@
         <!-- Scenario cells — store treatment with hairline rule, slightly varied -->
         <!-- TL: Distributed humans -->
         <rect x="140" y="120" width="300" height="160" rx="6" fill="rgba(45,49,66,0.04)" stroke="rgba(79,93,117,0.28)" stroke-width="1"/>
-        <text x="156" y="144" fill="#4f5d75" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">01 · REMOTE / HUMAN</text>
-        <text x="156" y="180" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Distributed humans</text>
-        <text x="156" y="216" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Async-first, global hiring,</text>
-        <text x="156" y="232" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Slack-heavy. Human-centric</text>
-        <text x="156" y="248" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">workflows, low AI leverage.</text>
+        <text x="156" y="144" fill="#4f5d75" font-size="20pt" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="note" transform="translate(0 0)  translate(156 141.5) scale(0.6944) translate(-156 -135)" style="font-size: 20pt; letter-spacing: 0px;">01 · REMOTE / HUMAN</text>
+        <text x="156" y="180" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 174.5) scale(0.6944) translate(-156 -169)" style="font-size: 24pt; letter-spacing: 0px;">Distributed humans</text>
+        <text x="156" y="216" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 0)  translate(155 212) scale(0.6944) translate(-155 -207)" style="font-size: 20pt; letter-spacing: 0px;">Async-first, global hiring,</text>
+        <text x="156" y="232" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 10.2857)  translate(156 228) scale(0.6944) translate(-156 -223)" style="font-size: 20pt; letter-spacing: 0px;">Slack-heavy. Human-centric</text>
+        <text x="156" y="248" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 20.5714)  translate(155 244) scale(0.6944) translate(-155 -239)" style="font-size: 20pt; letter-spacing: 0px;">workflows, low AI leverage.</text>
 
         <!-- TR: Agent teams (FOCAL) -->
         <rect x="560" y="120" width="300" height="160" rx="6" fill="rgba(191,69,32,0.06)" stroke="#bf4520" stroke-width="1.2"/>
-        <text x="576" y="144" fill="#bf4520" font-size="8" font-weight="600" font-family="'Geist Mono', monospace" letter-spacing="0.18em">02 · REMOTE / AI</text>
-        <text x="576" y="180" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Agent teams <tspan fill="#bf4520" font-size="13">●</tspan></text>
-        <text x="576" y="216" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Humans orchestrate; AI</text>
-        <text x="576" y="232" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">handles the routine layer.</text>
-        <text x="576" y="248" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Small, high-leverage teams.</text>
+        <text x="576" y="144" fill="#bf4520" font-size="20pt" font-weight="600" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="note" transform="translate(0 0)  translate(575 141.5) scale(0.6944) translate(-576 -135)" style="font-size: 20pt; letter-spacing: 0px;">02 · REMOTE / AI</text>
+        <text x="576" y="180" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(575 174.5) scale(0.6944) translate(-575 -169)" style="font-size: 24pt; letter-spacing: 0px;">Agent teams <tspan fill="#bf4520" style="font-size: inherit; letter-spacing: 0px;">●</tspan></text>
+        <text x="576" y="216" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 0)  translate(576 212) scale(0.6944) translate(-576 -207)" style="font-size: 20pt; letter-spacing: 0px;">Humans orchestrate; AI</text>
+        <text x="576" y="232" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 10.2857)  translate(576 228) scale(0.6944) translate(-576 -223)" style="font-size: 20pt; letter-spacing: 0px;">handles the routine layer.</text>
+        <text x="576" y="248" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 20.5714)  translate(576 244) scale(0.6944) translate(-576 -239)" style="font-size: 20pt; letter-spacing: 0px;">Small, high-leverage teams.</text>
 
         <!-- BL: Office classic -->
         <rect x="140" y="320" width="300" height="160" rx="6" fill="rgba(45,49,66,0.04)" stroke="rgba(79,93,117,0.28)" stroke-width="1"/>
-        <text x="156" y="344" fill="#4f5d75" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">03 · IN-PERSON / HUMAN</text>
-        <text x="156" y="380" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">Office classic</text>
-        <text x="156" y="416" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Return-to-office mandates,</text>
-        <text x="156" y="432" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">manual work. Techlash</text>
-        <text x="156" y="448" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">prolongs the status quo.</text>
+        <text x="156" y="344" fill="#4f5d75" font-size="20pt" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="note" transform="translate(0 0)  translate(156 341.5) scale(0.6944) translate(-156 -335)" style="font-size: 20pt; letter-spacing: 0px;">03 · IN-PERSON / HUMAN</text>
+        <text x="156" y="380" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 374.5) scale(0.6944) translate(-156 -369)" style="font-size: 24pt; letter-spacing: 0px;">Office classic</text>
+        <text x="156" y="416" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 0)  translate(156 412) scale(0.6944) translate(-156 -407)" style="font-size: 20pt; letter-spacing: 0px;">Return-to-office mandates,</text>
+        <text x="156" y="432" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 10.2857)  translate(156 428) scale(0.6944) translate(-156 -423)" style="font-size: 20pt; letter-spacing: 0px;">manual work. Techlash</text>
+        <text x="156" y="448" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 20.5714)  translate(156 444) scale(0.6944) translate(-156 -439)" style="font-size: 20pt; letter-spacing: 0px;">prolongs the status quo.</text>
 
         <!-- BR: In-person + AI -->
         <rect x="560" y="320" width="300" height="160" rx="6" fill="rgba(45,49,66,0.04)" stroke="rgba(79,93,117,0.28)" stroke-width="1"/>
-        <text x="576" y="344" fill="#4f5d75" font-size="8" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em">04 · IN-PERSON / AI</text>
-        <text x="576" y="380" fill="#2d3142" font-size="16" font-weight="600" font-family="'Geist', sans-serif">In-person + AI</text>
-        <text x="576" y="416" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">Smart offices, AI-augmented</text>
-        <text x="576" y="432" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">staff. Physical presence is</text>
-        <text x="576" y="448" fill="#4f5d75" font-size="11" font-family="'Geist', sans-serif">the moat, AI is the lever.</text>
+        <text x="576" y="344" fill="#4f5d75" font-size="20pt" font-weight="500" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="note" transform="translate(0 0)  translate(576 341.5) scale(0.6944) translate(-576 -335)" style="font-size: 20pt; letter-spacing: 0px;">04 · IN-PERSON / AI</text>
+        <text x="576" y="380" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(576 374.5) scale(0.6944) translate(-576 -369)" style="font-size: 24pt; letter-spacing: 0px;">In-person + AI</text>
+        <text x="576" y="416" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 0)  translate(576 412) scale(0.6944) translate(-576 -407)" style="font-size: 20pt; letter-spacing: 0px;">Smart offices, AI-augmented</text>
+        <text x="576" y="432" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 10.2857)  translate(576 428) scale(0.6944) translate(-576 -423)" style="font-size: 20pt; letter-spacing: 0px;">staff. Physical presence is</text>
+        <text x="576" y="448" fill="#4f5d75" font-size="20pt" font-family="'Geist', sans-serif" data-reading-role="note" transform="translate(0 20.5714)  translate(575 444) scale(0.6944) translate(-576 -439)" style="font-size: 20pt; letter-spacing: 0px;">the moat, AI is the lever.</text>
 
         <!-- Axis cross — double-ended; horizontal shortened so the labels flank the tips cleanly -->
-        <line x1="200" y1="300" x2="800" y2="300"
-              stroke="#2d3142" stroke-width="1.2"
-              marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
-        <line x1="500" y1="60" x2="500" y2="540"
-              stroke="#2d3142" stroke-width="1.2"
-              marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
+        <line x1="200" y1="300" x2="800" y2="300" stroke="#2d3142" stroke-width="1.2" marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
+        <line x1="500" y1="60" x2="500" y2="540" stroke="#2d3142" stroke-width="1.2" marker-start="url(#axis-start)" marker-end="url(#axis-end)"/>
 
         <!-- Axis labels — one word at each arrow tip. No glyphs, no parentheticals. -->
-        <text x="500" y="48" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">REMOTE</text>
+        <text x="500" y="48" fill="#2d3142" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(500 45) scale(0.6944) translate(-500 -37.5)" style="font-size: 24pt; letter-spacing: 0px;">REMOTE</text>
 
-        <text x="500" y="560" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em">IN-PERSON</text>
+        <text x="500" y="560" fill="#2d3142" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(500 557) scale(0.6944) translate(-500 -549.5)" style="font-size: 24pt; letter-spacing: 0px;">IN-PERSON</text>
 
-        <text x="188" y="300" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" text-anchor="end" dominant-baseline="middle" letter-spacing="0.18em">HUMAN</text>
+        <text x="188" y="300" fill="#2d3142" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" dominant-baseline="middle" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(188 299.2031) scale(0.6944) translate(-188 -297.3437)" style="font-size: 24pt; letter-spacing: 0px;">HUMAN</text>
 
-        <text x="812" y="300" fill="#2d3142" font-size="9" font-family="'Geist Mono', monospace" text-anchor="start" dominant-baseline="middle" letter-spacing="0.18em">AI</text>
+        <text x="812" y="300" fill="#2d3142" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="start" dominant-baseline="middle" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(811 299.2031) scale(0.6944) translate(-811 -297.3437)" style="font-size: 24pt; letter-spacing: 0px;">AI</text>
 
         <!-- Legend — horizontal strip, placed BELOW the bottom axis labels (y=560/576) -->
         <line x1="40" y1="604" x2="960" y2="604" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <rect x="40" y="616" width="16" height="16" rx="3" fill="rgba(191,69,32,0.06)" stroke="#bf4520" stroke-width="1"/>
-        <text x="64" y="628" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Headline bet</text>
-        <rect x="160" y="616" width="16" height="16" rx="3" fill="rgba(45,49,66,0.04)" stroke="rgba(79,93,117,0.28)" stroke-width="1"/>
-        <text x="184" y="628" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Candidate future</text>
-        <text x="304" y="628" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">Every cell is named. The axes carry the range; the coral quadrant carries the commitment.</text>
-      </svg>
+        <rect x="40" y="616" width="16" height="16" rx="3" fill="rgba(191,69,32,0.06)" stroke="#bf4520" stroke-width="1" transform="translate(-24.7222 21.7778) "/>
+        <text x="64" y="628" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-26.4722 20.6394)  translate(64 625) scale(0.6944) translate(-64 -617)" style="font-size: 24pt; letter-spacing: 0px;">Headline bet</text>
+        <rect x="160" y="616" width="16" height="16" rx="3" fill="rgba(45,49,66,0.04)" stroke="rgba(79,93,117,0.28)" stroke-width="1" transform="translate(26.7359 21.7778) "/>
+        <text x="184" y="628" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(24.9859 20.6394)  translate(184 625) scale(0.6944) translate(-184 -617)" style="font-size: 24pt; letter-spacing: 0px;">Candidate future</text>
+        <text x="304" y="628" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" font-style="italic" data-reading-role="main" transform="translate(-288.7222 69.9441)  translate(304 625) scale(0.6944) translate(-304 -637)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="304" dy="0">Every cell is named. The axes carry the range; the coral quadrant </tspan><tspan x="304" dy="1.25em">carries the commitment.</tspan></text>
+      </g></svg>
+</div>
     </div>
 
     <div class="cards">

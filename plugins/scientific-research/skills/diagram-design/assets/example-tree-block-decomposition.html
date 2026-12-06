@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2560px; min-width:2560px; max-width:none; height:820px; }
   </style>
 </head>
 <body>
@@ -58,24 +61,24 @@
     <p class="eyebrow">Semantic pattern · Traceable block decomposition</p>
     <h1>Payment gateway block decomposition</h1>
 
-    <svg viewBox="0 0 1000 320" xmlns="http://www.w3.org/2000/svg" role="img"
-         aria-labelledby="tree-block-decomposition-title tree-block-decomposition-desc">
-      <title id="tree-block-decomposition-title">Payment gateway block decomposition</title>
-      <desc id="tree-block-decomposition-desc">Traceable block decomposition of a payment gateway
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2560 820" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tree-block-decomposition-title tree-block-decomposition-desc" width="2560" height="820" data-reading-size="24pt" style=""><title id="tree-block-decomposition-title">Payment gateway block decomposition</title><desc id="tree-block-decomposition-desc">Traceable block decomposition of a payment gateway
         into card authorization, fraud screening, and settlement ledger, with a stable ID, inputs,
-        outputs, constraints, and an implementation path carried as metadata on each block.</desc>
-      <defs>
+        outputs, constraints, and an implementation path carried as metadata on each block.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(2.56) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#f5f5f5"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="320.3125" fill="#f5f5f5"/>
+      <rect width="1000" height="320.3125" fill="url(#dots)" opacity="0.55"/>
 
       <!-- Tier tags (left margin) -->
-      <text x="40" y="70" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">TIER 0 · ROOT</text>
-      <text x="40" y="210" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">TIER 1</text>
+      <text x="40" y="70" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(40 67.5) scale(0.3906) translate(-40 -59.5)" style="font-size: 24pt; letter-spacing: 0px;">TIER 0 · ROOT</text>
+      <text x="40" y="210" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="main" transform="translate(0 0)  translate(40 207.5) scale(0.3906) translate(-40 -199.5)" style="font-size: 24pt; letter-spacing: 0px;">TIER 1</text>
 
       <!-- Connectors first (§5 paint order), orthogonal elbow, 1px muted stroke -->
       <path d="M 500 92 V 130 H 280 V 180" fill="none" stroke="#4f5d75" stroke-width="1"/>
@@ -84,68 +87,37 @@
 
       <!-- Root: PAY-001 Payment Gateway (coral focal) -->
       <rect x="420" y="40" width="160" height="52" rx="6" fill="#f5f5f5"/>
-      <rect x="420" y="40" width="160" height="52" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"
-            data-block-id="PAY-001" data-block-name="Payment Gateway"
-            data-block-output="Settled transaction record"
-            data-block-constraint="Every transaction reaches exactly one terminal state"
-            data-block-impl="src/payments/gateway/"/>
-      <rect x="428" y="46" width="46" height="12" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
-      <text x="451" y="55" fill="#bf4520" font-size="7" font-family="'Geist Mono', monospace"
-            text-anchor="middle" letter-spacing="0.08em">PAY-001</text>
-      <text x="500" y="70" fill="#2d3142" font-size="12" font-weight="600"
-            font-family="'Geist', sans-serif" text-anchor="middle">Payment Gateway</text>
-      <text x="500" y="86" fill="#4f5d75" font-size="9"
-            font-family="'Geist Mono', monospace" text-anchor="middle">request → settlement</text>
+      <rect x="420" y="40" width="160" height="52" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1" data-block-id="PAY-001" data-block-name="Payment Gateway" data-block-output="Settled transaction record" data-block-constraint="Every transaction reaches exactly one terminal state" data-block-impl="src/payments/gateway/"/>
+      <rect x="428" y="45.7342" width="46" height="14.5625" rx="2" fill="transparent" stroke="rgba(191,69,32,0.50)" stroke-width="0.8"/>
+      <text x="451" y="55" fill="#bf4520" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(451 53) scale(0.3906) translate(-451 -46)" style="font-size: 20pt; letter-spacing: 0px;">PAY-001</text>
+      <text x="500" y="70" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.4286)  translate(500.1611 66) scale(0.3906) translate(-500.1016 -59)" style="font-size: 24pt; letter-spacing: 0px;">Payment Gateway</text>
+      <text x="500" y="86" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 1.9453)  translate(500.0239 83) scale(0.3906) translate(-500 -77)" style="font-size: 20pt; letter-spacing: 0px;">request → settlement</text>
 
       <!-- Child: PAY-001-01 Card Authorization -->
       <rect x="200" y="180" width="160" height="52" rx="6" fill="#f5f5f5"/>
-      <rect x="200" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"
-            data-block-id="PAY-001-01" data-block-parent="PAY-001" data-block-name="Card Authorization"
-            data-block-input="Raw card details from checkout"
-            data-block-output="Authorization token or decline"
-            data-block-constraint="Never persists a raw card number"
-            data-block-assumption="Runs behind the PCI-scoped boundary"
-            data-block-impl="src/payments/authorization/"/>
-      <rect x="208" y="186" width="62" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-      <text x="239" y="195" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace"
-            text-anchor="middle" letter-spacing="0.08em">PAY-001-01</text>
-      <text x="280" y="210" fill="#2d3142" font-size="12" font-weight="600"
-            font-family="'Geist', sans-serif" text-anchor="middle">Card Authorization</text>
-      <text x="280" y="226" fill="#4f5d75" font-size="9"
-            font-family="'Geist Mono', monospace" text-anchor="middle">card → token</text>
+      <rect x="200" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-block-id="PAY-001-01" data-block-parent="PAY-001" data-block-name="Card Authorization" data-block-input="Raw card details from checkout" data-block-output="Authorization token or decline" data-block-constraint="Never persists a raw card number" data-block-assumption="Runs behind the PCI-scoped boundary" data-block-impl="src/payments/authorization/"/>
+      <rect x="208" y="185.7342" width="62" height="14.5625" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+      <text x="239" y="195" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(239 193) scale(0.3906) translate(-239 -186)" style="font-size: 20pt; letter-spacing: 0px;">PAY-001-01</text>
+      <text x="280" y="210" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.4286)  translate(280 206) scale(0.3906) translate(-280 -199)" style="font-size: 24pt; letter-spacing: 0px;">Card Authorization</text>
+      <text x="280" y="226" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 1.9453)  translate(280.02 223) scale(0.3906) translate(-280 -217)" style="font-size: 20pt; letter-spacing: 0px;">card → token</text>
 
       <!-- Child: PAY-001-02 Fraud Screening -->
       <rect x="420" y="180" width="160" height="52" rx="6" fill="#f5f5f5"/>
-      <rect x="420" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"
-            data-block-id="PAY-001-02" data-block-parent="PAY-001" data-block-name="Fraud Screening"
-            data-block-input="Authorization token"
-            data-block-output="Risk score and hold/release decision"
-            data-block-constraint="Blocks release above the configured risk threshold"
-            data-block-impl="src/payments/fraud/"/>
-      <rect x="428" y="186" width="62" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-      <text x="459" y="195" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace"
-            text-anchor="middle" letter-spacing="0.08em">PAY-001-02</text>
-      <text x="500" y="210" fill="#2d3142" font-size="12" font-weight="600"
-            font-family="'Geist', sans-serif" text-anchor="middle">Fraud Screening</text>
-      <text x="500" y="226" fill="#4f5d75" font-size="9"
-            font-family="'Geist Mono', monospace" text-anchor="middle">token → score</text>
+      <rect x="420" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-block-id="PAY-001-02" data-block-parent="PAY-001" data-block-name="Fraud Screening" data-block-input="Authorization token" data-block-output="Risk score and hold/release decision" data-block-constraint="Blocks release above the configured risk threshold" data-block-impl="src/payments/fraud/"/>
+      <rect x="428" y="185.7342" width="62" height="14.5625" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+      <text x="459" y="195" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(459 193) scale(0.3906) translate(-459 -186)" style="font-size: 20pt; letter-spacing: 0px;">PAY-001-02</text>
+      <text x="500" y="210" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.4286)  translate(500 206) scale(0.3906) translate(-500 -199)" style="font-size: 24pt; letter-spacing: 0px;">Fraud Screening</text>
+      <text x="500" y="226" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 1.9453)  translate(500.0254 223) scale(0.3906) translate(-500 -217)" style="font-size: 20pt; letter-spacing: 0px;">token → score</text>
 
       <!-- Child: PAY-001-03 Settlement Ledger -->
       <rect x="640" y="180" width="160" height="52" rx="6" fill="#f5f5f5"/>
-      <rect x="640" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"
-            data-block-id="PAY-001-03" data-block-parent="PAY-001" data-block-name="Settlement Ledger"
-            data-block-input="Released authorization"
-            data-block-output="Settled transaction record"
-            data-block-constraint="Append-only, no ledger row is ever mutated after write"
-            data-block-impl="src/payments/ledger/"/>
-      <rect x="648" y="186" width="62" height="12" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
-      <text x="679" y="195" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace"
-            text-anchor="middle" letter-spacing="0.08em">PAY-001-03</text>
-      <text x="720" y="210" fill="#2d3142" font-size="12" font-weight="600"
-            font-family="'Geist', sans-serif" text-anchor="middle">Settlement Ledger</text>
-      <text x="720" y="226" fill="#4f5d75" font-size="9"
-            font-family="'Geist Mono', monospace" text-anchor="middle">release → ledger</text>
-    </svg>
+      <rect x="640" y="180" width="160" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" data-block-id="PAY-001-03" data-block-parent="PAY-001" data-block-name="Settlement Ledger" data-block-input="Released authorization" data-block-output="Settled transaction record" data-block-constraint="Append-only, no ledger row is ever mutated after write" data-block-impl="src/payments/ledger/"/>
+      <rect x="648" y="185.7342" width="62" height="14.5625" rx="2" fill="transparent" stroke="rgba(45,49,66,0.40)" stroke-width="0.8"/>
+      <text x="679" y="195" fill="#2d3142" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 0)  translate(679 193) scale(0.3906) translate(-679 -186)" style="font-size: 20pt; letter-spacing: 0px;">PAY-001-03</text>
+      <text x="720" y="210" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 3.4286)  translate(720.6582 206) scale(0.3906) translate(-720.7734 -199)" style="font-size: 24pt; letter-spacing: 0px;">Settlement Ledger</text>
+      <text x="720" y="226" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 1.9453)  translate(720.0259 223) scale(0.3906) translate(-720 -217)" style="font-size: 20pt; letter-spacing: 0px;">release → ledger</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

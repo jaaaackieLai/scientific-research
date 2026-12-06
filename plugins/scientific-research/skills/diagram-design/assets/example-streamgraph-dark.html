@@ -21,6 +21,9 @@
     .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
     h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
     svg { width: 100%; min-width: 760px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:866px; }
   </style>
 </head>
 <body>
@@ -28,17 +31,18 @@
     <p class="eyebrow">Streamgraph · Diagram Design</p>
     <h1>Where the extra build minutes went</h1>
 
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="streamgraph-dark-title streamgraph-dark-desc">
-      <title id="streamgraph-dark-title">Where the extra build minutes went</title>
-      <desc id="streamgraph-dark-desc">Streamgraph of weekly CI build minutes by pipeline across twelve weeks, stacked on a symmetric baseline so the envelope height reads as the total; the end-to-end suite grows from 12 to 118 minutes a week and passes the unit suite in week eight, while the docs pipeline pauses to zero in weeks five and six.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 866" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="streamgraph-dark-title streamgraph-dark-desc" width="1280" height="866" data-reading-size="24pt" style=""><title id="streamgraph-dark-title">Where the extra build minutes went</title><desc id="streamgraph-dark-desc">Streamgraph of weekly CI build minutes by pipeline across twelve weeks, stacked on a symmetric baseline so the envelope height reads as the total; the end-to-end suite grows from 12 to 118 minutes a week and passes the unit suite in week eight, while the docs pipeline pauses to zero in weeks five and six.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(1.28) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#2d3142"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="676.5625" fill="#2d3142"/>
+      <rect width="1000" height="676.5625" fill="url(#dots)" opacity="0.55"/>
 
       <!-- Symmetric baseline: every period is centred on y=230, so the top and
            bottom of the envelope always average to the midline and the envelope
@@ -46,7 +50,7 @@
            Catmull-Rom smoothed (control points at 1/6 chord) with every vertex
            on its true stacked value; scripts/verify-streamgraph.py enforces
            both against the values each layer declares. -->
-      <text transform="rotate(-90 24 230)" x="24" y="230" fill="#bfc0c0" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">BUILD MINUTES PER WEEK</text>
+      <text transform="translate(0 0) rotate(-90 24 230) translate(24 228) scale(0.7813) translate(-24 -219.5)" x="24" y="230" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;">BUILD MINUTES PER WEEK</text>
 
       <!-- No y-axis ticks: the form is about the shape of the envelope and the
            layers inside it; per-pipeline totals are printed in the legend. -->
@@ -63,37 +67,38 @@
       <!-- One landmark, one hairline: the week the end-to-end suite becomes the
            largest pipeline. Nothing else is annotated -- the shape is the story. -->
       <line x1="640" y1="52" x2="640" y2="92" stroke="rgba(245,245,245,0.35)" stroke-width="1"/>
-      <text x="640" y="44" fill="#bfc0c0" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">END-TO-END PASSES UNIT</text>
+      <text x="640" y="44" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(640 42) scale(0.7813) translate(-640 -33.5)" style="font-size: 24pt; letter-spacing: 0px;">END-TO-END PASSES UNIT</text>
 
-      <text data-period="W01" data-index="0" x="80" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W01</text>
-      <text data-period="W02" data-index="1" x="160" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W02</text>
-      <text data-period="W03" data-index="2" x="240" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W03</text>
-      <text data-period="W04" data-index="3" x="320" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W04</text>
-      <text data-period="W05" data-index="4" x="400" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W05</text>
-      <text data-period="W06" data-index="5" x="480" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W06</text>
-      <text data-period="W07" data-index="6" x="560" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W07</text>
-      <text data-period="W08" data-index="7" x="640" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W08</text>
-      <text data-period="W09" data-index="8" x="720" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W09</text>
-      <text data-period="W10" data-index="9" x="800" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W10</text>
-      <text data-period="W11" data-index="10" x="880" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W11</text>
-      <text data-period="W12" data-index="11" x="960" y="440" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle">W12</text>
+      <text data-period="W01" data-index="0" x="80" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(79.5 437.5) scale(0.7813) translate(-80 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W01</text>
+      <text data-period="W02" data-index="1" x="160" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(159.5 437.5) scale(0.7813) translate(-160 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W02</text>
+      <text data-period="W03" data-index="2" x="240" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(239.5 437.5) scale(0.7813) translate(-240 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W03</text>
+      <text data-period="W04" data-index="3" x="320" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(319.5 437.5) scale(0.7813) translate(-320.2031 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W04</text>
+      <text data-period="W05" data-index="4" x="400" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(399.5 437.5) scale(0.7813) translate(-400 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W05</text>
+      <text data-period="W06" data-index="5" x="480" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(479.5 437.5) scale(0.7813) translate(-480 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W06</text>
+      <text data-period="W07" data-index="6" x="560" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(559.5 437.5) scale(0.7813) translate(-560 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W07</text>
+      <text data-period="W08" data-index="7" x="640" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(639.5 437.5) scale(0.7813) translate(-640 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W08</text>
+      <text data-period="W09" data-index="8" x="720" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(719.5 437.5) scale(0.7813) translate(-720 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W09</text>
+      <text data-period="W10" data-index="9" x="800" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(799.5 437.5) scale(0.7813) translate(-800 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W10</text>
+      <text data-period="W11" data-index="10" x="880" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(879.5 437.5) scale(0.7813) translate(-880 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W11</text>
+      <text data-period="W12" data-index="11" x="960" y="440" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.08em" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(959.5 437.5) scale(0.7813) translate(-960 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">W12</text>
 
       <!-- Legend -->
       <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-      <text x="40" y="478" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
-      <text x="960" y="478" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end">BUILD MINUTES PER WEEK BY PIPELINE · WEEKLY BUCKETS · SYMMETRIC BASELINE, ENVELOPE HEIGHT = WEEKLY TOTAL · ILLUSTRATIVE FIGURES, NOT A MEASURED PROJECT</text>
+      <text x="40" y="478" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.8125 26.4838)  translate(40 475.5) scale(0.7813) translate(-40 -467.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
+      <text x="960" y="478" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.06em" text-anchor="end" data-reading-role="legend" transform="translate(-200.6713 138.1734)  translate(960.1088 475.5) scale(0.7813) translate(-960 -507.5)" style="font-size: 24pt; letter-spacing: 0px;"><tspan x="960" dy="0">BUILD MINUTES PER WEEK BY PIPELINE · WEEKLY BUCKETS · </tspan><tspan x="960" dy="1.25em">SYMMETRIC BASELINE, ENVELOPE HEIGHT = WEEKLY TOTAL · </tspan><tspan x="960" dy="1.25em">ILLUSTRATIVE FIGURES, NOT A MEASURED PROJECT</tspan></text>
 
-      <rect x="40" y="488" width="16" height="8" fill="#f08a59"/>
-      <text data-layer="End-to-end" data-total="688" x="64" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">End-to-end · 688 min · focal</text>
-      <rect x="264" y="488" width="16" height="8" fill="rgba(245,245,245,0.78)"/>
-      <text data-layer="Unit" data-total="789" x="288" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Unit · 789 min</text>
-      <rect x="424" y="488" width="16" height="8" fill="rgba(245,245,245,0.62)"/>
-      <text data-layer="Integration" data-total="572" x="448" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Integration · 572 min</text>
-      <rect x="624" y="488" width="16" height="8" fill="rgba(245,245,245,0.46)"/>
-      <text data-layer="Lint" data-total="163" x="648" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Lint · 163 min</text>
-      <rect x="784" y="488" width="16" height="8" fill="rgba(245,245,245,0.30)"/>
-      <text data-layer="Docs" data-total="76" x="808" y="496" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Docs · 76 min · paused</text>
-    </svg>
+      <rect x="40" y="488" width="16" height="8" fill="#f08a59" transform="translate(86.4756 9.1875) "/>
+      <text data-layer="End-to-end" data-total="688" x="64" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(85.5068 8.5932)  translate(64 493) scale(0.7813) translate(-64 -485)" style="font-size: 24pt; letter-spacing: 0px;">End-to-end · 688 min · focal</text>
+      <rect x="264" y="488" width="16" height="8" fill="rgba(245,245,245,0.78)" transform="translate(221.96 9.1875) "/>
+      <text data-layer="Unit" data-total="789" x="288" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(220.9912 8.5932)  translate(288 493) scale(0.7813) translate(-288 -485)" style="font-size: 24pt; letter-spacing: 0px;">Unit · 789 min</text>
+      <rect x="424" y="488" width="16" height="8" fill="rgba(245,245,245,0.62)" transform="translate(267.1787 9.1875) "/>
+      <text data-layer="Integration" data-total="572" x="448" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(266.21 8.5932)  translate(448 493) scale(0.7813) translate(-448 -485)" style="font-size: 24pt; letter-spacing: 0px;">Integration · 572 min</text>
+      <rect x="624" y="488" width="16" height="8" fill="rgba(245,245,245,0.46)" transform="translate(-606.8125 49.9062) "/>
+      <text data-layer="Lint" data-total="163" x="648" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-607.7812 49.3119)  translate(648 493) scale(0.7813) translate(-648 -485)" style="font-size: 24pt; letter-spacing: 0px;">Lint · 163 min</text>
+      <rect x="784" y="488" width="16" height="8" fill="rgba(245,245,245,0.30)" transform="translate(-565.75 49.9062) "/>
+      <text data-layer="Docs" data-total="76" x="808" y="496" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-566.7188 49.3119)  translate(808 493) scale(0.7813) translate(-808 -485)" style="font-size: 24pt; letter-spacing: 0px;">Docs · 76 min · paused</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

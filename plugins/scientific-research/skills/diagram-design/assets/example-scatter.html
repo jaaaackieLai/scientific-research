@@ -13,6 +13,9 @@
     .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
     h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
     svg { width: 100%; min-width: 760px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:726px; }
   </style>
 </head>
 <body>
@@ -22,28 +25,29 @@
 
     <!-- X: 0-20 deploys/week → 880px. x = 80 + f/20*880 = 80+44*f -->
     <!-- Y: 0-24 days lead time → 380px. y = 420 - lt/24*380. High lt = high y (worse) -->
-    <svg viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="scatter-title scatter-desc">
-      <title id="scatter-title">Deploy frequency vs. lead time · 12 teams</title>
-      <desc id="scatter-desc">Scatter plot showing twelve engineering teams by deploy frequency and lead time, with Platform in the best-performing quadrant.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 726" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="scatter-title scatter-desc" width="1280" height="726" data-reading-size="24pt" style=""><title id="scatter-title">Deploy frequency vs. lead time · 12 teams</title><desc id="scatter-desc">Scatter plot showing twelve engineering teams by deploy frequency and lead time, with Platform in the best-performing quadrant.</desc><defs>
         <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
           <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
         </pattern>
-      </defs>
+      </defs><g transform="scale(1.28) translate(0 0)">
 
-      <rect width="100%" height="100%" fill="#f5f5f5"/>
-      <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+      <rect width="1000" height="567.1875" fill="#f5f5f5"/>
+      <rect width="1000" height="567.1875" fill="url(#dots)" opacity="0.55"/>
 
       <!-- Axis labels -->
-      <text transform="rotate(-90 24 230)" x="24" y="230" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">LEAD TIME (DAYS)</text>
-      <text x="520" y="492" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle">DEPLOYS PER WEEK</text>
+      <text transform="translate(0 0) rotate(-90 24 230) translate(24 228) scale(0.7813) translate(-24 -219.5)" x="24" y="230" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;">LEAD TIME (DAYS)</text>
+      <text x="520" y="492" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" text-anchor="middle" data-reading-role="main" transform="translate(0 -5.0156)  translate(520 490) scale(0.7813) translate(-520 -481.5)" style="font-size: 24pt; letter-spacing: 0px;">DEPLOYS PER WEEK</text>
 
       <!-- Gridlines -->
       <!-- Horizontal (constant lead time) -->
       <line x1="80" y1="325" x2="960" y2="325" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="80" y1="230" x2="960" y2="230" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="80" y1="135" x2="960" y2="135" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
-      <line x1="80" y1="40"  x2="960" y2="40"  stroke="rgba(45,49,66,0.06)" stroke-width="0.8"/>
+      <line x1="80" y1="40" x2="960" y2="40" stroke="rgba(45,49,66,0.06)" stroke-width="0.8"/>
       <!-- Vertical (constant deploy freq) -->
       <line x1="256" y1="40" x2="256" y2="420" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
       <line x1="432" y1="40" x2="432" y2="420" stroke="rgba(45,49,66,0.08)" stroke-width="0.8"/>
@@ -55,19 +59,19 @@
       <line x1="80" y1="420" x2="960" y2="420" stroke="rgba(45,49,66,0.25)" stroke-width="1"/>
 
       <!-- Y-axis labels (lead time: 0 at bottom, 24 at top) -->
-      <text x="72" y="324" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">6</text>
-      <text x="72" y="234" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">12</text>
-      <text x="72" y="139" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">18</text>
-      <text x="72" y="44"  fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">24</text>
-      <text x="72" y="424" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">0</text>
+      <text x="72" y="324" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 321.5) scale(0.7813) translate(-72 -313.5)" style="font-size: 24pt; letter-spacing: 0px;">6</text>
+      <text x="72" y="234" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.6016 231.5) scale(0.7813) translate(-72 -223.5)" style="font-size: 24pt; letter-spacing: 0px;">12</text>
+      <text x="72" y="139" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.6016 136.5) scale(0.7813) translate(-72 -128.5)" style="font-size: 24pt; letter-spacing: 0px;">18</text>
+      <text x="72" y="44" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.6016 41.5) scale(0.7813) translate(-72.4062 -33.5)" style="font-size: 24pt; letter-spacing: 0px;">24</text>
+      <text x="72" y="424" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="end" data-reading-role="main" transform="translate(0 0)  translate(72.5938 421.5) scale(0.7813) translate(-72 -413.5)" style="font-size: 24pt; letter-spacing: 0px;">0</text>
 
       <!-- X-axis labels (deploy frequency) -->
-      <text x="80"  y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">0</text>
-      <text x="256" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">4</text>
-      <text x="432" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">8</text>
-      <text x="608" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">12</text>
-      <text x="784" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">16</text>
-      <text x="960" y="440" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">20</text>
+      <text x="80" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(7.1429 7.1429)  translate(80.2969 437.5) scale(0.7813) translate(-80 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">0</text>
+      <text x="256" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 7.1429)  translate(255.7969 437.5) scale(0.7813) translate(-256.2031 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">4</text>
+      <text x="432" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(432.2969 437.5) scale(0.7813) translate(-432 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">8</text>
+      <text x="608" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(608.3008 437.5) scale(0.7813) translate(-608 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">12</text>
+      <text x="784" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(784.3008 437.5) scale(0.7813) translate(-784 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">16</text>
+      <text x="960" y="440" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(960.3008 437.5) scale(0.7813) translate(-960 -429.5)" style="font-size: 24pt; letter-spacing: 0px;">20</text>
 
       <!-- Trend line (dashed, approximate) -->
       <line x1="168" y1="103" x2="900" y2="388" stroke="rgba(45,49,66,0.18)" stroke-width="1" stroke-dasharray="4,3"/>
@@ -116,26 +120,27 @@
       <circle cx="872" cy="372" r="6" fill="rgba(191,69,32,0.15)" stroke="#bf4520" stroke-width="1.2"/>
 
       <!-- Focal label -->
-      <rect x="798" y="348" width="64" height="12" rx="2" fill="#f5f5f5"/>
-      <text x="830" y="357" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">PLATFORM</text>
+      <rect x="772.5721" y="338.1412" width="114.9033" height="32.125" rx="2" fill="#f5f5f5"/>
+      <text x="830" y="357" fill="#bf4520" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em" data-reading-role="main" transform="translate(0 0)  translate(830.0589 354.5) scale(0.7813) translate(-830.2031 -346.5)" style="font-size: 24pt; letter-spacing: 0px;">PLATFORM</text>
 
       <!-- Quadrant guides (optional) -->
-      <text x="88"  y="56"  fill="rgba(45,49,66,0.25)" font-size="8" font-family="'Geist Mono', monospace">HIGH LEAD TIME</text>
-      <text x="88"  y="412" fill="rgba(45,49,66,0.25)" font-size="8" font-family="'Geist Mono', monospace">LOW LEAD TIME</text>
+      <text x="88" y="56" fill="rgba(45,49,66,0.25)" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(88 53.5) scale(0.7813) translate(-88 -45.5)" style="font-size: 24pt; letter-spacing: 0px;">HIGH LEAD TIME</text>
+      <text x="88" y="412" fill="rgba(45,49,66,0.25)" font-size="24pt" font-family="'Geist Mono', monospace" data-reading-role="main" transform="translate(0 0)  translate(88 409.5) scale(0.7813) translate(-88 -401.5)" style="font-size: 24pt; letter-spacing: 0px;">LOW LEAD TIME</text>
 
       <!-- Legend -->
       <line x1="40" y1="462" x2="960" y2="462" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-      <text x="40" y="478" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+      <text x="40" y="478" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.8125 59.5782)  translate(40 475.5) scale(0.7813) translate(-40 -467.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-      <circle cx="52" cy="490" r="6" fill="rgba(191,69,32,0.15)" stroke="#bf4520" stroke-width="1.2"/>
-      <text x="68" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Platform team · best performer</text>
+      <circle cx="52" cy="490" r="6" fill="rgba(191,69,32,0.15)" stroke="#bf4520" stroke-width="1.2" transform="translate(80.4756 44.2818) "/>
+      <text x="68" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(77.5068 43.6875)  translate(68 491) scale(0.7813) translate(-68 -483)" style="font-size: 24pt; letter-spacing: 0px;">Platform team · best performer</text>
 
-      <circle cx="256" cy="490" r="5" fill="rgba(79,93,117,0.20)" stroke="#4f5d75" stroke-width="1"/>
-      <text x="272" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Engineering team</text>
+      <circle cx="256" cy="490" r="5" fill="rgba(79,93,117,0.20)" stroke="#4f5d75" stroke-width="1" transform="translate(262.125 44.2818) "/>
+      <text x="272" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(258.1562 43.6875)  translate(272 491) scale(0.7813) translate(-272 -483)" style="font-size: 24pt; letter-spacing: 0px;">Engineering team</text>
 
-      <line x1="416" y1="490" x2="440" y2="490" stroke="rgba(45,49,66,0.18)" stroke-width="1" stroke-dasharray="4,3"/>
-      <text x="448" y="494" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Trend</text>
-    </svg>
+      <line x1="416" y1="490" x2="440" y2="490" stroke="rgba(45,49,66,0.18)" stroke-width="1" stroke-dasharray="4,3" transform="translate(336.6875 44.2818) "/>
+      <text x="448" y="494" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(336.7188 43.6875)  translate(447 491) scale(0.7813) translate(-448 -483)" style="font-size: 24pt; letter-spacing: 0px;">Trend</text>
+    </g></svg>
+</div>
   </div>
 </body>
 </html>

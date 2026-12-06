@@ -46,6 +46,9 @@
     .card li::before { position: absolute; left: 0; color: rgba(45,49,66,0.25); content: '—'; }
     .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; margin-top: 2rem; padding-top: 1.5rem; color: var(--soft); border-top: 1px solid rgba(45,49,66,0.10); font: 400 0.72rem var(--mono); letter-spacing: 0.06em; }
     @media (max-width: 820px) { .cards { grid-template-columns: 1fr; } }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2279px; min-width:2279px; max-width:none; height:1201px; }
   </style>
 </head>
 <body>
@@ -57,10 +60,8 @@
     </header>
 
     <div class="diagram-container">
-    <svg viewBox="0 0 1040 548" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="medallion-full-title medallion-full-desc">
-      <title id="medallion-full-title">Five-tier e-commerce analytics medallion</title>
-      <desc id="medallion-full-desc">Clickstream events and order records move from raw storage through anonymized, staging, and aggregated tiers before lifecycle archiving.</desc>
-      <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2279 1201" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="medallion-full-title medallion-full-desc" width="2279" height="1201" data-reading-size="24pt" style=""><title id="medallion-full-title">Five-tier e-commerce analytics medallion</title><desc id="medallion-full-desc">Clickstream events and order records move from raw storage through anonymized, staging, and aggregated tiers before lifecycle archiving.</desc><defs>
         <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
         <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
         <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
@@ -69,7 +70,10 @@
         <clipPath id="clip-stage"><rect x="392" y="80" width="172" height="380" rx="6"/></clipPath>
         <clipPath id="clip-aggregate"><rect x="580" y="80" width="172" height="380" rx="6"/></clipPath>
         <clipPath id="clip-archive"><rect x="768" y="80" width="172" height="380" rx="6"/></clipPath>
-      </defs>
+      </defs><g transform="scale(2.1908) translate(0 0)">
+
+
+
       <rect width="1040" height="548" fill="#f5f5f5"/>
 
       <!-- Promotion arcs are the medallion type's required connector grammar. -->
@@ -77,103 +81,104 @@
       <path d="M290 80 C290 0 478 0 478 80" fill="none" stroke="#4f5d75" stroke-width="1.4" marker-end="url(#arrow)"/>
       <path d="M478 80 C478 0 666 0 666 80" fill="none" stroke="#bf4520" stroke-width="1.6" marker-end="url(#arrow-accent)"/>
       <path d="M666 80 C666 0 854 0 854 80" fill="none" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
-      <text x="196" y="50" class="arc-label" fill="#4f5d75">MASK IDS</text>
-      <text x="384" y="50" class="arc-label" fill="#4f5d75">CLEAN + JOIN</text>
-      <text x="572" y="50" class="arc-label" fill="#bf4520">AGGREGATE</text>
-      <text x="760" y="50" class="arc-label" fill="#4f5d75">LIFECYCLE</text>
+      <text x="196" y="50" class="arc-label" fill="#4f5d75" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(195.5 47) scale(0.4565) translate(-196 -39.5)" style="font-size: 24pt; letter-spacing: 0px;">MASK IDS</text>
+      <text x="384" y="50" class="arc-label" fill="#4f5d75" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(384 47) scale(0.4565) translate(-384 -39.5)" style="font-size: 24pt; letter-spacing: 0px;">CLEAN + JOIN</text>
+      <text x="572" y="50" class="arc-label" fill="#bf4520" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(571.5 47) scale(0.4565) translate(-571.5 -39.5)" style="font-size: 24pt; letter-spacing: 0px;">AGGREGATE</text>
+      <text x="760" y="50" class="arc-label" fill="#4f5d75" font-size="24pt" data-reading-role="main" transform="translate(0 0)  translate(760 47) scale(0.4565) translate(-760 -39.5)" style="font-size: 24pt; letter-spacing: 0px;">LIFECYCLE</text>
 
       <!-- Raw -->
       <rect x="16" y="80" width="172" height="380" rx="6" fill="#fff"/>
       <rect x="16" y="80" width="172" height="50" fill="rgba(79,93,117,0.10)" clip-path="url(#clip-raw)"/>
       <rect x="16" y="80" width="172" height="380" rx="6" fill="none" stroke="#4f5d75"/>
-      <text x="102" y="106" class="tier-title">Raw</text>
-      <text x="102" y="144" class="bucket">raw-commerce</text>
-      <text x="32" y="180" class="field-label">Tool</text>
-      <foreignObject x="32" y="186" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">NiFi ingest</div></foreignObject>
-      <text x="32" y="220" class="field-label">Format</text>
-      <foreignObject x="32" y="226" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">JSON · Parquet</div></foreignObject>
-      <text x="32" y="260" class="field-label">Writer</text>
-      <foreignObject x="32" y="266" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Data Engineer</div></foreignObject>
-      <text x="32" y="360" class="example-label">E-COMMERCE EXAMPLE</text>
-      <text x="32" y="374" class="example-value">clickstream events</text>
-      <text x="32" y="388" class="example-value">order records</text>
+      <text x="102" y="106" class="tier-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(102.2415 101) scale(0.4565) translate(-102.0625 -93.5)">Raw</text>
+      <text x="102" y="144" class="bucket" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(102.02 141) scale(0.4565) translate(-102 -135)">raw-commerce</text>
+      <text x="32" y="180" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(31 176) scale(0.4565) translate(-32 -167.5)">Tool</text>
+      <text x="32" y="194.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 6.8571)  translate(32 191.28) scale(0.4565) translate(-32 -185.28)" style="font-size: 20pt; letter-spacing: 0px;">NiFi ingest</text>
+      <text x="32" y="220" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(32 216) scale(0.4565) translate(-32 -207.5)">Format</text>
+      <text x="32" y="234.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 10.2857)  translate(32 231.28) scale(0.4565) translate(-32 -225.28)" style="font-size: 20pt; letter-spacing: 0px;">JSON · Parquet</text>
+      <text x="32" y="260" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(31 256) scale(0.4565) translate(-32 -247.5)">Writer</text>
+      <text x="32" y="274.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 13.7143)  translate(32 271.28) scale(0.4565) translate(-32 -265.28)" style="font-size: 20pt; letter-spacing: 0px;">Data Engineer</text>
+      <text x="32" y="360" class="example-label" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(32 357.5) scale(0.4565) translate(-32 -351)">E-COMMERCE EXAMPLE</text>
+      <text x="32" y="374" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(32 371) scale(0.4565) translate(-32 -365)">clickstream events</text>
+      <text x="32" y="388" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(32 385) scale(0.4565) translate(-32 -379)">order records</text>
 
       <!-- Anonymized -->
       <rect x="204" y="80" width="172" height="380" rx="6" fill="#fff"/>
       <rect x="204" y="80" width="172" height="50" fill="rgba(45,49,66,0.06)" clip-path="url(#clip-anon)"/>
       <rect x="204" y="80" width="172" height="380" rx="6" fill="none" stroke="#2d3142"/>
-      <text x="290" y="106" class="tier-title">Anonymized</text>
-      <text x="290" y="144" class="bucket">anon-commerce</text>
-      <text x="220" y="180" class="field-label">Tool</text>
-      <foreignObject x="220" y="186" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Trino SQL</div></foreignObject>
-      <text x="220" y="220" class="field-label">Format</text>
-      <foreignObject x="220" y="226" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Iceberg · partitioned</div></foreignObject>
-      <text x="220" y="260" class="field-label">Writer</text>
-      <foreignObject x="220" y="266" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Data Engineer</div></foreignObject>
-      <text x="220" y="360" class="example-label">E-COMMERCE EXAMPLE</text>
-      <text x="220" y="374" class="example-value">session pseudonyms</text>
-      <text x="220" y="388" class="example-value">masked customer IDs</text>
+      <text x="290" y="106" class="tier-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(289.5 101) scale(0.4565) translate(-290 -94)">Anonymized</text>
+      <text x="290" y="144" class="bucket" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(290.0254 141) scale(0.4565) translate(-290 -135)">anon-commerce</text>
+      <text x="220" y="180" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(219 176) scale(0.4565) translate(-220 -167.5)">Tool</text>
+      <text x="220" y="194.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 6.8571)  translate(220 191.28) scale(0.4565) translate(-220 -185.28)" style="font-size: 20pt; letter-spacing: 0px;">Trino SQL</text>
+      <text x="220" y="220" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(220 216) scale(0.4565) translate(-220 -207.5)">Format</text>
+      <text x="220" y="234.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 10.2857)  translate(220 231.28) scale(0.4565) translate(-220 -225.28)" style="font-size: 20pt; letter-spacing: 0px;">Iceberg · partitioned</text>
+      <text x="220" y="260" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(219 256) scale(0.4565) translate(-220 -247.5)">Writer</text>
+      <text x="220" y="274.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 13.7143)  translate(220 271.28) scale(0.4565) translate(-220 -265.28)" style="font-size: 20pt; letter-spacing: 0px;">Data Engineer</text>
+      <text x="220" y="360" class="example-label" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(220 357.5) scale(0.4565) translate(-220 -351)">E-COMMERCE EXAMPLE</text>
+      <text x="220" y="374" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(220 371) scale(0.4565) translate(-220 -365)">session pseudonyms</text>
+      <text x="220" y="388" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(220 385) scale(0.4565) translate(-220 -379)">masked customer IDs</text>
 
       <!-- Staging -->
       <rect x="392" y="80" width="172" height="380" rx="6" fill="#fff"/>
       <rect x="392" y="80" width="172" height="50" fill="rgba(45,49,66,0.06)" clip-path="url(#clip-stage)"/>
       <rect x="392" y="80" width="172" height="380" rx="6" fill="none" stroke="#2d3142"/>
-      <text x="478" y="106" class="tier-title">Staging</text>
-      <text x="478" y="144" class="bucket">staging-commerce</text>
-      <text x="408" y="180" class="field-label">Tool</text>
-      <foreignObject x="408" y="186" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Trino · notebooks</div></foreignObject>
-      <text x="408" y="220" class="field-label">Format</text>
-      <foreignObject x="408" y="226" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Iceberg · cleaned</div></foreignObject>
-      <text x="408" y="260" class="field-label">Writer</text>
-      <foreignObject x="408" y="266" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Data Scientist</div></foreignObject>
-      <text x="408" y="360" class="example-label">E-COMMERCE EXAMPLE</text>
-      <text x="408" y="374" class="example-value">joined order facts</text>
-      <text x="408" y="388" class="example-value">validated event rows</text>
+      <text x="478" y="106" class="tier-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(478 101) scale(0.4565) translate(-478 -94)">Staging</text>
+      <text x="478" y="144" class="bucket" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(478.0259 141) scale(0.4565) translate(-478 -135)">staging-commerce</text>
+      <text x="408" y="180" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(407 176) scale(0.4565) translate(-408 -167.5)">Tool</text>
+      <text x="408" y="194.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 6.8571)  translate(408 191.28) scale(0.4565) translate(-408 -185.28)" style="font-size: 20pt; letter-spacing: 0px;">Trino · notebooks</text>
+      <text x="408" y="220" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(408 216) scale(0.4565) translate(-408 -207.5)">Format</text>
+      <text x="408" y="234.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 10.2857)  translate(408 231.28) scale(0.4565) translate(-408 -225.28)" style="font-size: 20pt; letter-spacing: 0px;">Iceberg · cleaned</text>
+      <text x="408" y="260" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(407 256) scale(0.4565) translate(-408 -247.5)">Writer</text>
+      <text x="408" y="274.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 13.7143)  translate(408 271.28) scale(0.4565) translate(-408 -265.28)" style="font-size: 20pt; letter-spacing: 0px;">Data Scientist</text>
+      <text x="408" y="360" class="example-label" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(408 357.5) scale(0.4565) translate(-408 -351)">E-COMMERCE EXAMPLE</text>
+      <text x="408" y="374" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(408 371) scale(0.4565) translate(-408 -365)">joined order facts</text>
+      <text x="408" y="388" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(408 385) scale(0.4565) translate(-408 -379)">validated event rows</text>
 
       <!-- Aggregated focal tier -->
       <rect x="580" y="80" width="172" height="380" rx="6" fill="rgba(191,69,32,0.07)"/>
       <rect x="580" y="80" width="172" height="50" fill="rgba(191,69,32,0.14)" clip-path="url(#clip-aggregate)"/>
       <rect x="580" y="80" width="172" height="380" rx="6" fill="none" stroke="#bf4520" stroke-width="1.6"/>
-      <text x="666" y="106" class="tier-title">Aggregated</text>
-      <text x="666" y="144" class="bucket focal-text">analytics-marts</text>
-      <text x="596" y="180" class="field-label">Tool</text>
-      <foreignObject x="596" y="186" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Trino INSERT</div></foreignObject>
-      <text x="596" y="220" class="field-label">Format</text>
-      <foreignObject x="596" y="226" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Iceberg · metrics</div></foreignObject>
-      <text x="596" y="260" class="field-label">Writer</text>
-      <foreignObject x="596" y="266" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Data Scientist</div></foreignObject>
-      <text x="596" y="360" class="example-label">E-COMMERCE EXAMPLE</text>
-      <text x="596" y="374" class="example-value focal-text">daily conversion rate</text>
-      <text x="596" y="388" class="example-value focal-text">revenue by channel</text>
+      <text x="666" y="106" class="tier-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(665.5 101) scale(0.4565) translate(-666 -94)">Aggregated</text>
+      <text x="666" y="144" class="bucket focal-text" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(666.0205 141) scale(0.4565) translate(-666 -135)">analytics-marts</text>
+      <text x="596" y="180" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(595 176) scale(0.4565) translate(-596 -167.5)">Tool</text>
+      <text x="596" y="194.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 6.8571)  translate(596 191.28) scale(0.4565) translate(-596 -185.28)" style="font-size: 20pt; letter-spacing: 0px;">Trino INSERT</text>
+      <text x="596" y="220" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(596 216) scale(0.4565) translate(-596 -207.5)">Format</text>
+      <text x="596" y="234.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 10.2857)  translate(596 231.28) scale(0.4565) translate(-596 -225.28)" style="font-size: 20pt; letter-spacing: 0px;">Iceberg · metrics</text>
+      <text x="596" y="260" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(595 256) scale(0.4565) translate(-596 -247.5)">Writer</text>
+      <text x="596" y="274.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 13.7143)  translate(596 271.28) scale(0.4565) translate(-596 -265.28)" style="font-size: 20pt; letter-spacing: 0px;">Data Scientist</text>
+      <text x="596" y="360" class="example-label" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(596 357.5) scale(0.4565) translate(-596 -351)">E-COMMERCE EXAMPLE</text>
+      <text x="596" y="374" class="example-value focal-text" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(596 371) scale(0.4565) translate(-596 -365)">daily conversion rate</text>
+      <text x="596" y="388" class="example-value focal-text" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(596 385) scale(0.4565) translate(-596 -379)">revenue by channel</text>
 
       <!-- Archive -->
       <rect x="768" y="80" width="172" height="380" rx="6" fill="#ececec"/>
       <rect x="768" y="80" width="172" height="50" fill="rgba(79,93,117,0.18)" clip-path="url(#clip-archive)"/>
       <rect x="768" y="80" width="172" height="380" rx="6" fill="none" stroke="#4f5d75" stroke-dasharray="5,3"/>
-      <text x="854" y="106" class="tier-title">Archive</text>
-      <text x="854" y="144" class="bucket">archive-commerce</text>
-      <text x="784" y="180" class="field-label">Tool</text>
-      <foreignObject x="784" y="186" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Object storage lifecycle</div></foreignObject>
-      <text x="784" y="220" class="field-label">Format</text>
-      <foreignObject x="784" y="226" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Cold tier · immutable</div></foreignObject>
-      <text x="784" y="260" class="field-label">Writer</text>
-      <foreignObject x="784" y="266" width="140" height="24"><div xmlns="http://www.w3.org/1999/xhtml" class="field-value" style="line-height:1.25">Data Engineer</div></foreignObject>
-      <text x="784" y="360" class="example-label">E-COMMERCE EXAMPLE</text>
-      <text x="784" y="374" class="example-value">retained clickstream</text>
-      <text x="784" y="388" class="example-value">closed order snapshots</text>
+      <text x="854" y="106" class="tier-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(853.7759 101) scale(0.4565) translate(-854 -93.5)">Archive</text>
+      <text x="854" y="144" class="bucket" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(854.0259 141) scale(0.4565) translate(-854 -135)">archive-commerce</text>
+      <text x="784" y="180" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(783 176) scale(0.4565) translate(-784 -167.5)">Tool</text>
+      <text x="784" y="194.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(-3.8097 6.8571)  translate(783 191.28) scale(0.4565) translate(-784 -185.28)" style="font-size: 20pt; letter-spacing: 0px;">Object storage lifecycle</text>
+      <text x="784" y="220" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(784 216) scale(0.4565) translate(-784 -207.5)">Format</text>
+      <text x="784" y="234.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 10.2857)  translate(784 231.28) scale(0.4565) translate(-784 -225.28)" style="font-size: 20pt; letter-spacing: 0px;">Cold tier · immutable</text>
+      <text x="784" y="260" class="field-label" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(783 256) scale(0.4565) translate(-784 -247.5)">Writer</text>
+      <text x="784" y="274.28" fill="rgb(79, 93, 117)" font-family="&quot;Geist Mono&quot;, ui-monospace, monospace" font-size="20pt" data-role="note" data-reading-role="note" transform="translate(0 13.7143)  translate(784 271.28) scale(0.4565) translate(-784 -265.28)" style="font-size: 20pt; letter-spacing: 0px;">Data Engineer</text>
+      <text x="784" y="360" class="example-label" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 0)  translate(784 357.5) scale(0.4565) translate(-784 -351)">E-COMMERCE EXAMPLE</text>
+      <text x="784" y="374" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(784 371) scale(0.4565) translate(-784 -365)">retained clickstream</text>
+      <text x="784" y="388" class="example-value" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 6.8571)  translate(784 385) scale(0.4565) translate(-784 -379)">closed order snapshots</text>
 
       <!-- Write-method paths -->
       <rect x="16" y="476" width="460" height="56" rx="6" fill="#fff" stroke="rgba(45,49,66,0.20)"/>
-      <rect x="24" y="482" width="64" height="12" rx="2" fill="none" stroke="rgba(45,49,66,0.30)" stroke-width="0.8"/>
-      <text x="56" y="491" class="path-tag" fill="#2d3142" font-size="7" text-anchor="middle">SQL PATH</text>
-      <text x="96" y="506" class="path-title">Trino INSERT INTO … SELECT</text>
-      <text x="96" y="522" class="path-sub">filter · join · aggregate — repeatable transforms</text>
+      <rect x="24" y="481.1956" width="64" height="15.8258" rx="2" fill="none" stroke="rgba(45,49,66,0.30)" stroke-width="0.8"/>
+      <text x="56" y="491" class="path-tag" fill="#2d3142" font-size="20pt" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(56 489) scale(0.4565) translate(-56 -482)" style="font-size: 20pt; letter-spacing: 0px;">SQL PATH</text>
+      <text x="96" y="506" class="path-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(95 502) scale(0.4565) translate(-96 -493.5)">Trino INSERT INTO … SELECT</text>
+      <text x="96" y="522" class="path-sub" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(96 519) scale(0.4565) translate(-96 -513)">filter · join · aggregate — repeatable transforms</text>
       <rect x="492" y="476" width="460" height="56" rx="6" fill="#fff" stroke="rgba(45,49,66,0.20)"/>
-      <rect x="500" y="482" width="96" height="12" rx="2" fill="none" stroke="rgba(45,49,66,0.30)" stroke-width="0.8"/>
-      <text x="548" y="491" class="path-tag" fill="#2d3142" font-size="7" text-anchor="middle">NOTEBOOK PATH</text>
-      <text x="604" y="506" class="path-title">Python notebooks on object storage</text>
-      <text x="604" y="522" class="path-sub">explore · validate · model — interactive analysis</text>
-    </svg>
+      <rect x="500" y="481.1956" width="96" height="15.8258" rx="2" fill="none" stroke="rgba(45,49,66,0.30)" stroke-width="0.8"/>
+      <text x="548" y="491" class="path-tag" fill="#2d3142" font-size="20pt" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(548 489) scale(0.4565) translate(-548 -482)" style="font-size: 20pt; letter-spacing: 0px;">NOTEBOOK PATH</text>
+      <text x="604" y="506" class="path-title" font-size="24pt" data-reading-role="main" style="font-size: 24pt; letter-spacing: 0px;" transform="translate(0 0)  translate(604 502) scale(0.4565) translate(-604 -494)">Python notebooks on object storage</text>
+      <text x="604" y="522" class="path-sub" font-size="20pt" data-reading-role="note" style="font-size: 20pt; letter-spacing: 0px;" transform="translate(0 3.4286)  translate(604 519) scale(0.4565) translate(-604 -513)">explore · validate · model — interactive analysis</text>
+    </g></svg>
+</div>
     </div>
 
     <section class="cards" aria-label="Diagram summary">

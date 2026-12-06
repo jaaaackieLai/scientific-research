@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2177px; min-width:2177px; max-width:none; height:851px; }
   </style>
 </head>
 <body>
@@ -58,117 +61,119 @@
     <p class="eyebrow">Kanban · Diagram Design</p>
     <h1>Platform team board</h1>
 
-    <svg viewBox="0 0 1120 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kanban-dark-title kanban-dark-desc">
-      <title id="kanban-dark-title">Platform team board · Kanban</title>
-      <desc id="kanban-dark-desc">Kanban board showing a platform team's work-in-progress across backlog, in-progress, review, and done columns, with the in-progress column over its WIP limit and one blocked card awaiting a vendor maintenance window.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2177 851" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kanban-dark-title kanban-dark-desc" width="2177" height="851" data-reading-size="24pt" style=""><title id="kanban-dark-title">Platform team board · Kanban</title><desc id="kanban-dark-desc">Kanban board showing a platform team's work-in-progress across backlog, in-progress, review, and done columns, with the in-progress column over its WIP limit and one blocked card awaiting a vendor maintenance window.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(245,245,245,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(1.9429) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#2d3142"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1120.49" height="438.005" fill="#2d3142"/>
+        <rect width="1120.49" height="438.005" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Column backgrounds -->
-        <rect x="32"  y="40" width="240" height="324" rx="8" fill="rgba(245,245,245,0.02)"/>
+        <rect x="32" y="40" width="240" height="324" rx="8" fill="rgba(245,245,245,0.02)"/>
         <rect x="304" y="40" width="240" height="324" rx="8" fill="rgba(245,245,245,0.02)"/>
         <rect x="576" y="40" width="240" height="324" rx="8" fill="rgba(245,245,245,0.02)"/>
         <rect x="848" y="40" width="240" height="324" rx="8" fill="rgba(245,245,245,0.02)"/>
 
         <!-- Column headers -->
-        <text x="48"  y="60" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Backlog</text>
-        <text x="320" y="60" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">In progress</text>
-        <text x="592" y="60" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Review</text>
-        <text x="864" y="60" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Done</text>
+        <text x="48" y="60" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(48 56) scale(0.5147) translate(-48 -49)" style="font-size: 24pt; letter-spacing: 0px;">Backlog</text>
+        <text x="320" y="60" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(320 56) scale(0.5147) translate(-320 -49)" style="font-size: 24pt; letter-spacing: 0px;">In progress</text>
+        <text x="592" y="60" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(592 56) scale(0.5147) translate(-592 -49)" style="font-size: 24pt; letter-spacing: 0px;">Review</text>
+        <text x="864" y="60" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(864 56) scale(0.5147) translate(-864 -49)" style="font-size: 24pt; letter-spacing: 0px;">Done</text>
 
         <!-- WIP chips (rx=2, rectangular — never a pill) -->
-        <rect x="216" y="48" width="40" height="16" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
-        <text x="236" y="59" fill="rgba(245,245,245,0.8)" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">3</text>
+        <rect x="216" y="47.1029" width="40" height="18.0588" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="236" y="59" fill="rgba(245,245,245,0.8)" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(236.2969 56.5) scale(0.5147) translate(-236 -50)" style="font-size: 20pt; letter-spacing: 0px;">3</text>
 
-        <rect x="488" y="48" width="40" height="16" rx="2" fill="transparent" stroke="#f08a59" stroke-width="0.8"/>
-        <text x="508" y="59" fill="#f08a59" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">4/3</text>
+        <rect x="488" y="47.1029" width="40" height="18.0588" rx="2" fill="transparent" stroke="#f08a59" stroke-width="0.8"/>
+        <text x="508" y="59" fill="#f08a59" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(507.7969 56.5) scale(0.5147) translate(-508 -50)" style="font-size: 20pt; letter-spacing: 0px;">4/3</text>
 
-        <rect x="760" y="48" width="40" height="16" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
-        <text x="780" y="59" fill="rgba(245,245,245,0.8)" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">2/3</text>
+        <rect x="760" y="47.1029" width="40" height="18.0588" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="780" y="59" fill="rgba(245,245,245,0.8)" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(780.2969 56.5) scale(0.5147) translate(-780 -50)" style="font-size: 20pt; letter-spacing: 0px;">2/3</text>
 
-        <rect x="1032" y="48" width="40" height="16" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
-        <text x="1052" y="59" fill="rgba(245,245,245,0.8)" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle">2</text>
+        <rect x="1032" y="47.1029" width="40" height="18.0588" rx="2" fill="transparent" stroke="rgba(245,245,245,0.40)" stroke-width="0.8"/>
+        <text x="1052" y="59" fill="rgba(245,245,245,0.8)" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" data-reading-role="note" transform="translate(0 0)  translate(1052.2969 56.5) scale(0.5147) translate(-1052 -50)" style="font-size: 20pt; letter-spacing: 0px;">2</text>
 
         <!-- Header rules -->
-        <line x1="32"  y1="76" x2="272"  y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
-        <line x1="304" y1="76" x2="544"  y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
-        <line x1="576" y1="76" x2="816"  y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
+        <line x1="32" y1="76" x2="272" y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
+        <line x1="304" y1="76" x2="544" y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
+        <line x1="576" y1="76" x2="816" y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
         <line x1="848" y1="76" x2="1088" y2="76" stroke="rgba(245,245,245,0.20)" stroke-width="1"/>
 
         <!-- Backlog: 3 default cards -->
-        <rect x="48" y="88"  width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="60" y="110" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">API rate limiting</text>
-        <text x="60" y="126" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-201 · priya</text>
+        <rect x="48" y="88" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
+        <text x="60" y="110" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(59 106) scale(0.5147) translate(-59 -99)" style="font-size: 24pt; letter-spacing: 0px;">API rate limiting</text>
+        <text x="60" y="126" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(59 123) scale(0.5147) translate(-59 -117)" style="font-size: 20pt; letter-spacing: 0px;">AVA-201 · priya</text>
 
         <rect x="48" y="156" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="60" y="178" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Terraform module cleanup</text>
-        <text x="60" y="194" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-205 · leo</text>
+        <text x="60" y="178" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-9.7911 0)  translate(59 174) scale(0.5147) translate(-60 -167)" style="font-size: 24pt; letter-spacing: 0px;">Terraform module cleanup</text>
+        <text x="60" y="194" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(59 191) scale(0.5147) translate(-59 -185)" style="font-size: 20pt; letter-spacing: 0px;">AVA-205 · leo</text>
 
         <rect x="48" y="224" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="60" y="246" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Onboarding docs refresh</text>
-        <text x="60" y="262" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-209 · maya</text>
+        <text x="60" y="246" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-1.0198 0)  translate(60 242) scale(0.5147) translate(-60 -235)" style="font-size: 24pt; letter-spacing: 0px;">Onboarding docs refresh</text>
+        <text x="60" y="262" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(59 259) scale(0.5147) translate(-59 -253)" style="font-size: 20pt; letter-spacing: 0px;">AVA-209 · maya</text>
 
         <!-- In progress: blocked + 3 default (over limit) -->
         <rect x="320" y="88" width="208" height="56" rx="6" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1" stroke-dasharray="4,4"/>
         <rect x="320" y="88" width="4" height="56" fill="#f08a59"/>
-        <text x="336" y="110" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Postgres 16 upgrade</text>
-        <text x="336" y="126" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-118 · sam</text>
+        <text x="336" y="110" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(336 106) scale(0.5147) translate(-336 -99)" style="font-size: 24pt; letter-spacing: 0px;">Postgres 16 upgrade</text>
+        <text x="336" y="126" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(335 123) scale(0.5147) translate(-335 -117)" style="font-size: 20pt; letter-spacing: 0px;">AVA-118 · sam</text>
 
         <rect x="320" y="156" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="332" y="178" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">K8s node pool migration</text>
-        <text x="332" y="194" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-142 · priya</text>
+        <text x="332" y="178" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(332 174) scale(0.5147) translate(-332 -167)" style="font-size: 24pt; letter-spacing: 0px;">K8s node pool migration</text>
+        <text x="332" y="194" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(331 191) scale(0.5147) translate(-331 -185)" style="font-size: 20pt; letter-spacing: 0px;">AVA-142 · priya</text>
 
         <rect x="320" y="224" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="332" y="246" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Auth token rotation</text>
-        <text x="332" y="262" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-150 · leo</text>
+        <text x="332" y="246" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(331 242) scale(0.5147) translate(-331 -235)" style="font-size: 24pt; letter-spacing: 0px;">Auth token rotation</text>
+        <text x="332" y="262" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(331 259) scale(0.5147) translate(-331 -253)" style="font-size: 20pt; letter-spacing: 0px;">AVA-150 · leo</text>
 
         <rect x="320" y="292" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="332" y="314" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Observability dashboards</text>
-        <text x="332" y="330" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-161 · dara</text>
+        <text x="332" y="314" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-6.5448 0)  translate(332 310) scale(0.5147) translate(-332 -303)" style="font-size: 24pt; letter-spacing: 0px;">Observability dashboards</text>
+        <text x="332" y="330" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(331 327) scale(0.5147) translate(-331 -321)" style="font-size: 20pt; letter-spacing: 0px;">AVA-161 · dara</text>
 
         <!-- Review: default + waiting/external -->
         <rect x="592" y="88" width="208" height="56" rx="6" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="604" y="110" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Feature flag cleanup</text>
-        <text x="604" y="126" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-176 · nadia</text>
+        <text x="604" y="110" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(604 106) scale(0.5147) translate(-604 -99)" style="font-size: 24pt; letter-spacing: 0px;">Feature flag cleanup</text>
+        <text x="604" y="126" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(603 123) scale(0.5147) translate(-603 -117)" style="font-size: 20pt; letter-spacing: 0px;">AVA-176 · nadia</text>
 
         <rect x="592" y="156" width="208" height="56" rx="6" fill="rgba(245,245,245,0.02)" stroke="rgba(245,245,245,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
-        <text x="604" y="178" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Vendor SSO integration</text>
-        <text x="604" y="194" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-183 · sam</text>
+        <text x="604" y="178" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(603 174) scale(0.5147) translate(-603 -167)" style="font-size: 24pt; letter-spacing: 0px;">Vendor SSO integration</text>
+        <text x="604" y="194" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(603 191) scale(0.5147) translate(-603 -185)" style="font-size: 20pt; letter-spacing: 0px;">AVA-183 · sam</text>
 
         <!-- Done: 2 done cards -->
         <rect x="864" y="88" width="208" height="56" rx="6" fill="rgba(245,245,245,0.05)" stroke="#bfc0c0" stroke-width="1"/>
-        <text x="876" y="110" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Log retention policy</text>
-        <text x="876" y="126" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-090 · leo</text>
+        <text x="876" y="110" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(876 106) scale(0.5147) translate(-876 -99)" style="font-size: 24pt; letter-spacing: 0px;">Log retention policy</text>
+        <text x="876" y="126" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(875 123) scale(0.5147) translate(-875 -117)" style="font-size: 20pt; letter-spacing: 0px;">AVA-090 · leo</text>
 
         <rect x="864" y="156" width="208" height="56" rx="6" fill="rgba(245,245,245,0.05)" stroke="#bfc0c0" stroke-width="1"/>
-        <text x="876" y="178" fill="#f5f5f5" font-size="12" font-weight="600" font-family="'Geist', sans-serif">CI cache warmup</text>
-        <text x="876" y="194" fill="#bfc0c0" font-size="9" font-family="'Geist Mono', monospace">AVA-097 · maya</text>
+        <text x="876" y="178" fill="#f5f5f5" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(876 174) scale(0.5147) translate(-876 -167)" style="font-size: 24pt; letter-spacing: 0px;">CI cache warmup</text>
+        <text x="876" y="194" fill="#bfc0c0" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.4286)  translate(875 191) scale(0.5147) translate(-875 -185)" style="font-size: 20pt; letter-spacing: 0px;">AVA-097 · maya</text>
 
         <!-- Legend -->
         <line x1="32" y1="388" x2="1088" y2="388" stroke="rgba(245,245,245,0.10)" stroke-width="0.8"/>
-        <text x="32" y="404" fill="#bfc0c0" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="32" y="404" fill="#bfc0c0" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-20.6767 15.4189)  translate(32 401.5) scale(0.5147) translate(-32 -393.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="32"  y="416" width="16" height="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1"/>
-        <text x="56"  y="424" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Default</text>
+        <rect x="32" y="416" width="16" height="8" fill="#393e53" stroke="#f5f5f5" stroke-width="1" transform="translate(51.1666 -3.6767) "/>
+        <text x="56" y="424" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(47.7989 -4.3384)  translate(56 421) scale(0.5147) translate(-56 -413)" style="font-size: 24pt; letter-spacing: 0px;">Default</text>
 
-        <rect x="232" y="416" width="16" height="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1" stroke-dasharray="4,4"/>
-        <text x="256" y="424" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Blocked</text>
+        <rect x="232" y="416" width="16" height="8" fill="rgba(240,138,89,0.10)" stroke="#f08a59" stroke-width="1" stroke-dasharray="4,4" transform="translate(-58.0929 -3.6767) "/>
+        <text x="256" y="424" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-61.4607 -4.3384)  translate(256 421) scale(0.5147) translate(-256 -413)" style="font-size: 24pt; letter-spacing: 0px;">Blocked</text>
 
-        <rect x="432" y="416" width="16" height="8" fill="rgba(245,245,245,0.02)" stroke="rgba(245,245,245,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
-        <text x="456" y="424" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Waiting / external</text>
+        <rect x="432" y="416" width="16" height="8" fill="rgba(245,245,245,0.02)" stroke="rgba(245,245,245,0.20)" stroke-width="1" stroke-dasharray="4,3" transform="translate(-161.3517 -3.6767) "/>
+        <text x="456" y="424" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-162.7195 -4.3384)  translate(455 421) scale(0.5147) translate(-456 -413)" style="font-size: 24pt; letter-spacing: 0px;">Waiting / external</text>
 
-        <rect x="632" y="416" width="16" height="8" fill="rgba(245,245,245,0.05)" stroke="#bfc0c0" stroke-width="1"/>
-        <text x="656" y="424" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Done</text>
+        <rect x="632" y="416" width="16" height="8" fill="rgba(245,245,245,0.05)" stroke="#bfc0c0" stroke-width="1" transform="translate(-195.5792 -3.6767) "/>
+        <text x="656" y="424" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-198.947 -4.3384)  translate(656 421) scale(0.5147) translate(-656 -413)" style="font-size: 24pt; letter-spacing: 0px;">Done</text>
 
-        <rect x="832" y="416" width="16" height="8" rx="2" fill="transparent" stroke="#f08a59" stroke-width="0.8"/>
-        <text x="856" y="424" fill="#bfc0c0" font-size="8.5" font-family="'Geist', sans-serif">Over WIP limit</text>
-      </svg>
+        <rect x="832" y="416" width="16" height="8" rx="2" fill="transparent" stroke="#f08a59" stroke-width="0.8" transform="translate(-318.0724 -3.6767) "/>
+        <text x="856" y="424" fill="#bfc0c0" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-321.4401 -4.3384)  translate(856 421) scale(0.5147) translate(-856 -413)" style="font-size: 24pt; letter-spacing: 0px;">Over WIP limit</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>

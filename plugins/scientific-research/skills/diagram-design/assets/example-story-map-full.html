@@ -29,6 +29,9 @@
     .card h3 { font-size: 0.875rem; font-weight: 600; }
     .card p { color: var(--color-muted); font-size: 0.8125rem; line-height: 1.55; }
     .footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(45,49,66,0.10); font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--color-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:2271px; min-width:2271px; max-width:none; height:1156px; }
   </style>
 </head>
 <body>
@@ -40,25 +43,26 @@
     </div>
 
     <div class="diagram-container">
-      <svg viewBox="0 0 1032 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="story-map-full-title story-map-full-desc">
-        <title id="story-map-full-title">Reporting, first release · User story map</title>
-        <desc id="story-map-full-desc">User story map for a reporting tool's first release: four narrative activities from finding data to trusting it, walking-skeleton steps beneath each, and three release slices sliced by an MVP release-cut line, with the row-level-permissions story flagged as the riskiest bet in Release 2.</desc>
-        <defs>
+      <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 2271 1156" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="story-map-full-title story-map-full-desc" width="2271" height="1156" data-reading-size="24pt" style=""><title id="story-map-full-title">Reporting, first release · User story map</title><desc id="story-map-full-desc">User story map for a reporting tool's first release: four narrative activities from finding data to trusting it, walking-skeleton steps beneath each, and three release slices sliced by an MVP release-cut line, with the row-level-permissions story flagged as the riskiest bet in Release 2.</desc><defs>
           <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
             <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
           </pattern>
-        </defs>
+        </defs><g transform="scale(2.2003) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/>
+
+
+
+        <rect width="1032.132" height="525.3829" fill="#f5f5f5"/>
+        <rect width="1032.132" height="525.3829" fill="url(#dots)" opacity="0.55"/>
 
         <!-- Release slice bands (alternating fill) -->
         <rect x="32" y="216" width="968" height="80" fill="rgba(45,49,66,0.02)"/>
         <rect x="32" y="376" width="968" height="80" fill="rgba(45,49,66,0.02)"/>
 
-        <text x="48" y="260" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">MVP</text>
-        <text x="48" y="340" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">RELEASE 2</text>
-        <text x="48" y="420" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">LATER</text>
+        <text x="48" y="260" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(47 257.5) scale(0.4545) translate(-48 -249.5)" style="font-size: 24pt; letter-spacing: 0px;">MVP</text>
+        <text x="48" y="340" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(48 337.5) scale(0.4545) translate(-48 -329.5)" style="font-size: 24pt; letter-spacing: 0px;">RELEASE 2</text>
+        <text x="48" y="420" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 0)  translate(48 417.5) scale(0.4545) translate(-48 -409.5)" style="font-size: 24pt; letter-spacing: 0px;">LATER</text>
 
         <!-- Column separators: tie each card row to its activity column -->
         <line x1="116" y1="108" x2="116" y2="456" stroke="rgba(45,49,66,0.10)" stroke-width="0.8" stroke-dasharray="4,4"/>
@@ -69,98 +73,99 @@
 
         <!-- Backbone: 4 activities, narrative left-to-right order -->
         <rect x="128" y="40" width="200" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="228" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Find the data</text>
-        <text x="228" y="88" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ACTIVITY 1</text>
+        <text x="228" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(228.1602 64) scale(0.4545) translate(-228.1016 -57)" style="font-size: 24pt; letter-spacing: 0px;">Find the data</text>
+        <text x="228" y="88" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(227.5 85.5) scale(0.4545) translate(-227.5 -79)" style="font-size: 20pt; letter-spacing: 0px;">ACTIVITY 1</text>
 
         <rect x="352" y="40" width="200" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="452" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Build the report</text>
-        <text x="452" y="88" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ACTIVITY 2</text>
+        <text x="452" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(452.4961 64) scale(0.4545) translate(-452.1719 -57)" style="font-size: 24pt; letter-spacing: 0px;">Build the report</text>
+        <text x="452" y="88" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(451.5 85.5) scale(0.4545) translate(-451.5 -79)" style="font-size: 20pt; letter-spacing: 0px;">ACTIVITY 2</text>
 
         <rect x="576" y="40" width="200" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="676" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Share it</text>
-        <text x="676" y="88" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ACTIVITY 3</text>
+        <text x="676" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(676.502 64) scale(0.4545) translate(-676.1719 -57)" style="font-size: 24pt; letter-spacing: 0px;">Share it</text>
+        <text x="676" y="88" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(675.5 85.5) scale(0.4545) translate(-675.5 -79)" style="font-size: 20pt; letter-spacing: 0px;">ACTIVITY 3</text>
 
         <rect x="800" y="40" width="200" height="64" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="900" y="68" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Trust it</text>
-        <text x="900" y="88" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">ACTIVITY 4</text>
+        <text x="900" y="68" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(899.9951 64) scale(0.4545) translate(-900.1719 -57)" style="font-size: 24pt; letter-spacing: 0px;">Trust it</text>
+        <text x="900" y="88" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="note" transform="translate(0 0)  translate(899.5 85.5) scale(0.4545) translate(-899.671 -79)" style="font-size: 20pt; letter-spacing: 0px;">ACTIVITY 4</text>
 
         <!-- Walking skeleton: user steps under each activity -->
         <rect x="144" y="120" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="156" y="140" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Search datasets</text>
+        <text x="156" y="140" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 136) scale(0.4545) translate(-156 -129)" style="font-size: 24pt; letter-spacing: 0px;">Search datasets</text>
         <rect x="144" y="160" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="156" y="180" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Preview rows</text>
+        <text x="156" y="180" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 176) scale(0.4545) translate(-156 -169)" style="font-size: 24pt; letter-spacing: 0px;">Preview rows</text>
 
         <rect x="368" y="120" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="380" y="140" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Pick columns</text>
+        <text x="380" y="140" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(380 136) scale(0.4545) translate(-380 -129)" style="font-size: 24pt; letter-spacing: 0px;">Pick columns</text>
         <rect x="368" y="160" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="380" y="180" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Add a chart</text>
+        <text x="380" y="180" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(379 176) scale(0.4545) translate(-379 -169)" style="font-size: 24pt; letter-spacing: 0px;">Add a chart</text>
 
         <rect x="592" y="120" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="604" y="140" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Send a link</text>
+        <text x="604" y="140" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(604 136) scale(0.4545) translate(-604 -129)" style="font-size: 24pt; letter-spacing: 0px;">Send a link</text>
 
         <rect x="816" y="120" width="168" height="32" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="0.8"/>
-        <text x="828" y="140" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif">Check freshness</text>
+        <text x="828" y="140" fill="#2d3142" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(828 136) scale(0.4545) translate(-828 -129)" style="font-size: 24pt; letter-spacing: 0px;">Check freshness</text>
 
         <!-- MVP row story cards -->
         <rect x="144" y="232" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="156" y="250" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Keyword search</text>
-        <text x="156" y="266" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-101 · 3pt</text>
+        <text x="156" y="250" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 246) scale(0.4545) translate(-156 -239)" style="font-size: 24pt; letter-spacing: 0px;">Keyword search</text>
+        <text x="156" y="266" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(156 263) scale(0.4545) translate(-156 -257)" style="font-size: 20pt; letter-spacing: 0px;">RPT-101 · 3pt</text>
 
         <rect x="368" y="232" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="380" y="250" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Table + one chart</text>
-        <text x="380" y="266" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-102 · 5pt</text>
+        <text x="380" y="250" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(379 246) scale(0.4545) translate(-380 -239)" style="font-size: 24pt; letter-spacing: 0px;">Table + one chart</text>
+        <text x="380" y="266" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(380 263) scale(0.4545) translate(-380 -257)" style="font-size: 20pt; letter-spacing: 0px;">RPT-102 · 5pt</text>
 
         <rect x="592" y="232" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="604" y="250" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Public link</text>
-        <text x="604" y="266" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-103 · 2pt</text>
+        <text x="604" y="250" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(604 246) scale(0.4545) translate(-604 -239)" style="font-size: 24pt; letter-spacing: 0px;">Public link</text>
+        <text x="604" y="266" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(604 263) scale(0.4545) translate(-604 -257)" style="font-size: 20pt; letter-spacing: 0px;">RPT-103 · 2pt</text>
 
         <rect x="816" y="232" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="828" y="250" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Last-updated stamp</text>
-        <text x="828" y="266" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-104 · 1pt</text>
+        <text x="828" y="250" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(828 246) scale(0.4545) translate(-828 -239)" style="font-size: 24pt; letter-spacing: 0px;">Last-updated stamp</text>
+        <text x="828" y="266" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(828 263) scale(0.4545) translate(-828 -257)" style="font-size: 20pt; letter-spacing: 0px;">RPT-104 · 1pt</text>
 
         <!-- Release cut line — accent element 1 -->
         <line x1="32" y1="296" x2="1000" y2="296" stroke="#bf4520" stroke-width="1.5"/>
-        <rect x="736" y="280" width="104" height="8" rx="2" fill="#f5f5f5"/>
-        <text x="788" y="285" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.10em">RELEASE CUT</text>
+        <rect x="736" y="274.6815" width="104" height="15.8179" rx="2" fill="#f5f5f5"/>
+        <text x="788" y="285" fill="#bf4520" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.10em" data-reading-role="note" transform="translate(0 0)  translate(788 282.5) scale(0.4545) translate(-788 -276)" style="font-size: 20pt; letter-spacing: 0px;">RELEASE CUT</text>
 
         <!-- Release 2 row story cards -->
         <rect x="144" y="312" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="156" y="330" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Saved filters</text>
-        <text x="156" y="346" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-110 · 3pt</text>
+        <text x="156" y="330" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(156 326) scale(0.4545) translate(-156 -319)" style="font-size: 24pt; letter-spacing: 0px;">Saved filters</text>
+        <text x="156" y="346" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(156 343) scale(0.4545) translate(-156 -337)" style="font-size: 20pt; letter-spacing: 0px;">RPT-110 · 3pt</text>
 
         <rect x="592" y="312" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="604" y="330" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Scheduled email</text>
-        <text x="604" y="346" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-112 · 5pt</text>
+        <text x="604" y="330" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(604 326) scale(0.4545) translate(-604 -319)" style="font-size: 24pt; letter-spacing: 0px;">Scheduled email</text>
+        <text x="604" y="346" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(604 343) scale(0.4545) translate(-604 -337)" style="font-size: 20pt; letter-spacing: 0px;">RPT-112 · 5pt</text>
 
         <!-- Riskiest story — accent element 2 -->
         <rect x="816" y="312" width="168" height="48" rx="4" fill="rgba(191,69,32,0.05)" stroke="#bf4520" stroke-width="1" stroke-dasharray="4,4"/>
-        <text x="828" y="330" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Row-level permissions</text>
-        <text x="828" y="346" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-114 · 3pt</text>
-        <rect x="936" y="336" width="40" height="12" rx="2" fill="transparent" stroke="#bf4520" stroke-width="0.8"/>
-        <text x="956" y="345" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">RISK</text>
+        <text x="828" y="330" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-1.8329 0)  translate(828 326) scale(0.4545) translate(-828 -319)" style="font-size: 24pt; letter-spacing: 0px;">Row-level permissions</text>
+        <text x="828" y="346" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(828 343) scale(0.4545) translate(-828 -337)" style="font-size: 20pt; letter-spacing: 0px;">RPT-114 · 3pt</text>
+        <rect x="936" y="336" width="40" height="17.7909" rx="2" fill="transparent" stroke="#bf4520" stroke-width="0.8"/>
+        <text x="956" y="345" fill="#bf4520" font-size="20pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em" data-reading-role="note" transform="translate(0 3.2914)  translate(956 342.5) scale(0.4545) translate(-956.1664 -336)" style="font-size: 20pt; letter-spacing: 0px;">RISK</text>
 
         <!-- Later row story cards -->
         <rect x="144" y="392" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="156" y="410" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Natural-language query</text>
-        <text x="156" y="426" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-120 · 8pt</text>
+        <text x="156" y="410" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(-6.754 0)  translate(156 406) scale(0.4545) translate(-156 -399)" style="font-size: 24pt; letter-spacing: 0px;">Natural-language query</text>
+        <text x="156" y="426" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(156 423) scale(0.4545) translate(-156 -417)" style="font-size: 20pt; letter-spacing: 0px;">RPT-120 · 8pt</text>
 
         <rect x="816" y="392" width="168" height="48" rx="4" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="828" y="410" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Alerting on anomalies</text>
-        <text x="828" y="426" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">RPT-121 · 5pt</text>
+        <text x="828" y="410" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" data-reading-role="main" transform="translate(0 0)  translate(827 406) scale(0.4545) translate(-827 -399)" style="font-size: 24pt; letter-spacing: 0px;">Alerting on anomalies</text>
+        <text x="828" y="426" fill="#4f5d75" font-size="20pt" font-family="'Geist Mono', monospace" data-reading-role="note" transform="translate(0 3.2914)  translate(828 423) scale(0.4545) translate(-828 -417)" style="font-size: 20pt; letter-spacing: 0px;">RPT-121 · 5pt</text>
 
         <!-- Legend -->
         <line x1="32" y1="480" x2="1000" y2="480" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="32" y="496" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="32" y="496" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" letter-spacing="0.18em" data-reading-role="legend" transform="translate(-22.0014 12.7264)  translate(32 493.5) scale(0.4545) translate(-32 -485.5)" style="font-size: 24pt; letter-spacing: 0px;">LEGEND</text>
 
-        <rect x="32" y="508" width="16" height="8" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <text x="56" y="516" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Story card</text>
+        <rect x="32" y="508" width="16" height="8" fill="#ffffff" stroke="#2d3142" stroke-width="1" transform="translate(42.4219 -6.0014) "/>
+        <text x="56" y="516" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(38.5122 -7.0008)  translate(56 513) scale(0.4545) translate(-56 -505)" style="font-size: 24pt; letter-spacing: 0px;">Story card</text>
 
-        <rect x="232" y="508" width="16" height="8" fill="rgba(191,69,32,0.05)" stroke="#bf4520" stroke-width="1" stroke-dasharray="4,4"/>
-        <text x="256" y="516" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Highest risk</text>
+        <rect x="232" y="508" width="16" height="8" fill="rgba(191,69,32,0.05)" stroke="#bf4520" stroke-width="1" stroke-dasharray="4,4" transform="translate(-55.7697 -6.0014) "/>
+        <text x="256" y="516" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-59.6794 -7.0008)  translate(256 513) scale(0.4545) translate(-256 -505)" style="font-size: 24pt; letter-spacing: 0px;">Highest risk</text>
 
-        <line x1="432" y1="512" x2="464" y2="512" stroke="#bf4520" stroke-width="1.5"/>
-        <text x="480" y="516" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Release cut</text>
-      </svg>
+        <line x1="432" y1="512" x2="464" y2="512" stroke="#bf4520" stroke-width="1.5" transform="translate(-143.5454 -6.0014) "/>
+        <text x="480" y="516" fill="#4f5d75" font-size="24pt" font-family="'Geist', sans-serif" data-reading-role="legend" transform="translate(-155.4551 -7.0008)  translate(480 513) scale(0.4545) translate(-480 -505)" style="font-size: 24pt; letter-spacing: 0px;">Release cut</text>
+      </g></svg>
+</div>
     </div>
 
     <div class="cards">

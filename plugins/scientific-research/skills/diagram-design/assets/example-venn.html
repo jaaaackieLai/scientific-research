@@ -51,6 +51,9 @@
     }
 
     svg { width: 100%; min-width: 900px; display: block; }
+
+    .reading-viewport { max-width:100%; min-width:0; overflow-x:auto; }
+    .reading-viewport > svg { display:block; width:1280px; min-width:1280px; max-width:none; height:615px; }
   </style>
 </head>
 <body>
@@ -58,10 +61,8 @@
     <p class="eyebrow">Venn · Diagram Design</p>
     <h1>Good design · Desirable × Feasible × Viable</h1>
 
-    <svg viewBox="0 0 1000 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="venn-title venn-desc">
-      <title id="venn-title">Good design · Desirable × Feasible × Viable</title>
-      <desc id="venn-desc">Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable.</desc>
-        <defs>
+    <div class="reading-viewport" role="region" aria-label="Diagram" tabindex="0">
+<svg viewBox="0 0 1280 615" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="venn-title venn-desc" width="1280" height="615" data-reading-size="24pt" style=""><title id="venn-title">Good design · Desirable × Feasible × Viable</title><desc id="venn-desc">Venn diagram showing desirable, feasible, and viable product qualities intersecting at shippable.</desc><defs>
           <!-- Chained clips isolate the all-three intersection: clip to Desirable, then to Feasible, then fill via the third circle. -->
           <clipPath id="clip-desirable">
             <circle cx="500" cy="180" r="140"/>
@@ -69,9 +70,12 @@
           <clipPath id="clip-feasible">
             <circle cx="428" cy="320" r="140"/>
           </clipPath>
-        </defs>
+        </defs><g transform="scale(1.28) translate(0 0)">
 
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+
+
+        <rect width="1000" height="480.4688" fill="#f5f5f5"/>
 
         <!-- Three set circles (stroke + very-low-opacity tint; tints compound in overlaps) -->
         <!-- Desirable — top, ink -->
@@ -90,21 +94,22 @@
 
         <!-- Set labels — positioned INSIDE each circle's non-overlapping lobe, so the diagram reads like a classic Venn -->
         <!-- Desirable — top lobe (centered inside top of Desirable circle) -->
-        <text x="500" y="96" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Desirable</text>
-        <text x="500" y="112" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">PEOPLE WANT IT</text>
+        <text x="500" y="96" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1006 91) scale(0.7813) translate(-500 -85)" style="font-size: 24pt; letter-spacing: 0px;">Desirable</text>
+        <text x="500" y="112" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 17.8571)  translate(500 109) scale(0.7813) translate(-500 -101.5)" style="font-size: 24pt; letter-spacing: 0px;">PEOPLE WANT IT</text>
 
         <!-- Feasible — bottom-left lobe -->
-        <text x="340" y="386" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Feasible</text>
-        <text x="340" y="402" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">WE CAN BUILD IT</text>
+        <text x="340" y="386" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(340.105 381) scale(0.7813) translate(-340 -375)" style="font-size: 24pt; letter-spacing: 0px;">Feasible</text>
+        <text x="340" y="402" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 17.8571)  translate(339.5 399) scale(0.7813) translate(-340 -391.5)" style="font-size: 24pt; letter-spacing: 0px;">WE CAN BUILD IT</text>
 
         <!-- Viable — bottom-right lobe -->
-        <text x="660" y="386" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Viable</text>
-        <text x="660" y="402" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">BUSINESS SUSTAINS</text>
+        <text x="660" y="386" fill="#2d3142" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(659.6011 381) scale(0.7813) translate(-659.5 -375)" style="font-size: 24pt; letter-spacing: 0px;">Viable</text>
+        <text x="660" y="402" fill="#4f5d75" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 17.8571)  translate(660 399) scale(0.7813) translate(-660 -391.5)" style="font-size: 24pt; letter-spacing: 0px;">BUSINESS SUSTAINS</text>
 
         <!-- Focal label: white text on the dark intersection -->
-        <text x="500" y="268" fill="#ffffff" font-size="14" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Shippable</text>
-        <text x="500" y="284" fill="rgba(245,245,245,0.75)" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">THE SWEET SPOT</text>
-      </svg>
+        <text x="500" y="268" fill="#ffffff" font-size="24pt" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle" data-reading-role="main" transform="translate(0 0)  translate(500.1021 263) scale(0.7813) translate(-500 -257)" style="font-size: 24pt; letter-spacing: 0px;">Shippable</text>
+        <text x="500" y="284" fill="rgba(245,245,245,0.75)" font-size="24pt" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em" data-reading-role="main" transform="translate(0 17.8571)  translate(500 281) scale(0.7813) translate(-500 -273.5)" style="font-size: 24pt; letter-spacing: 0px;">THE SWEET SPOT</text>
+      </g></svg>
+</div>
   </div>
 </body>
 </html>
