@@ -2,7 +2,7 @@
 
 本規格用於符號、設定或方案比較等說明用表格。實驗結果表依[技能分工](../SKILL.md)由 `table-smith` 製作。
 
-- [ ] TODO：接入 TeX 編譯器，將 `tables/*.tex` 的實驗結果表編譯成簡報可置入的圖檔。目前匯出工具接受 PNG 和 JPEG。
+實驗結果表使用 `table-smith` 產生的 PNG。編譯與裁切流程見 [table-smith](../../table-smith/SKILL.md#compile-and-preview)。目前匯出工具接受 PNG 和 JPEG。
 
 把比較條件和對應結果排在一起。共同條件寫在表旁。正文解釋差異與限制。用對齊、留白和淡色表頭區分欄列。若長表跨頁，重列欄名、單位和基準。
 

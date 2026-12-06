@@ -1,6 +1,6 @@
 ---
 name: table-smith
-description: Use when the user wants to make or modify paper tables in LaTeX (main result comparisons, ablations, tables with multiple datasets or metrics), or asks you to check existing tables. Trigger phrases such as "make a table for me", "organize the results into a table", "how can I improve this table", "ablation table", "this table doesn't look professional". Not for Word, Excel, or Markdown tables.
+description: Use when the user wants to make, modify, review, or render paper tables in LaTeX (main result comparisons, ablations, tables with multiple datasets or metrics). Produces cropped PDF and PNG previews. Trigger phrases such as "make a table for me", "organize the results into a table", "how can I improve this table", "ablation table", "this table doesn't look professional". Not for Word, Excel, or Markdown tables.
 ---
 
 # table-smith
@@ -20,7 +20,7 @@ All templates use `booktabs` three rules, caption on top, `\resizebox` to scale 
 
 Save output tables as `.tex` files in the project's `tables/` folder (e.g. `tables/main_results.tex`), and include them in the paper with `\input{tables/...}`.
 
-For a presentation, prepare the experimental results table from the same files and give `presentation` the path to the `.tex` source and any existing rendering of that version. TeX compilation is pending.
+For a presentation, prepare the experimental results table from the same files and give `presentation` the matching `.tex`, cropped PDF, and PNG paths.
 
 | Template | Difference |
 |---|---|
@@ -30,6 +30,23 @@ For a presentation, prepare the experimental results table from the same files a
 | `scripts/ablation_multi_dataset_template.tex` | **Ablation, multiple datasets**. One block per dataset stacked vertically, separated by a thick `\midrule[\heavyrulewidth]`; each block repeats the full two-level header, with the dataset name in place of "Metrics" |
 
 Required packages: `booktabs`, `graphicx` (`\resizebox`), `amssymb` (`\checkmark`), `multirow` (when there are merged rows).
+
+## Compile and preview
+
+After creating or changing a table, run [scripts/render_table.py](scripts/render_table.py). It compiles with Tectonic, crops the PDF around all visible content with **2 mm on each side**, then renders a **200 DPI PNG**. Change the resolution with `--dpi`.
+
+Requires Python 3.10+, Tectonic, and Poppler's `pdftoppm` on `PATH`, plus `python -m pip install -r <skill-dir>/requirements.txt`. The script supports Windows and Linux. Tectonic may download support files on its first run. On Ubuntu/Debian, Poppler is available as `poppler-utils`; install Tectonic separately.
+
+```bash
+python <skill-dir>/scripts/render_table.py tables/main_results.tex
+python <skill-dir>/scripts/render_table.py tables/main_results.tex --dpi 300
+```
+
+- Input is one self-contained table fragment, as in the templates. The script supplies an `article` document, the required packages, and a 170 mm text width. Paper-specific fonts or macros require adapting the wrapper before rendering.
+- Output defaults to `<source-stem>.pdf` and `<source-stem>.png` beside the `.tex`; use `--output-dir` to select another directory. The source stays unchanged.
+- Crop detection includes captions, symbols, and rules. The PDF stays vector-based; rasterization rounds PNG margins to pixels. Multiple-page output is rejected instead of losing pages.
+- On compilation failure, inspect the reported `.log`, fix the source or dependencies, and rerun. Report the failure if unresolved. Previous PDF/PNG files remain unchanged and must not be presented as current results.
+- Inspect the PNG before delivery. Confirm the title, merged cells, math symbols, and rules are complete, then show the PNG and provide the source and PDF paths.
 
 ## Row and column arrangement
 
@@ -70,4 +87,4 @@ Required packages: `booktabs`, `graphicx` (`\resizebox`), `amssymb` (`\checkmark
 - Consistent decimal places within a column, with spaces around `$\pm$`
 - `\caption` comes before `\label`, and `\label` starts with `tab:`
 - Table files go in `tables/`
-- Only prepare the tables; do not compile
+- Compile the current source and inspect the cropped PNG using the workflow above
