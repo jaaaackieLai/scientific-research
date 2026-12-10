@@ -20,8 +20,8 @@ import pubstyle as ps
 
 # Two groups use red and blue; a third adds green.
 EXPECTED = [
-    ("#f58079", "#a11129"),  # red
-    ("#67b1dc", "#22608b"),  # blue
+    ("#d58b9d", "#94445d"),  # rose red
+    ("#91a8c4", "#3d5878"),  # mist blue
     ("#81c598", "#297348"),  # green
     ("#f0a45b", "#9c580d"),  # orange
     ("#b99dd8", "#744f90"),  # purple

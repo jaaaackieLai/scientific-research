@@ -48,7 +48,7 @@ Regular line width is 3 pt and markers are 10 pt. Gradient lines from `fade_line
 
 ### Scatter plots
 
-- Use `scatter_kw(i)` for red, blue, green, orange, purple, then yellow. Reserve red for the proposed method when present. Keep edges opaque and lower the fill opacity for dense clouds.
+- Use `scatter_kw(i)` for red (rose red), blue (mist blue), green, orange, purple, then yellow. Reserve red for the proposed method when present. Keep edges opaque and lower the fill opacity for dense clouds.
 - For a split distribution, show all points in purple, then emphasize each subgroup in red or blue. Draw the other subgroup underneath with `scatter_muted_kw()`.
 - Use `pad_ylim()` to leave room for the legend inside the axes.
 
