@@ -12,6 +12,8 @@ This skill pack is here to help with exactly that. It helps you find papers and 
 | --- | --- |
 | paper-search | Search papers by year and keyword families; verify acceptance, PDF first-page affiliations, current QS top 200 universities, and official code; report qualifying, excluded, and unresolved papers |
 | paper-dissector | Deep-read one paper (insight, motivation, problem, method, why it works), always check it against the official code, and write a note into the project's `docs/papers/` |
+| [observe](plugins/scientific-research/skills/observe/SKILL.md) | Examine each variable in a paper's results, your experiments, or both. Compare gains across conditions, find exceptions and suggest an experiment to test the most promising explanation. |
+| [experiment-decisions](plugins/scientific-research/skills/experiment-decisions/SKILL.md) | Check each experimental branch against the original plan. Record the evidence, whether it supports the hypothesis, and whether to adopt, reject or retest the change. Preserve earlier decisions when new results arrive. |
 | article-advice | Review, rewrite, or draft paper sections from your own material, plus cross-section consistency checks; AI-written text always carries an academic-ethics notice |
 | figure-smith | Make or review paper data figures with matplotlib, from templates for bar charts (method comparisons, ablations), line charts (hyperparameter sensitivity), heatmaps (two-hyperparameter sweeps), and scatter plots (overlapping groups, one distribution split into subgroups). Records each project's drawing conventions in `figures/AGENTS.md` when the first figure is made and follows them for every later figure, so one project keeps one style |
 | table-smith | Make or review LaTeX tables of experimental results. Save the source in `tables/`, compile with Tectonic, crop the PDF with 2 mm margins, and render a PNG at configurable DPI (default 200). Supports Windows and Linux. |
@@ -19,7 +21,23 @@ This skill pack is here to help with exactly that. It helps you find papers and 
 | [presentation](plugins/scientific-research/skills/presentation/SKILL.md) | Create an editable PowerPoint deck or revise the matching existing deck. Save it in the project's `presentation/` folder and update `presentation/AGENTS.md`. Use experimental figures from figure-smith and rendered tables from table-smith. |
 | theory-auditor | Audit a formula derivation step by step and verify it with Lean 4 + Mathlib (PhysLib for physics definitions); first checks whether this machine can run Lean, otherwise labels results as agent checks not verified by Lean |
 | grill-with-docs | Invoke with `/grill-with-docs`. Grills you round by round about a plan in the current repo (every question has a recommended answer), logs each decision to `docs/grill/<slug>/plan.md`, draws the current flow against the planned flow with diagram-design (an Artifact when the host supports it), and ends with an isolated reviewer agent that checks the plan against the code. Adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT) |
+| [tdd](plugins/scientific-research/skills/tdd/SKILL.md) | Agree on the public interface, write one failing test and make the smallest change that passes it. Review behavior and regressions before refactoring. This standalone adaptation includes interface design and review guidance from [mattpocock/skills](https://github.com/mattpocock/skills/tree/5bcbabacf49c8158152a05ce361e0b5b846dd888/skills/engineering/tdd) ([MIT](plugins/scientific-research/skills/tdd/LICENSE)). |
 | retro | Invoke with `/retro`. Reviews a coding session, traces each problem to the decision that caused it and the project rule (AGENTS.md, a SKILL.md, a plan file) behind that decision, classifies the rule (wrong, ambiguous, conflict, unreached, ignored, missing), and proposes environment fixes in the chat, most severe first. Edits nothing until you pick. Adapted from [mattpocock/skills](https://github.com/mattpocock/skills) with ideas from [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT) |
+
+## From an experiment plan to a decision
+
+These skills run within `scientific-research` without installing `mattpocock-skills`. Use `$` in Codex or `/` in Claude Code.
+
+1. `$grill-with-docs` records the question (D1), options (B1, B2), matched control and adoption criteria in `docs/grill/<slug>/plan.md`. Keep the B ID with each run.
+2. After the runs, `$observe` compares each branch with its control. Ask it to save the evidence in `observations.md` beside the plan if you want to resume later.
+3. `$experiment-decisions` reads the plan and observations. You can also give it raw runs directly. It appends [branch decisions](plugins/scientific-research/skills/experiment-decisions/references/records.md) to `decisions.md` beside the plan. A new assessment of B2 becomes B2-v2 and links back to B2-v1. The next planning session checks these decisions before proposing another experiment.
+
+Example after training
+
+```text
+$experiment-decisions Compare docs/grill/encoder-depth/plan.md with runs.csv.
+Apply the agreed criteria and decide for each branch. Record why and what to do next.
+```
 
 ## Usage
 ### Option 1: Install as a plugin (available in all projects)

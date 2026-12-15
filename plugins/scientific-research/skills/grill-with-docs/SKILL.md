@@ -51,6 +51,7 @@ The interview is over when the frontier is empty: every branch visited, nothing 
 
 ### 1. Ground the session
 - Read `GLOSSARY.md` (or `GLOSSARY-MAP.md` and the context it points to), `docs/adr/`, and the code the change touches.
+- For experiments, search `docs/grill/*/decisions.md` for the proposed change and baseline. Read the relevant branches and distinguish the latest decided revision from newer proposals. Cite the evidence in the plan. Before repeating a rejected branch, identify what changed or which uncertainty the repeat resolves.
 - Choose a slug and create `<run>/plan.md` with its header (`Status: grilling`) and empty sections.
 - Pick the one flow the change touches and map its current form from the code. If the change touches more than one flow, ask which one in round 1 and map that.
 - Draw the current form alone (step 4). Round 1 opens with "Is this the current flow?" with the page attached: the user confirms the baseline before anything is measured against it. A greenfield change has no current form; say so instead.
@@ -61,6 +62,7 @@ Run the interview above, round after round.
 ### 3. Write as it settles
 After each round, before asking the next:
 - Each settled decision gets its `### D<n>` entry in `plan.md` now, not at the end.
+- For experimental choices, also record one `B<n>` per option in the [experiment branches table](references/session-files.md#experiment-branches). Agree on the prediction, control and adoption criteria before runs. Ask about missing trade-offs during the interview.
 - A resolved term goes into `GLOSSARY.md` now, in the format in `glossary-format.md`. No implementation detail in the glossary.
 - Offer an ADR only when the decision passes all three tests in `adr-format.md`. Most sessions produce none.
 - A decision that changes the flow changes the planned form on the flow page, marked with its decision id as session-files.md says. Redraw `flow.html` and republish it.
@@ -101,7 +103,7 @@ In chat, give only:
 - the count of added, changed and removed parts on the flow page;
 - the glossary terms and ADRs written (or none);
 - the reviewer's verdict and its strongest risk;
-- the next step: build from `plan.md`, starting with the parts the flow page marks added or changed, test first.
+- the next step: build from `plan.md`, starting with the parts the flow page marks added or changed, test first. For experiments, keep the B IDs with run outputs so `observe` and `experiment-decisions` can trace them to the plan.
 
 ## Do not
 - Do not write code or change anything outside `<run>`, `GLOSSARY.md` and `docs/adr/` during the session. The session produces a plan; building it is a separate step the user starts.

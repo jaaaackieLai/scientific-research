@@ -1,0 +1,4 @@
+interface:
+  display_name: "Observe"
+  short_description: "逐一比較論文與自己的實驗變因，找出值得深究的趨勢與反例"
+  default_prompt: "請用 $observe 逐一檢查實驗變因，找出值得深究的現象，並提出能驗證假設的實驗。"

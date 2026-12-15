@@ -45,6 +45,23 @@ Rules:
 - A fact you found in the code is not a decision. It goes into the question that needed it, not into the log.
 - `Out of scope` gets an entry whenever the user says no to something; the reviewer reads it as deliberate.
 
+### Experiment branches
+
+Only for experiment plans, add this section before `## Out of scope`. A D decision can have several options. Give each option a stable B ID within the plan. Keep repeated runs under the same ID. Record shared conditions once.
+
+```markdown
+## Experiment branches
+
+D1 compares encoder depths on validation split A at equal training budget. Use seeds 1, 2, 3 and batch-1 latency on the same device.
+
+| ID | Decision | Change vs control | Prediction | Adopt if |
+| --- | --- | --- | --- | --- |
+| B1 | D1 | 6 layers vs 4 | Higher validation accuracy | Gain ≥ 1 percentage point for each seed and latency ≤ 12 ms |
+| B2 | D1 | 8 layers vs 4 | Higher validation accuracy | Same as B1 |
+```
+
+Include metric direction, the required evidence and constraints. Mark a purely exploratory comparison explicitly. Never recycle a B ID when an option changes. After execution, `observe` can save `observations.md` and `experiment-decisions` can append `decisions.md` alongside the plan. Neither file is required at planning time.
+
 ## flow.html
 
 The flow the change touches, as the code does it today (current) and as the plan will make it (planned), on one page drawn with the diagram-design skill. It is the page the user aligns on and the file the reviewer reads, so it has to stand on its own. Pick one flow per session: the path a user, a request, or a piece of data takes through the part of the system the change touches.
