@@ -1,4 +1,0 @@
-interface:
-  display_name: "Experiment Decisions"
-  short_description: "對照計畫與實驗結果，逐一記錄各實驗分支的採用決策、證據與改判理由"
-  default_prompt: "請用 $experiment-decisions 對照計畫和實驗結果，逐一記錄各實驗分支的採用決策與理由。"

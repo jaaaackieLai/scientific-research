@@ -103,7 +103,7 @@ In chat, give only:
 - the count of added, changed and removed parts on the flow page;
 - the glossary terms and ADRs written (or none);
 - the reviewer's verdict and its strongest risk;
-- the next step: build from `plan.md`, starting with the parts the flow page marks added or changed, test first. For experiments, keep the B IDs with run outputs so `observe` and `experiment-decisions` can trace them to the plan.
+- the next step: build from `plan.md`, starting with the parts the flow page marks added or changed, test first. For experiments, keep the B IDs with run outputs so `observe` and `verdict` can trace them to the plan.
 
 ## Do not
 - Do not write code or change anything outside `<run>`, `GLOSSARY.md` and `docs/adr/` during the session. The session produces a plan; building it is a separate step the user starts.

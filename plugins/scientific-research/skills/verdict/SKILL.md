@@ -1,9 +1,9 @@
 ---
-name: experiment-decisions
+name: verdict
 description: "Compare experiment results with the original plan, assess each hypothesis and record whether to adopt, reject or retest each experimental branch. Use for post-run decisions (實驗分支是否採用), revisiting a decision with new evidence, or looking up why a direction was dropped. Use observe for exploratory analysis alone."
 ---
 
-# Experiment Decisions
+# Verdict
 
 Answer two questions separately. Did the results support the hypothesis? Should the project adopt the change under its constraints?
 

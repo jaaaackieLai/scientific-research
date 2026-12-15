@@ -60,7 +60,7 @@ D1 compares encoder depths on validation split A at equal training budget. Use s
 | B2 | D1 | 8 layers vs 4 | Higher validation accuracy | Same as B1 |
 ```
 
-Include metric direction, the required evidence and constraints. Mark a purely exploratory comparison explicitly. Never recycle a B ID when an option changes. After execution, `observe` can save `observations.md` and `experiment-decisions` can append `decisions.md` alongside the plan. Neither file is required at planning time.
+Include metric direction, the required evidence and constraints. Mark a purely exploratory comparison explicitly. Never recycle a B ID when an option changes. After execution, `observe` can save `observations.md` and `verdict` can append `decisions.md` alongside the plan. Neither file is required at planning time.
 
 ## flow.html
 

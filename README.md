@@ -13,7 +13,7 @@ This skill pack is here to help with exactly that. It helps you find papers and 
 | paper-search | Search papers by year and keyword families; verify acceptance, PDF first-page affiliations, current QS top 200 universities, and official code; report qualifying, excluded, and unresolved papers |
 | paper-dissector | Deep-read one paper (insight, motivation, problem, method, why it works), always check it against the official code, and write a note into the project's `docs/papers/` |
 | [observe](plugins/scientific-research/skills/observe/SKILL.md) | Examine each variable in a paper's results, your experiments, or both. Compare gains across conditions, find exceptions and suggest an experiment to test the most promising explanation. |
-| [experiment-decisions](plugins/scientific-research/skills/experiment-decisions/SKILL.md) | Check each experimental branch against the original plan. Record the evidence, whether it supports the hypothesis, and whether to adopt, reject or retest the change. Preserve earlier decisions when new results arrive. |
+| [verdict](plugins/scientific-research/skills/verdict/SKILL.md) | Check each experimental branch against the original plan. Record the evidence, whether it supports the hypothesis, and whether to adopt, reject or retest the change. Preserve earlier decisions when new results arrive. |
 | article-advice | Review, rewrite, or draft paper sections from your own material, plus cross-section consistency checks; AI-written text always carries an academic-ethics notice |
 | figure-smith | Make or review paper data figures with matplotlib, from templates for bar charts (method comparisons, ablations), line charts (hyperparameter sensitivity), heatmaps (two-hyperparameter sweeps), and scatter plots (overlapping groups, one distribution split into subgroups). Records each project's drawing conventions in `figures/AGENTS.md` when the first figure is made and follows them for every later figure, so one project keeps one style |
 | table-smith | Make or review LaTeX tables of experimental results. Save the source in `tables/`, compile with Tectonic, crop the PDF with 2 mm margins, and render a PNG at configurable DPI (default 200). Supports Windows and Linux. |
@@ -30,12 +30,12 @@ These skills run within `scientific-research` without installing `mattpocock-ski
 
 1. `$grill-with-docs` records the question (D1), options (B1, B2), matched control and adoption criteria in `docs/grill/<slug>/plan.md`. Keep the B ID with each run.
 2. After the runs, `$observe` compares each branch with its control. Ask it to save the evidence in `observations.md` beside the plan if you want to resume later.
-3. `$experiment-decisions` reads the plan and observations. You can also give it raw runs directly. It appends [branch decisions](plugins/scientific-research/skills/experiment-decisions/references/records.md) to `decisions.md` beside the plan. A new assessment of B2 becomes B2-v2 and links back to B2-v1. The next planning session checks these decisions before proposing another experiment.
+3. `$verdict` reads the plan and observations. You can also give it raw runs directly. It appends [branch decisions](plugins/scientific-research/skills/verdict/references/records.md) to `decisions.md` beside the plan. A new assessment of B2 becomes B2-v2 and links back to B2-v1. The next planning session checks these decisions before proposing another experiment.
 
 Example after training
 
 ```text
-$experiment-decisions Compare docs/grill/encoder-depth/plan.md with runs.csv.
+$verdict Compare docs/grill/encoder-depth/plan.md with runs.csv.
 Apply the agreed criteria and decide for each branch. Record why and what to do next.
 ```
 
