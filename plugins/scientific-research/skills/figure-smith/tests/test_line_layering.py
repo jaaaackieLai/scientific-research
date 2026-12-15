@@ -23,34 +23,41 @@ spec.loader.exec_module(template)
 
 
 class LinePaletteTest(unittest.TestCase):
-    def test_sensitivity_colors_and_twin_axis_labels(self):
+    def test_baseline_lines_share_the_second_bar_shade(self):
+        for hue, family in (("blue", ps.BLUES), ("green", ps.GREENS),
+                            ("yellow", ps.YELLOWS), ("purple", ps.PURPLES)):
+            self.assertEqual(ps.LINE_COLORS[hue], family[1], hue)
+
+    def test_sensitivity_lines_and_twin_axis_labels(self):
         fig = template.draw()
         self.addCleanup(plt.close, fig)
-        self.assertEqual([line.get_color() for line in fig.axes[1].lines],
-                         ["#42779b", "#578563", "#b62b2e"])
-        for ax, color in zip(fig.axes[2:], ["#b56868", "#b62b2e"]):
+        for ax in fig.axes[:2]:
+            curves = [line for line in ax.lines if line.get_label() in template.METHODS]
+            self.assertEqual([line.get_color() for line in curves],
+                             [ps.BLUES[1], ps.GREENS[1], ps.OURS])
+            for line in curves:
+                self.assertEqual(line.get_markersize(), 10)
+                self.assertEqual(line.get_linestyle(), "-")
+                self.assertIn(line.get_alpha(), (None, 1))
+                self.assertGreater(len(line.get_xdata()), 1)
+        for ax, color in zip(fig.axes[2:], [ps.REDS[0], ps.OURS]):
             self.assertEqual(ax.lines[0].get_color(), color)
             self.assertEqual(ax.yaxis.label.get_color(), color)
             self.assertIn(ax.yaxis.label.get_alpha(), (None, 1))
 
 
 class LineLayeringTest(unittest.TestCase):
-    def render(self, fade, crossing, ours_last=False):
+    def render(self, crossing):
         for name in ("METHODS", "COLORS", "MARKERS"):
             self.addCleanup(setattr, template, name, getattr(template, name))
         # Draw ours FIRST: priority must survive a baseline drawn later.
         template.METHODS = ["Ours", "Baseline"]
-        template.COLORS = [ps.OURS, ps.BLUES[-2]]
+        template.COLORS = [ps.OURS, ps.LINE_COLORS["blue"]]
         template.MARKERS = ["o", "s"]
         ys = [[-1, 1], [1, -1]] if crossing else [[0, 1], [0, -1]]
-        if ours_last:
-            template.METHODS.reverse()
-            template.COLORS.reverse()
-            template.MARKERS.reverse()
-            ys.reverse()
         ps.apply_style()
         fig, ax = plt.subplots(figsize=(3, 3), dpi=100)
-        template.curves(ax, [0, 1], ys, fade=fade)
+        template.curves(ax, [0, 1], ys)
         # Bands and reference lines added later also belong behind the methods.
         ax.fill_between([-1, 2], -2, 2, color=ps.GRAY, zorder=1)
         ax.axhline(0, **ps.REFERENCE)
@@ -64,27 +71,16 @@ class LineLayeringTest(unittest.TestCase):
         plt.close(fig)
         return rgb
 
-    def check_ours_visible(self, fade, crossing):
+    def check_ours_visible(self, crossing):
         expected = np.array(to_rgb(ps.OURS)) * 255
-        np.testing.assert_allclose(self.render(fade, crossing), expected, atol=2,
+        np.testing.assert_allclose(self.render(crossing), expected, atol=2,
                                    err_msg="The baseline obscures the proposed method")
 
     def test_regular_crossing(self):
-        self.check_ours_visible(fade=False, crossing=True)
+        self.check_ours_visible(crossing=True)
 
     def test_regular_overlapping_marker(self):
-        self.check_ours_visible(fade=False, crossing=False)
-
-    def test_gradient_crossing(self):
-        # A translucent foreground must match drawing ours last, regardless
-        # of the actual method iteration order.
-        rgb = self.render(fade=True, crossing=True)
-        expected = self.render(fade=True, crossing=True, ours_last=True)
-        np.testing.assert_allclose(rgb, expected, atol=2,
-                                   err_msg="The later baseline gradient hides ours")
-
-    def test_gradient_overlapping_marker(self):
-        self.check_ours_visible(fade=True, crossing=False)
+        self.check_ours_visible(crossing=False)
 
 
 if __name__ == "__main__":

@@ -11,6 +11,10 @@ A figure should make the data understandable at a glance, and look good enough t
 
 ## Font sizes and canvas
 
+Use English for all figure text. Prefer Graphik Regular (Commercial Type), then Helvetica, Arial, and DejaVu Sans. Missing glyphs such as ↑ and ↓ use the next available face.
+
+`pubstyle.apply_style()` checks for an installed Graphik Regular first. Otherwise set `FIGURE_SMITH_GRAPHIK_PATH` to the full path of a licensed local TTF or OTF outside the repo. Matplotlib loads it for the current process only. The PostScript name must be `Graphik-Regular` to distinguish it from the 1992 display face. If no usable file is available, report the fallback named in the warning.
+
 | Figure title | Axis title | Ticks | Legend | Value labels, event annotations |
 |---|---|---|---|---|
 | 36 | 28 | 28 | 24 | 24 |
@@ -19,7 +23,7 @@ Every axes is framed on all four sides (top and right spines stay on). The frame
 
 Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
 
-Regular line width is 3 pt and markers are 10 pt. Gradient lines from `fade_line()` stay at 3 pt with 16 pt markers; reference dashed lines are 3 pt. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
+Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed reference lines are 3 pt wide. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
 ## Colors
 
@@ -29,8 +33,8 @@ Regular line width is 3 pt and markers are 10 pt. Gradient lines from `fade_line
 | Ablation variants | `REDS`, lighter as more components are removed |
 | Related baseline bars | `BLUES`, `GREENS`, `YELLOWS`, or `PURPLES`. Use light shades for smaller models and darker shades for larger ones. |
 | Unrelated baseline bars | `PASTELS` in order |
-| Baseline lines | `LINE_COLORS` keyed by blue, green, yellow, or purple |
-| Two metrics for the proposed method | `OURS_SECONDARY` and `OURS`. Match each axis label to its line. |
+| Baseline lines | `LINE_COLORS` uses the second-darkest bar shade (index 1) for blue, green, yellow and purple. |
+| Two metrics for the proposed method | `OURS` and `OURS_SECONDARY` (`REDS[0]`). Match each axis label to its line. |
 | A group of baseline methods ranked by performance | `ranked(n)`: one hue from dark to light |
 | Bar to emphasize when there is no proposed method | `BLUES[2]`; the rest use `GRAY` |
 | Several conditions, each with its own meaning, and no proposed method (analysis or phenomenon papers) | See "Condition palette" below |
@@ -77,8 +81,7 @@ Regular line width is 3 pt and markers are 10 pt. Gradient lines from `fade_line
   - Event annotations label only the events the claim needs; when dense, specify each label's coordinates individually.
 - Legend: when method names are in the legend, the x axis has no tick labels. The legend does not cover data: put it in a separate subplot (`legend_panel()`), in blank space at the top (`pad_ylim()`), or in a full column on the right.
 - Lines:
-  - Keep the proposed method's line and markers above all other data layers at crossings and overlapping points. Set explicit `zorder`: fills/error bands and reference lines `1`, baseline/ablation lines and markers `2`, proposed-method lines and markers `3`. Use `line_zorder(color)` for method lines; `fade_line()` applies it to both segments and markers. This priority is independent of plotting order; legends and annotations remain readable above the data.
-  - When the x axis has a direction (training steps, data size), you may use `fade_line()`: segments go from light to dark, with enlarged dots.
+  - Keep the proposed method's line and markers on top at crossings and overlapping points. Use `zorder=1` for fills, error bands and reference lines. Use `line_zorder(color)` for method lines and markers (2 for baselines and ablations, 3 for the proposed method).
 - Add ↑ or ↓ after metric names to mark direction.
 - Do not put numbers on the figure that cannot be verified from the input data, and do not arbitrarily average metrics of different natures; differences, cumulative values, and proportions may be derived from the raw columns.
 - Font sizes, line widths, and color mappings are exactly consistent across a row of subplots.

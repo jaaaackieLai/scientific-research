@@ -6,11 +6,14 @@ Changes: condensed and rewritten.
 """
 from pathlib import Path
 import math
+import os
+import warnings
 
 import matplotlib as mpl
 import numpy as np
-from matplotlib.collections import LineCollection
+from matplotlib import font_manager as fm
 from matplotlib.colors import LinearSegmentedColormap, to_hex, to_rgb, to_rgba
+from matplotlib.ft2font import FT2Font
 from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter
 
@@ -25,15 +28,15 @@ GREENS = ["#014e31", "#1f7b42", "#83aa90", "#adccb6", "#d6e7d9"]
 YELLOWS = ["#995313", "#c67d1c", "#f0a928", "#ffc95c", "#ffe091"]
 REDS = ["#ce6561", "#e59a91", "#f4c7bd", "#fff1eb"]
 PURPLES = ["#5d338c", "#8d56b7", "#aa94be", "#c5b5d5", "#e5dbec"]
-# Lines need more contrast against white than large fills.
-LINE_COLORS = {"blue": "#42779b", "green": "#578563", "yellow": "#b08036", "purple": "#8870a3"}
-OURS_SECONDARY = "#b56868"
+# Lines use the second-darkest shade in each bar family. OURS precedes REDS.
+LINE_COLORS = {"blue": BLUES[1], "green": GREENS[1], "yellow": YELLOWS[1], "purple": PURPLES[1]}
+OURS_SECONDARY = REDS[0]
 YELLOW = YELLOWS[-1]  # backward-compatible single-family color
 GRAY = "#CFCECE"
 # Independent baselines: soft shades from the approved families, plus neutral gray.
 PASTELS = [GRAY, YELLOWS[-1], PURPLES[-1], GREENS[-1], BLUES[-1],
            YELLOWS[-2], PURPLES[-2], GREENS[-2], BLUES[-2], YELLOWS[-3]]
-# Width of every data and reference line, plain or faded.
+# Width of every data and reference line.
 LINEWIDTH = 3
 # Horizontal reference line, e.g. "SFT only" or "random policy".
 REFERENCE = {"color": "black", "alpha": 0.3, "linewidth": LINEWIDTH, "linestyle": "--", "zorder": 1}
@@ -57,10 +60,42 @@ SCATTER_EDGE = 1.5  # edge width in pt
 MUTED_GRAY = 0.7  # share of GRAY in a muted group's fill and edge; the rest is its own color
 
 
+def _graphik_candidates():
+    for entry in fm.fontManager.ttflist:
+        if entry.name in ("Graphik", "Graphik Regular"):
+            yield entry.fname, True
+    # A new system installation may not be in Matplotlib's on-disk cache yet.
+    for path in fm.findSystemFonts():
+        if "graphik" in Path(path).stem.lower():
+            yield path, False
+    local = os.environ.get("FIGURE_SMITH_GRAPHIK_PATH")
+    if local:
+        yield str(Path(local).expanduser()), False
+
+
+def _graphik_family():
+    for path, registered in _graphik_candidates():
+        try:
+            face = FT2Font(path)
+            # The 1992 display face shares the family name but has PS name "Graphik".
+            if face.postscript_name != "Graphik-Regular":
+                continue
+            if not registered:
+                fm.fontManager.addfont(path)
+            return face.family_name
+        except (OSError, RuntimeError, ValueError):
+            continue
+
+
 def apply_style():
+    graphik = _graphik_family()
+    fallbacks = ["Helvetica", "Arial", "DejaVu Sans"]
+    available = {font.name for font in fm.fontManager.ttflist}
+    # A generic "sans-serif" entry resolves to just one face for glyph fallback.
+    families = [name for name in [graphik, *fallbacks] if name in available]
     mpl.rcParams.update({
-        "font.family": "sans-serif",
-        "font.sans-serif": ["Helvetica", "Arial", "DejaVu Sans"],
+        "font.family": families,
+        "font.sans-serif": fallbacks,
         "font.size": FONT["tick"],
         "axes.titlesize": FONT["title"],
         "axes.titlepad": 24,
@@ -76,6 +111,11 @@ def apply_style():
         "lines.markersize": 10,
         "pdf.fonttype": 42,  # embed TrueType so PDF text stays selectable text
     })
+    if not graphik:
+        warnings.warn(
+            f"Graphik Regular unavailable. Using {fm.FontProperties().get_name()}. "
+            "Set FIGURE_SMITH_GRAPHIK_PATH to a licensed local font file."
+        )
 
 
 def sci_label(value):
@@ -187,20 +227,6 @@ def scatter_muted_kw(i, alpha=SCATTER_ALPHA, gray=MUTED_GRAY):
 def line_zorder(color):
     """Keep the proposed method (OURS) above baseline and ablation curves."""
     return 3 if to_hex(color).lower() == OURS else 2
-
-
-def fade_line(ax, x, y, color, label=None, alpha=(0.3, 0.9), marker="o"):
-    """Line whose segments fade in from left to right, with solid markers on top."""
-    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
-    points = np.column_stack([x, y]).reshape(-1, 1, 2)
-    segments = np.concatenate([points[:-1], points[1:]], axis=1)
-    rgb = to_rgb(color)
-    zorder = line_zorder(color)
-    colors = [(*rgb, a) for a in np.linspace(*alpha, len(segments))]
-    ax.add_collection(LineCollection(segments, colors=colors, linewidths=LINEWIDTH, capstyle="round", zorder=zorder))
-    ax.plot(x, y, linestyle="none", marker=marker, markersize=16, color=color, zorder=zorder)
-    ax.plot([], [], color=color, linewidth=LINEWIDTH, marker=marker, markersize=16, label=label, zorder=zorder)  # legend entry
-    ax.autoscale_view()
 
 
 def pad_ylim(ax, top=0.0, bottom=0.0):

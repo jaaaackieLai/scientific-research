@@ -2,12 +2,13 @@
 
 Confirm item by item before delivering a figure you made; when reviewing the user's figure or code, also check item by item, and for each problem state the location, the reason, and the fix.
 
-- Highlight the proposed method in red. Use muted baseline fills, darker baseline lines and distinct scatter groups. For condition comparisons, use gray for the control and a consistent hue per condition.
+- Highlight the proposed method in red. Baseline lines use the second-darkest shade of their bar family. Keep data lines opaque with 10 pt markers. Use distinct scatter groups. For condition comparisons, use gray for the control and a consistent hue per condition.
 - At crossings and overlapping points, the proposed method's line and markers remain above baseline/ablation lines, reference lines, and fills/error bands; explicit `zorder` preserves this even when another method is plotted later
 - Gaps are visible: no row of bars at almost the same height
 - The comparison the claim is about sits on one axis of variation, not split across panels
 - Panels follow the order of the explanation; gaps within a group are smaller than gaps between groups
-- Text in the figure keeps only the values the claim needs; other explanations go into suggested caption text
+- All text in the figure is in English, including titles and legends. Keep only the values the claim needs and move other explanations to the caption.
+- Check that metric arrows render. If Graphik Regular was unavailable, report the fallback font.
 - Every number in the figure can be recomputed directly from the user's data; differences, cumulative values, proportions, and lead times are allowed, but no imputed values or arbitrary merging of different metrics
 - Every axis has a name and unit, and metric direction is marked
 - Very small or very large values use scientific notation according to the rules, keeping the coefficient `1 ×` before `10^n`

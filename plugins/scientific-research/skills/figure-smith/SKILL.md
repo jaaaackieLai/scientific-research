@@ -7,6 +7,10 @@ description: Use when the user wants to make, modify, or review matplotlib data 
 
 One figure supports only one claim. First write down the conclusion the reader should draw from it, then choose what to start from.
 
+Write all text in the figure in English, including titles, legends, axis and tick labels, color bar labels, panel labels and annotations.
+
+Call `pubstyle.apply_style()` before creating axes. It prefers Graphik Regular (Commercial Type). If the font is not installed, use `FIGURE_SMITH_GRAPHIK_PATH` for a licensed local file outside the repo. Never download, install, or bundle the font automatically. If Graphik is unavailable, continue plotting and tell the user which fallback was used.
+
 For experimental results in a presentation, produce the figure from the result files and supply the PNG in `figures/` for placement by the `presentation` skill.
 
 ## Follow the project's figures/AGENTS.md
@@ -43,9 +47,9 @@ Every file in `examples/` runs as is, with demo data written at the top of the f
 
 When there is no matching template (e.g. confusion matrices, training curves, class distributions), adapt the closest template following `style.md` and the project's `figures/AGENTS.md`.
 
-Keep each method in one color family. Choose fills, `LINE_COLORS`, or `SCATTER` according to the plot type. See the color rules in `references/style.md`.
+Bars and lines share color families. Use `LINE_COLORS` for baseline lines and `SCATTER` for points. See the color rules in `references/style.md`.
 
-All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked()`, `sci_label()`, `axis_labels()`, `set_sci_axis()`, `patches()`, `legend_panel()`, `label_bars()`, `tight_ylim()`, `line_zorder()`, `fade_line()`, `scatter_kw()`, `scatter_muted_kw()`, `pad_ylim()`, `is_dark()`, `save()`).
+All templates import `scripts/pubstyle.py` (font sizes, color constants, `ranked()`, `sci_label()`, `axis_labels()`, `set_sci_axis()`, `patches()`, `legend_panel()`, `label_bars()`, `tight_ylim()`, `line_zorder()`, `scatter_kw()`, `scatter_muted_kw()`, `pad_ylim()`, `is_dark()`, `save()`).
 
 ## Files to read
 

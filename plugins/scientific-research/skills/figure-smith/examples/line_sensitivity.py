@@ -36,16 +36,12 @@ TWIN = {"x": [0.1, 0.5, 1.0, 2.0], "left": ("Metric 1 ↑", [84.5, 86.1, 86.9, 8
         "right": ("Metric 2 ↑", [49.8, 49.6, 49.5, 48.8])}
 
 
-def curves(ax, xs, ys, fade=False):
+def curves(ax, xs, ys):
     """Evenly spaced x positions for irregular grids (say so in the caption).
-    Geometric grids (1e-5, 1e-4, ...): plot real values with ax.set_xscale("log") instead.
-    fade=True when x has a direction (more data, more steps): segments fade in left to right."""
+    Geometric grids (1e-5, 1e-4, ...): plot real values with ax.set_xscale("log") instead."""
     pos = np.arange(len(xs))
     for y, method, color, marker in zip(ys, METHODS, COLORS, MARKERS):
-        if fade:
-            ps.fade_line(ax, pos, y, color, label=method, marker=marker)
-        else:
-            ax.plot(pos, y, color=color, marker=marker, label=method, zorder=ps.line_zorder(color))
+        ax.plot(pos, y, color=color, marker=marker, label=method, zorder=ps.line_zorder(color))
     ax.set_xticks(pos)
     return pos
 
@@ -55,7 +51,7 @@ def draw():
     fig, axes = plt.subplots(1, 3, figsize=(33, 8))
 
     ax = axes[0]
-    pos = curves(ax, FRACTION["x"], FRACTION["y"], fade=True)
+    pos = curves(ax, FRACTION["x"], FRACTION["y"])
     ax.axhline(REFERENCE[1], label=REFERENCE[0], **ps.REFERENCE)
     ax.hlines(FRACTION["y"][-1][OURS_MARK], pos[0] - 0.1, pos[-1] + 0.1, color=ps.OURS, linestyle=":", zorder=1)
     ax.set_xticklabels([f"{v:.0%}" for v in FRACTION["x"]])
