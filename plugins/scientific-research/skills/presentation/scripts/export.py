@@ -1,9 +1,6 @@
 """Compile a directory of static SVG pages to one editable PowerPoint deck."""
 
 import argparse
-import json
-from native_data import native, READING_PX
-from equations import convert_math
 import math
 import re
 import unicodedata
@@ -19,6 +16,9 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR, MSO_AUTO_SIZE
 from pptx.oxml import parse_xml
 from pptx.oxml.ns import nsdecls, qn
 from pptx.oxml.xmlchemy import OxmlElement
+
+from equations import convert_math
+from native_data import native
 from paths_svg import (
     parse_svg_path,
     parse_svg_points,
@@ -28,14 +28,13 @@ from paths_svg import (
     px_to_emu as emu,
 )
 
-PALETTES = json.loads((Path(__file__).resolve().parents[1] / "assets/palettes.json").read_text(encoding="utf8"))
 SVG = "{http://www.w3.org/2000/svg}"
 STYLE = set(
     "fill stroke stroke-width font-size font-family font-weight text-anchor".split()
 )
 FIELDS = dict(
-    svg="width height viewBox data-pptx-style",
-    g="data-pptx-replace-with data-pptx-bounds",
+    svg="width height viewBox",
+    g="data-pptx-replace-with",
     rect="x y width height rx ry",
     circle="cx cy r",
     ellipse="cx cy rx ry",
@@ -43,7 +42,7 @@ FIELDS = dict(
     path="d",
     polygon="points",
     polyline="points",
-    text="x y data-pptx-width data-pptx-height data-pptx-role",
+    text="x y data-pptx-width data-pptx-height",
     image="x y width height href",
     metadata="type",
     title="",
@@ -122,18 +121,13 @@ def vector(shapes, e):
     return shape
 
 
-def label(shapes, e, style, check_reading_size):
+def label(shapes, e, style):
     text = (e.text or "").strip()
     if not text:
         raise ValueError("Empty text")
-    size = float(style.get("font-size", READING_PX))
-    if e.get("data-pptx-role") not in (None, "metadata"):
-        raise ValueError("Only metadata may be exempt from the reading size check")
-    auxiliary = e.get("id") == "page-number" or e.get("data-pptx-role") == "metadata"
+    size = float(style.get("font-size", 16))
     if not math.isfinite(size) or size <= 0:
         raise ValueError("Expected positive finite font size")
-    if check_reading_size and not auxiliary and size < READING_PX:
-        raise ValueError(f"Reading text needs at least 32 px (24 pt): {text[:80]}")
     x, y = float(e.get("x", 0)), float(e.get("y", 0))
     width = size * (
         1 + sum(1.05 if unicodedata.east_asian_width(c) in "WF" else 0.68 for c in text)
@@ -161,10 +155,11 @@ def label(shapes, e, style, check_reading_size):
     run.text = text
     font = run.font
     font.size = emu(size)
-    font.name = "Calibri"
-    ea = OxmlElement("a:ea")
-    ea.set("typeface", font.name)
-    run._r.get_or_add_rPr().append(ea)
+    if "font-family" in style:
+        font.name = style["font-family"]
+        ea = OxmlElement("a:ea")
+        ea.set("typeface", font.name)
+        run._r.get_or_add_rPr().append(ea)
     font.bold = style.get("font-weight") in ("bold", "600", "700", "800", "900")
     font.color.rgb = rgb(style.get("fill", "#000000"))
     convert_math(p, font.size.pt, str(font.color.rgb))
@@ -189,23 +184,23 @@ def picture(shapes, e, folder):
     return shapes.add_picture(str(path), *map(emu, box))
 
 
-def draw(shapes, e, parent, folder, check_reading_size):
+def draw(shapes, e, parent, folder):
     t = tag(e)
     style = parent | {k: v for k, v in e.attrib.items() if k in STYLE}
     if t in ("title", "desc"):
         return
     if t == "g" and "data-pptx-replace-with" in e.attrib:
-        shape = native(shapes, e, PALETTES[parent["data-pptx-style"]])
+        shape = native(shapes, e)
     elif t == "g":
         shape = shapes.add_group_shape()
         for child in e:
-            draw(shape.shapes, child, style, folder, check_reading_size)
+            draw(shape.shapes, child, style, folder)
         if not len(shape.shapes):
             raise ValueError("Empty group")
     elif t == "image":
         shape = picture(shapes, e, folder)
     elif t == "text":
-        shape = label(shapes, e, style, check_reading_size)
+        shape = label(shapes, e, style)
     elif t in ("svg", "metadata"):
         raise ValueError(f"Misplaced {t}")
     else:
@@ -222,47 +217,13 @@ def draw(shapes, e, parent, folder, check_reading_size):
         shape.name = e.get("id")
 
 
-def paginate(root, width, height, index, total):
-    markers = [e for e in root.iter() if e.get("id") == "page-number"]
-    if len(markers) > 1 or (markers and (markers[0] not in root or tag(markers[0]) != "text")):
-        raise ValueError("Use one root-level text element for page-number")
-    if markers:
-        marker = markers[0]
-    else:
-        scale = min(width / 1280, height / 720)
-        marker = ET.SubElement(root, SVG + "text", {
-            "id": "page-number", "x": str(width - 64 * scale),
-            "y": str(height - 27 * scale), "font-size": str(18 * scale),
-            "text-anchor": "end", "fill": PALETTES[root.attrib["data-pptx-style"]]["muted"],
-        })
-    marker.text = f"{index:02} / {total:02}"
-
-
-def apply_palette(root, target):
-    source = root.get("data-pptx-style", "S01")
-    target = target or source
-    if source not in PALETTES or target not in PALETTES:
-        raise ValueError(f"Unknown slide style {source} or {target}")
-    palette = PALETTES[target]
-    if source != target:
-        colors = {old: palette[key] for key, old in PALETTES[source].items()}
-        for element in root.iter():
-            for attr in ("fill", "stroke"):
-                old = element.get(attr, "").upper()
-                if old in colors:
-                    element.set(attr, colors[old])
-    root.set("data-pptx-style", target)
-    root.attrib.setdefault("fill", palette["ink"])
-    return palette
-
-
-def build(folder, out, *, check_reading_size=True, style=None):
+def build(folder, out):
     pages = sorted(folder.glob("*.svg"))
     if not pages or out.suffix.lower() != ".pptx":
         raise ValueError("Supply an SVG directory and a .pptx destination")
     deck = Presentation()
     canvas = None
-    for index, page in enumerate(pages, 1):
+    for page in pages:
         try:
             root = ET.parse(page).getroot()
             for e in root.iter():
@@ -288,12 +249,9 @@ def build(folder, out, *, check_reading_size=True, style=None):
             canvas = w, h
             deck.slide_width, deck.slide_height = emu(w), emu(h)
             slide = deck.slides.add_slide(deck.slide_layouts[6])
-            palette = apply_palette(root, style)
-            paint(slide.background.fill, palette["paper"])
-            paginate(root, w, h, index, len(pages))
             for child in root:
-                draw(slide.shapes, child, root.attrib, page.parent, check_reading_size)
-            if not any(shape.name != "page-number" for shape in slide.shapes):
+                draw(slide.shapes, child, root.attrib, page.parent)
+            if not len(slide.shapes):
                 raise ValueError("Empty slide")
         except (ValueError, KeyError, TypeError, ET.ParseError) as exc:
             raise ValueError(f"{page}: {exc}") from exc
@@ -311,15 +269,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("out", type=Path)
-    parser.add_argument("--style", choices=sorted(PALETTES), help="Remap palette colors across all slides")
-    size = parser.add_mutually_exclusive_group()
-    size.add_argument("--check-reading-size", action="store_true",
-                      help=argparse.SUPPRESS)  # Backward-compatible spelling of the default.
-    size.add_argument("--allow-small-text", dest="check_reading_size", action="store_false",
-                      help="Legacy previews only: allow reading text below 24 pt")
-    parser.set_defaults(check_reading_size=True)
     args = parser.parse_args()
     try:
-        build(args.folder, args.out, check_reading_size=args.check_reading_size, style=args.style)
+        build(args.folder, args.out)
     except (ValueError, OSError) as exc:
         parser.error(str(exc))
