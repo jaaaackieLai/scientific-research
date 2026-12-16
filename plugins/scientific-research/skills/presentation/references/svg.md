@@ -24,7 +24,7 @@
 - 每行文字使用一個 `text`，`y` 代表基線。可指定 `font-family`、`font-size`、`font-weight="bold"` 和 `text-anchor`（`start`、`middle`、`end`）。工具會估算文字框尺寸，也可用 `data-pptx-width` 和 `data-pptx-height` 指定。
 - 圖形支援 `rect`、`circle`、`ellipse`、`line`、`polygon`、`polyline` 和 `path`。用 `fill`、`stroke` 和 `stroke-width` 指定填色和線條。色碼使用 `#RRGGBB`，無填色使用 `fill="none"`。
 - 外部圖片使用 `<image href="figures/result.png" x="40" y="80" width="600" height="400"/>`。PNG 或 JPEG 須位於 SVG 目錄或子目錄。工具會保持比例並置中。圖說另用 `text`。
-- 匯出實驗結果圖表時，將 `table-smith` 或 `figure-smith` 的最新 PNG 複製到 SVG 目錄下的 `tables/` 或 `figures/`，用相對路徑置入。實驗結果表也使用 `image`，不使用下方的原生表格語法。
+- 匯出實驗結果圖表時，先按[實驗結果圖表規則](../SKILL.md#實驗結果圖表)核對實驗與版本。將對應的 PNG 複製到 SVG 目錄下的 `tables/` 或 `figures/`，用相對路徑置入。實驗結果表也使用 `image`，不使用下方的原生表格語法。
 - 工具不支援 CSS、`transform`、`tspan`、漸層、濾鏡或遠端圖片。
 
 ## 原生表格與原生方程式
