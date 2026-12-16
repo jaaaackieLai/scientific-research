@@ -26,7 +26,7 @@ GROUPS = ["Group 1", "Group 2"]
 rng = np.random.default_rng(0)
 POINTS = [rng.normal((-0.5, -0.2), 0.55, size=(120, 2)), rng.normal((0.5, 0.3), 0.55, size=(120, 2))]
 XLABEL, YLABEL = "Dimension 1", "Dimension 2"
-PURPLE, GROUP_COLORS = 4, (0, 1)  # SCATTER indices: whole purple; groups red and blue
+PURPLE, GROUP_COLORS = 3, (0, 1)  # SCATTER indices: whole purple; groups red and blue
 
 
 def draw():
@@ -34,7 +34,6 @@ def draw():
     fig, axes = plt.subplots(1, 3, figsize=(30, 8), sharex=True, sharey=True)
 
     axes[0].scatter(*np.vstack(POINTS).T, label=WHOLE, zorder=2, **ps.scatter_kw(PURPLE))
-    axes[0].set_title("All")
 
     for k, ax in enumerate(axes[1:]):
         for j, (name, pts) in enumerate(zip(GROUPS, POINTS)):
@@ -42,14 +41,16 @@ def draw():
                 ax.scatter(*pts.T, label=name, zorder=2, **ps.scatter_kw(GROUP_COLORS[j]))
             else:  # context group underneath, blended toward gray
                 ax.scatter(*pts.T, label=name, zorder=1, **ps.scatter_muted_kw(GROUP_COLORS[j]))
-        ax.set_title(GROUPS[k])
 
     for ax in axes:
         ax.set_xlabel(XLABEL)
     axes[0].set_ylabel(YLABEL)
     ps.pad_ylim(axes[0], top=0.25)  # shared y: pads every panel; legends sit in this band
     for ax in axes:
-        ax.legend(loc="upper center", ncols=len(GROUPS), handletextpad=0.2, columnspacing=1.0)
+        ax.legend(
+            loc="upper right", ncols=1, handlelength=1, handletextpad=0.4, labelspacing=0.3,
+            frameon=True, fancybox=False, framealpha=1, facecolor="white", edgecolor="0.25",
+        )
     return fig, axes
 
 

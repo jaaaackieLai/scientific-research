@@ -42,21 +42,17 @@ LINEWIDTH = 3
 REFERENCE = {"color": "black", "alpha": 0.3, "linewidth": LINEWIDTH, "linestyle": "--", "zorder": 1}
 # Uncertainty band around a mean curve (+-1 std).
 BAND_ALPHA = 0.2
-# Scatter markers only, kept apart from the line palettes above: (fill, edge) pairs in the
-# order red, blue, green, orange, purple, yellow, so 2 groups get red and blue and 3 add green.
-# Red is rose red and blue is mist blue.
-# The fill is translucent so overlapping groups stay visible; the edge stays opaque.
+# One hue per scatter group, independent of the line palettes.
+# Each pair holds the fill and its opaque edge (78% of each RGB channel, rounded).
 SCATTER = [
-    ("#d58b9d", "#94445d"),  # rose red
-    ("#91a8c4", "#3d5878"),  # mist blue
-    ("#81c598", "#297348"),
-    ("#f0a45b", "#9c580d"),
-    ("#b99dd8", "#744f90"),
-    ("#f0c851", "#886800"),
+    ("#f55147", "#bf3f37"),  # vermilion
+    ("#254e70", "#1d3d57"),  # ink blue
+    ("#4ea881", "#3d8365"),  # jade green
+    ("#b99dd8", "#907aa8"),  # purple
 ]
-SCATTER_ALPHA = 0.85
+SCATTER_ALPHA = 0.9
 SCATTER_SIZE = 120  # marker area in pt^2
-SCATTER_EDGE = 1.5  # edge width in pt
+SCATTER_EDGE = 0.8  # edge width in pt
 MUTED_GRAY = 0.7  # share of GRAY in a muted group's fill and edge; the rest is its own color
 
 

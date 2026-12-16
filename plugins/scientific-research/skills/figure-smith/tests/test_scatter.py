@@ -18,14 +18,12 @@ from matplotlib.colors import to_hex, to_rgb
 
 import pubstyle as ps
 
-# Two groups use red and blue; a third adds green.
+# Default order for up to four groups.
 EXPECTED = [
-    ("#d58b9d", "#94445d"),  # rose red
-    ("#91a8c4", "#3d5878"),  # mist blue
-    ("#81c598", "#297348"),  # green
-    ("#f0a45b", "#9c580d"),  # orange
-    ("#b99dd8", "#744f90"),  # purple
-    ("#f0c851", "#886800"),  # yellow
+    ("#f55147", "#bf3f37"),  # vermilion
+    ("#254e70", "#1d3d57"),  # ink blue
+    ("#4ea881", "#3d8365"),  # jade green
+    ("#b99dd8", "#907aa8"),  # purple
 ]
 
 
@@ -52,9 +50,10 @@ class ScatterKwTest(unittest.TestCase):
         face, edge = points.get_facecolors()[0], points.get_edgecolors()[0]
         fill, outline = ps.SCATTER[2]
         self.assertEqual(to_hex(face[:3]), fill)
-        self.assertAlmostEqual(face[3], ps.SCATTER_ALPHA)
+        self.assertAlmostEqual(face[3], 0.9)
         self.assertEqual(to_hex(edge[:3]), outline)
         self.assertAlmostEqual(edge[3], 1.0)
+        self.assertAlmostEqual(points.get_linewidths()[0], 0.8)
 
     def test_alpha_can_be_overridden(self):
         points = self.ax.scatter([0], [0], **ps.scatter_kw(0, alpha=1.0))
@@ -76,7 +75,8 @@ class ScatterMutedTest(unittest.TestCase):
         for got, color in ((points.get_facecolors()[0], fill), (points.get_edgecolors()[0], edge)):
             want = (1 - w) * np.array(to_rgb(color)) + w * np.array(to_rgb(ps.GRAY))
             np.testing.assert_allclose(got[:3], want, atol=1e-6)
-        self.assertAlmostEqual(points.get_facecolors()[0][3], ps.SCATTER_ALPHA)
+        self.assertAlmostEqual(points.get_facecolors()[0][3], 0.9)
+        self.assertAlmostEqual(points.get_linewidths()[0], 0.8)
 
 
 class ScatterSplitExampleTest(unittest.TestCase):
@@ -87,7 +87,7 @@ class ScatterSplitExampleTest(unittest.TestCase):
         try:
             self.assertEqual(len(axes), 3)
             whole, = axes[0].collections
-            self.assertEqual(to_hex(whole.get_facecolors()[0][:3]), ps.SCATTER[4][0])  # purple
+            self.assertEqual(to_hex(whole.get_facecolors()[0][:3]), EXPECTED[3][0])  # purple
             for k, ax in enumerate(axes[1:]):
                 top = max(ax.collections, key=lambda c: c.get_zorder())
                 self.assertEqual(to_hex(top.get_facecolors()[0][:3]), ps.SCATTER[k][0])  # red, then blue

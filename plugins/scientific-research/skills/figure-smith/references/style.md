@@ -23,7 +23,7 @@ Every axes is framed on all four sides (top and right spines stay on). The frame
 
 Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
 
-Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed reference lines are 3 pt wide. Scatter markers are 120 pt² in area with a 1.5 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
+Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed reference lines are 3 pt wide. Scatter markers default to 120 pt² in area with a 0.8 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
 ## Colors
 
@@ -52,8 +52,11 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 
 ### Scatter plots
 
-- Use `scatter_kw(i)` for red (rose red), blue (mist blue), green, orange, purple, then yellow. Reserve red for the proposed method when present. Keep edges opaque and lower the fill opacity for dense clouds.
-- For a split distribution, show all points in purple, then emphasize each subgroup in red or blue. Draw the other subgroup underneath with `scatter_muted_kw()`.
+- Give each group a distinct hue. The four `scatter_kw(i)` colors are vermilion, ink blue, jade green and purple, in that order. Reserve vermilion for the proposed method when present.
+- Use `alpha=0.9` for fills by default. Keep the thin edge opaque and in a darker shade of the same hue.
+- If dense points obscure the distribution, reduce marker area (`s`) first. Lower fill opacity only if the points are still hard to distinguish.
+- For overlapping groups and split distributions, put each panel's legend in the upper right with one entry per row. Use an opaque white background and a dark gray rectangular border to separate the legend markers from the data.
+- For a split distribution, omit panel titles. Show all points in purple, then emphasize each subgroup in red or blue. Draw the other subgroup underneath with `scatter_muted_kw()`.
 - Use `pad_ylim()` to leave room for the legend inside the axes.
 
 ### Heatmaps

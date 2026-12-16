@@ -17,6 +17,6 @@ Confirm item by item before delivering a figure you made; when reviewing the use
 - What error bars and error bands represent (standard deviation, 95% confidence interval, number of runs) is explained at least in the legend area or the suggested caption
 - Colors, method roles, and layout follow the project's `figures/AGENTS.md`, so the figure matches the others in the same paper; the figure and any new decision are recorded there
 - Heatmaps: every cell shows its value in the higher-contrast text color; neighboring values are distinguishable by shade; the best cell is bold and framed with a dark outer border and a white inner border inside its own area, without reaching into the white gap
-- Scatter plots: markers use the `SCATTER` palette, not the line colors; fills are translucent and edges opaque, so overlapping groups stay visible; the legend sits inside the axes without covering points
+- Scatter plots use a distinct `SCATTER` hue per group. For dense points, reduce marker area before lowering fill opacity (default 0.9). Keep the 0.8 pt edges opaque and in the same hue. Keep the legend inside the axes without covering points.
 - After plotting, actually open the output PNG and look at it once
 - Places where you decided on your own (method families, tick choices, etc.) are listed when delivering
