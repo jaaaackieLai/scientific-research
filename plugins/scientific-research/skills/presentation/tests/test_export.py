@@ -16,14 +16,14 @@ class Export(unittest.TestCase):
         self.folder = Path(tmp.name)
         self.out = self.folder / "deck.pptx"
 
-    def run_export(self, *pages, ok=True, flags=()):
+    def run_export(self, *pages, ok=True):
         for i, body in enumerate(pages):
             (self.folder / f"{i}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">{body}</svg>',
                 encoding="utf8",
             )
         result = subprocess.run(
-            [sys.executable, ROOT / "scripts/export.py", self.folder, self.out, *flags],
+            [sys.executable, ROOT / "scripts/export.py", self.folder, self.out],
             capture_output=True,
         )
         if ok:
@@ -32,21 +32,19 @@ class Export(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertFalse(self.out.exists())
 
-    def test_calibri_overrides_template_fonts(self):
-        deck = self.run_export('<g><text font-family="Arial">Title</text></g>'
-                               '<g data-pptx-replace-with="table"><metadata type="application/json">'
-                               '{"x":20,"y":40,"width":500,"height":200,"columns":["Term"],'
-                               '"rows":[["Attention"]]}</metadata></g>')
-        shapes = deck.slides[0].shapes
-        self.assertEqual(shapes[0].shapes[0].text_frame.paragraphs[0].runs[0].font.name, "Calibri")
-        self.assertEqual(shapes[1].table.cell(1, 0).text_frame.paragraphs[0].font.name, "Calibri")
+    def test_text_keeps_svg_formatting(self):
+        slide = self.run_export(
+            '<g font-family="Arial" font-size="18" fill="#123456">'
+            '<text x="30" y="50">標題</text></g>'
+        ).slides[0]
+        run = slide.shapes[0].shapes[0].text_frame.paragraphs[0].runs[0]
+        self.assertEqual((run.font.name, run.font.size.pt, str(run.font.color.rgb)),
+                         ("Arial", 13.5, "123456"))
 
-    def test_page_numbers_include_cover_and_update_total(self):
-        deck = self.run_export('<text>Cover</text>',
-                               '<text>Results</text><text id="page-number" x="800" y="680">old</text>')
-        for i, slide in enumerate(deck.slides, 1):
-            numbers = [s.text for s in slide.shapes if s.name == "page-number"]
-            self.assertEqual(numbers, [f"{i:02} / 02"])
+    def test_only_authored_objects_appear_on_each_slide(self):
+        deck = self.run_export('<text>封面</text>', '<text id="page-number">附錄 A</text>')
+        self.assertEqual([[s.text for s in slide.shapes] for slide in deck.slides],
+                         [["封面"], ["附錄 A"]])
 
     def test_native_equation_in_group(self):
         deck = self.run_export(
@@ -92,57 +90,19 @@ class Export(unittest.TestCase):
         self.assertEqual((shape.left, shape.width, shape.height),
                          tuple(n * 9525 for n in (300, 400, 120)))
 
-    def test_size_is_strict_by_default_and_legacy_is_explicit(self):
-        small = '<g font-size="31"><text>Required</text></g>'
-        self.run_export(small, ok=False)
-        self.run_export(small, flags=("--allow-small-text",))
-
-    def test_python_api_checks_size_without_a_flag(self):
-        sys.path.insert(0, str(ROOT / "scripts"))
-        try:
-            from export import build
-            (self.folder / "page.svg").write_text(
-                '<svg viewBox="0 0 1280 720"><text font-size="31">Body</text></svg>',
-                encoding="utf8")
-            with self.assertRaisesRegex(ValueError, "24 pt"):
-                build(self.folder, self.out)
-            self.assertFalse(self.out.exists())
-        finally:
-            sys.path.pop(0)
-
-    def test_reading_size(self):
-        flags = ("--check-reading-size",)
-        self.run_export('<g font-size="31"><text>Required</text></g>', flags=flags, ok=False)
-        deck = self.run_export(
-            '<text>Body</text><text font-size="17" data-pptx-role="metadata">Source</text>'
+    def test_defaults_do_not_override_powerpoint_theme(self):
+        slide = self.run_export(
+            '<text x="12" y="40">Title</text>'
             '<g data-pptx-replace-with="table"><metadata type="application/json">'
             '{"x":20,"y":80,"width":600,"height":180,"columns":["Term"],'
-            '"rows":[["Attention"]]}</metadata></g>', flags=flags)
-        shapes = deck.slides[0].shapes
-        self.assertEqual(shapes[0].text_frame.paragraphs[0].runs[0].font.size.pt, 24)
-        self.assertEqual(shapes[1].text_frame.paragraphs[0].runs[0].font.size.pt, 12.75)
-        self.assertEqual(shapes[2].table.cell(1, 0).text_frame.paragraphs[0].font.size.pt, 24)
-
-    def test_theme_applies_to_native_tables_equations_and_page_numbers(self):
-        body = (r'<g data-pptx-replace-with="table"><metadata type="application/json">'
-                r'{"x":64,"y":160,"width":900,"height":220,"columns":["Term","Value"],'
-                r'"rows":[["Width","\\(d_k\\)"]]}</metadata></g>')
-        for index, style in enumerate(("S01", "S05")):
-            (self.folder / f"{index}.svg").write_text(
-                f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" '
-                f'data-pptx-style="{style}">{body}</svg>', encoding="utf8")
-        light, dark = self.run_export().slides
-        def colors(slide):
-            table = slide.shapes[0].table
-            head = table.cell(0, 0)
-            cell = table.cell(1, 1)
-            self.assertIsNotNone(cell._tc.find(".//{*}oMath"))
-            self.assertEqual(cell.text_frame.paragraphs[0].font.size.pt, 24)
-            return (str(head.fill.fore_color.rgb),
-                    str(cell.text_frame.paragraphs[0].font.color.rgb),
-                    str(slide.shapes[1].text_frame.paragraphs[0].runs[0].font.color.rgb))
-        self.assertEqual(colors(light), ("EDF0F2", "15202B", "485664"))
-        self.assertEqual(colors(dark), ("183854", "F4FAFF", "C2D8EA"))
+            '"rows":[["Attention"]]}</metadata></g>'
+        ).slides[0]
+        self.assertTrue(slide.follow_master_background)
+        self.assertIsNone(slide.shapes[0].text_frame.paragraphs[0].runs[0].font.name)
+        cell = slide.shapes[1].table.cell(0, 0)
+        self.assertIsNone(cell.fill.type)
+        self.assertIsNone(cell.text_frame.paragraphs[0].font.name)
+        self.assertIsNone(cell.text_frame.paragraphs[0].font.size)
 
     def test_column_proportions_and_validation(self):
         body = ('<g data-pptx-replace-with="table"><metadata type="application/json">'
@@ -152,21 +112,6 @@ class Export(unittest.TestCase):
             self.run_export(body.replace("[1,3]", bad), ok=False)
         table = self.run_export(body).slides[0].shapes[0].table
         self.assertEqual([c.width for c in table.columns], [200*9525, 600*9525])
-
-    def test_nested_page_number_cannot_bypass_size_check(self):
-        self.run_export('<g><text id="page-number" font-size="18">Body</text></g>', ok=False)
-
-    def test_style_switch_maps_layout_colors_and_native_table(self):
-        slide = self.run_export(
-            '<rect width="100" height="100" fill="#FFFFFF"/>'
-            '<g fill="#15202B"><text>Input</text></g>'
-            '<g data-pptx-replace-with="table"><metadata type="application/json">'
-            '{"x":64,"y":180,"width":900,"height":240,"columns":["Key"],"rows":[["Query"]]}'
-            '</metadata></g>', flags=("--style", "S05")).slides[0]
-        self.assertEqual(str(slide.shapes[0].fill.fore_color.rgb), "0B2137")
-        run = slide.shapes[1].shapes[0].text_frame.paragraphs[0].runs[0]
-        self.assertEqual(str(run.font.color.rgb), "F4FAFF")
-        self.assertEqual(str(slide.shapes[2].table.cell(0, 0).fill.fore_color.rgb), "183854")
 
     def test_picture(self):
         from PIL import Image
@@ -234,13 +179,9 @@ class Export(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual(original, self.out.read_bytes())
 
-    def test_invalid_data(self):
-        self.run_export(
-            '<g data-pptx-replace-with="chart"><metadata type="application/json">'
-            '{"x":0,"y":0,"width":600,"height":400,"type":"line","categories":["A"],'
-            '"series":[{"name":"X","values":[1,2]}]}</metadata></g>',
-            ok=False,
-        )
+    def test_invalid_font_size(self):
+        for size in ("0", "-1", "nan", "inf"):
+            self.run_export(f'<text font-size="{size}">Body</text>', ok=False)
 
     def test_closed_path_resets_curve_origin(self):
         deck = self.run_export('<path d="M0 0 L90 90 Z Q30 30 60 0"/>')

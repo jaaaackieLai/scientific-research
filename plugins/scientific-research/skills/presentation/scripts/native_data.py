@@ -1,12 +1,9 @@
 """Editable PowerPoint tables."""
 import json
 import math
-from pptx.dml.color import RGBColor
-from pptx.oxml.xmlchemy import OxmlElement
+
 from paths_svg import px_to_emu
 from equations import convert_math
-
-READING_PX = 32
 
 
 def number(x):
@@ -15,14 +12,13 @@ def number(x):
     return x
 
 
-def add_table(shapes, box, d, palette):
+def add_table(shapes, box, d):
     rows = [d["columns"], *d["rows"]]
     n = len(rows[0])
     if not n or any(not isinstance(row, list) or len(row) != n for row in rows):
         raise ValueError("Use a rectangular table")
     frame = shapes.add_table(len(rows), n, *box)
     table = frame.table
-    table.first_row = True
     if "widths" in d:
         widths = d["widths"]
         if not isinstance(widths, list) or len(widths) != n or any(number(w) <= 0 for w in widths):
@@ -40,25 +36,12 @@ def add_table(shapes, box, d, palette):
                 raise ValueError("Use plain cell values")
             cell = table.cell(i, j)
             cell.text = "" if value is None else str(value)
-            cell.fill.solid()
-            color = palette["header" if not i else "paper"]
-            cell.fill.fore_color.rgb = RGBColor.from_string(color[1:])
-            # Keep Office's default grid and theme colors out of the slide palette.
-            props = cell._tc.get_or_add_tcPr()
-            for side in reversed("LRTB"):
-                edge = OxmlElement("a:ln" + side)
-                edge.append(OxmlElement("a:noFill"))
-                props.insert(0, edge)
             for p in cell.text_frame.paragraphs:
-                p.font.name = "Calibri"
-                p.font.size = px_to_emu(READING_PX)
-                p.font.bold = not i
-                p.font.color.rgb = RGBColor.from_string(palette["ink"][1:])
-                convert_math(p, p.font.size.pt, str(p.font.color.rgb))
+                convert_math(p)
     return frame
 
 
-def native(shapes, e, palette):
+def native(shapes, e):
     kind = e.get("data-pptx-replace-with")
     markers = [c for c in e if c.tag.rsplit("}", 1)[-1] == "metadata"]
     if len(markers) != 1 or markers[0].get("type") != "application/json":
@@ -73,4 +56,4 @@ def native(shapes, e, palette):
     box = [px_to_emu(number(d[k])) for k in keys]
     if min(box[2:]) <= 0:
         raise ValueError("Expected positive frame size")
-    return add_table(shapes, box, d, palette)
+    return add_table(shapes, box, d)

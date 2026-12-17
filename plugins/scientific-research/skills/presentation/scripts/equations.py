@@ -26,9 +26,12 @@ def node(tag, *children, val=None):
 class Formula:
     def __init__(self, source, size, color):
         self.tokens = list(reversed(TOKENS.findall(source)))
-        self.props = ET.Element(qn("a:rPr"), lang="en-US", sz=str(round(size * 100)))
-        fill = ET.SubElement(self.props, qn("a:solidFill"))
-        ET.SubElement(fill, qn("a:srgbClr"), val=color)
+        self.props = ET.Element(qn("a:rPr"))
+        if size is not None:
+            self.props.set("sz", str(round(size * 100)))
+        if color is not None:
+            fill = ET.SubElement(self.props, qn("a:solidFill"))
+            ET.SubElement(fill, qn("a:srgbClr"), val=color)
         ET.SubElement(self.props, qn("a:latin"), typeface="Cambria Math")
 
     def peek(self):
@@ -157,7 +160,7 @@ class Formula:
         return wrapper
 
 
-def convert_math(paragraph, size, color):
+def convert_math(paragraph, size=None, color=None):
     """Replace marked spans in ordinary runs, retaining surrounding prose styles."""
     for run in list(paragraph.runs):
         parts = re.split(r"(\\[()])", run.text)

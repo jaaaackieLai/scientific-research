@@ -1,18 +1,20 @@
-# 專案術語表
+# 簡報術語
 
 | 名稱 | 定義 |
 |---|---|
-| ppt-master | 原始參考專案。保留原檔 |
-| presentation | 本專案的精簡版 PPT skill |
-| 視覺風格 | 整份簡報共用的字型、色彩和圖形規則。以 S 編號識別 |
-| 通用版面 | 單頁的內容配置。L01 至 L20 提供構圖參考，可自行組合 |
-| 色盤 | 一組有固定用途的色碼，包含背景、文字、輔助文字、強調色與表頭底色 |
-| SVG | 每頁的中間檔。記錄文字、圖形、圖片位置和原生表格 |
-| 可編輯圖形 | PowerPoint 圖形或群組。使用者可以調整形狀與位置 |
-| 原生方程式 | PowerPoint 可編輯的 Office Math Markup Language（OMML）方程式。數學字型使用 Cambria Math |
-| 原生表格 | PowerPoint 表格。使用者可以逐格修改內容 |
+| presentation | 製作與修改可編輯 PPTX 的技能 |
 | PPTX | PowerPoint 簡報檔案格式 |
-| 示意圖 | 解釋概念、機制或關係的可編輯圖形 |
-| 實驗結果圖表 | 依實測資料生成的圖表。由其他技能製作 |
-| 外部圖表 | 使用者或其他技能提供的成圖。presentation 負責排版、圖說與來源 |
-| 核心訊息 | 希望聽眾記住的主要結論 |
+| Paper Cover | 論文簡報的 PowerPoint 封面版面，包含題名、關鍵字及 Supervisor、Presenter、Member、Date 四個欄位 |
+| Paper Outline | 論文簡報的 PowerPoint 大綱版面，包含 Outline 標題與單層圓點清單 |
+| Paper With References | 有引用的內頁版面。頁底用細橫線分隔正文與引用 |
+| Paper Without References | 無引用的內頁版面。頁底沒有引用欄和細橫線 |
+| 實驗結果表 | 由 table-smith 製作的實驗數據表。簡報使用與 LaTeX 原始檔同版的 PNG |
+| 實驗結果圖 | 由 figure-smith 製作的實驗數據圖。簡報使用該技能輸出的 PNG |
+| 論文筆記 | paper-dissector 整理的方法、實驗證據、推論與程式碼核對結果 |
+| 方法流程圖 | 說明資料轉換與模組關係的示意圖。presentation 規劃與審查，diagram-design 繪製 |
+| 符號表 | 同頁說明公式符號的原生表格。Symbol 欄放符號，Meaning 欄放說明 |
+| SVG | 匯出工具用來建立單頁投影片的來源檔 |
+| 原生物件 | 使用者可在 PowerPoint 直接編輯的文字、圖形、表格或方程式 |
+| 原生表格 | 使用者可逐格編輯的 PowerPoint 表格 |
+| 原生方程式 | PowerPoint 以 Office Math Markup Language（OMML）儲存的方程式 |
+| 外部圖片 | 嵌入 PPTX 的 PNG 或 JPEG，使用者可移動、縮放或替換整張圖片 |
