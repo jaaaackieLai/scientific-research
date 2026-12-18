@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="366" height="384" viewBox="-4 -4 122 128" role="img" aria-labelledby="fan-in-title fan-in-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="fan-in-title">多輸入神經元</title>
+<desc id="fan-in-source">Adapted from dair.ai, ML Visuals, slide 37. Geometry redrawn with a muted palette.</desc>
+<g id="connections">
+<path d="M14 14.0 L100 60.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M14 60.0 L100 60.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M14 106.0 L100 60.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+</g>
+<g id="nodes">
+<circle cx="14" cy="14" r="14" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="14" cy="60" r="14" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="14" cy="106" r="14" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="100" cy="60" r="14" fill="#C7E2DB" stroke="#385364" stroke-width="1.65"/>
+</g>
+</svg>

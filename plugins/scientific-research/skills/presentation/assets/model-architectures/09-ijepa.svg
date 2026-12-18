@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1260 1230" width="1260" height="1230" role="img" aria-labelledby="ijepa-title ijepa-desc"
+     fill="#3F5667" font-family="Verdana, Arial, sans-serif" font-size="33" text-anchor="middle">
+  <title id="ijepa-title">I-JEPA</title>
+  <desc id="ijepa-desc">Redrawn from Assran et al., Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (2023), Figure 3, page 3. https://arxiv.org/pdf/2301.08243#page=3. The context encoder processes only six visible patches. One predictor is shown at three different target positions. Its predictions are matched to target representations extracted from the full image. The sample photograph is represented by a vector illustration.</desc>
+  <defs>
+    <clipPath id="visible-context"><rect x="104" width="104" height="156"/></clipPath>
+    <g id="example-image">
+      <rect width="208" height="208" fill="#93AB92"/>
+      <path d="M0 23Q55 37 105 24T208 35V131H0Z" fill="#7F9A82"/>
+      <path d="M0 140Q50 102 96 122T208 109V208H0Z" fill="#627F6A"/>
+      <path d="M0 152Q33 141 74 169T208 163V208H0Z" fill="#506B58"/>
+      <path d="M15 30l-2-7m7 8 4-10m159 31 2-8m3 9 6-8m-7 82-1-10m4 9 5-8m-18 71 3-11m3 10 6-5M41 185l-2-8m8 8 4-8" fill="none" stroke="#AEC0A1" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="95" cy="181" rx="80" ry="15" fill="#3B5346"/>
+      <path d="M42 110C13 104 3 65 27 47C20 68 42 61 47 80L61 95Z" fill="#E9E9DD"/>
+      <path d="M44 121L50 163Q34 176 49 180H65L72 129M98 133L100 172Q101 180 122 175V131Z" fill="#BCBCB3"/>
+      <path d="M33 132C10 101 38 55 80 57L119 63C160 75 167 102 153 134L150 176Q162 189 147 191H131L118 139Q87 151 70 136L60 167Q66 186 38 183L28 181Z" fill="#F6F4EB"/>
+      <path d="M54 122Q80 125 91 103Q94 131 136 135L138 190L130 190L118 139Q87 151 70 136L61 160Z" fill="#D8D8CF"/>
+      <path d="M115 112Q121 135 153 134" fill="none" stroke="#AA635E" stroke-width="9"/>
+      <path d="M114 66L118 17Q120 8 130 18L152 53M90 74L55 46Q47 39 53 32Q84 32 109 47Z" fill="#F3F2E8"/>
+      <path d="M122 41L124 22L143 49M71 49L60 39L97 50Z" fill="#D6A696"/>
+      <path d="M80 67Q80 49 109 38L107 44L130 35L128 41Q155 36 165 64L172 95Q184 114 167 123C156 136 127 130 110 117L102 116L100 109L82 103L87 99L72 90L78 87L72 70Z" fill="#FBF9F1"/>
+      <path d="M90 85Q99 105 126 99Q121 108 135 116Q123 124 112 116L103 113L90 100Z" fill="#DEDDD3"/>
+      <path d="M160 111Q164 129 155 131T146 111Z" fill="#CC8882"/>
+      <path d="M171 106Q154 121 140 111" stroke="#4C4C49" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="126" cy="84" rx="6" ry="7" fill="#3E403E"/>
+      <ellipse cx="163" cy="80" rx="5" ry="6" fill="#3E403E"/>
+      <circle cx="128" cy="82" r="2" fill="#FFF"/>
+      <circle cx="165" cy="78" r="1.6" fill="#FFF"/>
+      <path d="M159 97Q161 92 170 93Q180 93 174 100Q167 109 159 97Z" fill="#353D3A"/>
+      <path d="M52 0V208M104 0V208M156 0V208M0 52H208M0 104H208M0 156H208" stroke="white" stroke-width="2"/>
+    </g>
+  </defs>
+  <g id="context-input">
+    <text x="128" y="255">context</text>
+    <g transform="translate(24,284)">
+      <rect width="208" height="208" fill="white" stroke="#BBC4C9" stroke-width="2"/>
+      <use xlink:href="#example-image" clip-path="url(#visible-context)"/>
+    </g>
+  </g>
+  <g id="target-input">
+    <text x="128" y="870">target</text>
+    <use xlink:href="#example-image" x="24" y="902"/>
+    <g stroke-width="11" fill="none">
+      <rect x="29.5" y="907.5" width="93" height="93" stroke="#548BC0"/>
+      <rect x="81.5" y="959.5" width="93" height="93" stroke="#C15357"/>
+      <rect x="29.5" y="1063.5" width="93" height="41" stroke="#E1BC49"/>
+    </g>
+  </g>
+  <g id="context-encoder">
+    <text x="317" y="132">context</text>
+    <text x="317" y="168">encoder</text>
+    <rect x="264" y="186" width="107" height="403" rx="7" fill="#DDE3E9"/>
+    <text x="317" y="394" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">f<tspan dy="10" font-size="29">θ</tspan></text>
+  </g>
+  <g id="target-encoder">
+    <text x="317" y="750">target</text>
+    <text x="317" y="787">encoder</text>
+    <rect x="264" y="805" width="107" height="402" rx="7" fill="#DDE3E9"/>
+    <text x="317" y="1012" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">f<tspan dy="10" font-size="29">θ</tspan></text>
+    <path d="M319 998H333" stroke="#3F5667" stroke-width="2"/>
+  </g>
+  <g id="context-representation">
+    <rect x="400" y="307" width="80" height="120" fill="#CAD2DB"/>
+    <path d="M440 307V427M400 347H480M400 387H480" stroke="white" stroke-width="2"/>
+    <path d="M495 387.5H625M615 376Q617 383 626 387.5Q617 392 615 399" fill="none" stroke="#425969" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="target-representation">
+    <rect x="402" y="928" width="156" height="156" fill="#CAD2DB" stroke="#748292" stroke-width="1.5"/>
+    <path d="M441 928V1084M480 928V1084M519 928V1084M402 967H558M402 1006H558M402 1045H558" stroke="white" stroke-width="2"/>
+    <g stroke-width="8" fill="none">
+      <rect x="406" y="932" width="70" height="70" stroke="#548BC0"/>
+      <rect x="445" y="971" width="70" height="70" stroke="#C15357"/>
+      <rect x="406" y="1049" width="70" height="31" stroke="#E1BC49"/>
+    </g>
+  </g>
+  <text x="854" y="64">predictor</text>
+  <g id="predictor-blue">
+    <rect x="710" y="105" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="145" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="185" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="105" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="145" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="185" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="630" y="105" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="630" y="145" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="670" y="105" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="670" y="145" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="819" y="91" width="71" height="188" rx="7" fill="#DDE3E9"/>
+    <text x="854" y="189" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">g<tspan dy="9" font-size="29">ϕ</tspan></text>
+    <rect x="920" y="145" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="920" y="185" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="960" y="145" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+    <rect x="960" y="185" width="40" height="40" fill="#548BC0" stroke="white" stroke-width="1.7"/>
+  </g>
+  <g id="predictor-red">
+    <rect x="710" y="307.5" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="307.5" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="347.5" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="387.5" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="670" y="347.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="670" y="387.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="347.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="387.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="819" y="293.5" width="71" height="188" rx="7" fill="#DDE3E9"/>
+    <text x="854" y="391.5" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">g<tspan dy="9" font-size="29">ϕ</tspan></text>
+    <rect x="910" y="347.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="910" y="387.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="950" y="347.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+    <rect x="950" y="387.5" width="40" height="40" fill="#C15357" stroke="white" stroke-width="1.7"/>
+  </g>
+  <g id="predictor-yellow">
+    <rect x="710" y="510" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="550" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="710" y="590" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="510" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="550" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="750" y="590" width="40" height="40" fill="#CAD2DB" stroke="white" stroke-width="1.7"/>
+    <rect x="630" y="630" width="40" height="40" fill="#E1BC49" stroke="white" stroke-width="1.7"/>
+    <rect x="670" y="630" width="40" height="40" fill="#E1BC49" stroke="white" stroke-width="1.7"/>
+    <rect x="819" y="496" width="71" height="188" rx="7" fill="#DDE3E9"/>
+    <text x="854" y="594" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">g<tspan dy="9" font-size="29">ϕ</tspan></text>
+    <rect x="910" y="570" width="40" height="40" fill="#E1BC49" stroke="white" stroke-width="1.7"/>
+    <rect x="950" y="570" width="40" height="40" fill="#E1BC49" stroke="white" stroke-width="1.7"/>
+  </g>
+  <g id="target-matching" stroke="#425969" stroke-width="5.5" fill="none">
+    <path id="blue-route" d="M1014 185H1080V949H507" stroke-dasharray="14 14.35" stroke-dashoffset="-2"/>
+    <path d="M1070 387.5H1090" stroke="white" stroke-width="15"/>
+    <path id="red-route" d="M995 387.5H1128V1006H548" stroke-dasharray="14 14.14" stroke-dashoffset="-13.7"/>
+    <path d="M1070 590H1090M1118 590H1138" stroke="white" stroke-width="15"/>
+    <path id="yellow-route" d="M995 590H1176V1062H507" stroke-dasharray="14 13.77" stroke-dashoffset="-7.4"/>
+    <g stroke="none" fill="#425969">
+      <path d="M481 949L510 937V961Z"/>
+      <path d="M522 1006L551 994V1018Z"/>
+      <path d="M481 1062L510 1050V1074Z"/>
+    </g>
+  </g>
+  <text x="1217" y="1072" font-family="Cambria, Times New Roman, serif" font-size="42" font-style="italic">L<tspan dy="9" font-size="30" font-style="normal">2</tspan></text>
+</svg>

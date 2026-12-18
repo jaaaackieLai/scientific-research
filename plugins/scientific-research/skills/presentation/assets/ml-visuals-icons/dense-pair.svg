@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="354" viewBox="-4 -4 118 118" role="img" aria-labelledby="dense-pair-title dense-pair-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="dense-pair-title">全連接層</title>
+<desc id="dense-pair-source">Adapted from dair.ai, ML Visuals, slide 42. Geometry redrawn with a muted palette.</desc>
+<g id="connections">
+<path d="M13 13.0 L97 13.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 55.0 L97 13.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 97.0 L97 13.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 13.0 L97 55.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 55.0 L97 55.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 97.0 L97 55.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 13.0 L97 97.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 55.0 L97 97.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M13 97.0 L97 97.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+</g>
+<g id="nodes">
+<circle cx="13" cy="13" r="13" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="13" cy="55" r="13" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="13" cy="97" r="13" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="97" cy="13" r="13" fill="#C7E2DB" stroke="#385364" stroke-width="1.65"/>
+<circle cx="97" cy="55" r="13" fill="#C7E2DB" stroke="#385364" stroke-width="1.65"/>
+<circle cx="97" cy="97" r="13" fill="#C7E2DB" stroke="#385364" stroke-width="1.65"/>
+</g>
+</svg>

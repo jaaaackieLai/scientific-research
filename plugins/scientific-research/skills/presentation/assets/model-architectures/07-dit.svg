@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="808" viewBox="0 0 1900 808" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Diffusion Transformer (DiT)</title>
+  <desc id="desc">Redrawn from Peebles and Xie, Scalable Diffusion Models with Transformers, ICCV 2023, Figure 3, page 3. https://arxiv.org/pdf/2212.09748#page=3. Read from bottom to top. The latent DiT architecture is followed by its adaptive layer normalization with zero initialization, cross-attention, and in-context conditioning block variants.</desc>
+  <g id="latent-diffusion-transformer">
+    <path d="M 181 675 V 489 M 343 715 V 489 M 255 463 V 276 M 173 266 V 224 M 336 266 V 224" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 173 212 l -6 12 h 12 Z" fill="#2b4050"/>
+    <path d="M 336 212 l -6 12 h 12 Z" fill="#2b4050"/>
+    <rect x="99" y="88" width="148" height="122" rx="12" fill="#d6dce6" stroke="none" stroke-width="3.3"/>
+    <text x="173" y="160" font-size="32" fill="#243846">Noise</text>
+    <text x="173" y="199" font-size="20" fill="#243846">32 × 32 × 4</text>
+    <rect x="262" y="88" width="148" height="122" rx="12" fill="#d6dce6" stroke="none" stroke-width="3.3"/>
+    <text x="336" y="164" font-size="46" fill="#243846" font-family="Cambria, Times New Roman, serif">Σ</text>
+    <text x="336" y="199" font-size="20" fill="#243846">32 × 32 × 4</text>
+    <rect x="99" y="229" width="312" height="66" rx="7" fill="#c9e2d2" stroke="none" stroke-width="3.3"/>
+    <text x="255" y="272.757" font-size="31" fill="#243846">Linear and Reshape</text>
+    <rect x="101" y="306" width="308" height="66" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="255" y="350.104" font-size="32" fill="#243846">Layer Norm</text>
+    <rect x="101" y="388" width="308" height="108" rx="10" fill="#f3f5f7" stroke="#2b4050" stroke-width="3.3"/>
+    <text x="255" y="453" font-size="32" fill="#243846">DiT Block</text>
+    <text x="55" y="452" font-size="37" fill="#243846">N ×</text>
+    <rect x="99" y="512" width="164" height="66" rx="7" fill="#d6dce6" stroke="none" stroke-width="3.3"/>
+    <text x="181" y="556.104" font-size="32" fill="#243846">Patchify</text>
+    <rect x="278" y="512" width="130" height="66" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="343" y="555.757" font-size="31" fill="#243846">Embed</text>
+    <rect x="107" y="599" width="148" height="123" rx="12" fill="#d6dce6" stroke="none" stroke-width="3.3"/>
+    <text x="181" y="651" font-size="31" fill="#243846">Noised</text>
+    <text x="181" y="687" font-size="31" fill="#243846">Latent</text>
+    <text x="181" y="715" font-size="20" fill="#243846">32 × 32 × 4</text>
+    <rect x="278" y="624" width="130" height="44" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="343" y="653.287" font-size="21" fill="#243846">Timestep <tspan font-family="Cambria, Times New Roman, serif" font-style="italic">t</tspan></text>
+    <rect x="278" y="678" width="130" height="44" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="343" y="707.287" font-size="21" fill="#243846">Label <tspan font-family="Cambria, Times New Roman, serif" font-style="italic">y</tspan></text>
+    <text x="255" y="781" font-size="27" fill="#243846">Latent Diffusion Transformer</text>
+  </g>
+  <g id="block-detail">
+    <path d="M 411 387 L 540 55 M 411 497 L 540 707" fill="none" stroke="#2b4050" stroke-width="3.6" stroke-dasharray="18 11"/>
+  </g>
+  <g id="adaln-zero-block">
+    <rect x="540" y="24" width="418" height="716" rx="36" fill="#f3f5f7" stroke="#2b4050" stroke-width="3.3"/>
+    <path d="M 675 695 V 46" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 675 34 l -6 12 h 12 Z" fill="#2b4050"/>
+    <text x="749" y="781" font-size="26" fill="#243846">DiT Block with adaLN-Zero</text>
+  </g>
+  <g id="adaln-zero-residuals">
+    <path d="M 675 673 H 561 V 393 H 643" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 655 393 l -12 -6 v 12 Z" fill="#2b4050"/>
+    <circle cx="675" cy="393" r="18" fill="white" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 667 393 h 16 M 675 385 v 16" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 675 358 H 561 V 77 H 643" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 655 77 l -12 -6 v 12 Z" fill="#2b4050"/>
+    <circle cx="675" cy="77" r="18" fill="white" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 667 77 h 16 M 675 69 v 16" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+  </g>
+  <g id="adaln-zero-conditioning">
+    <path d="M 845 702 V 126" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 845 592 H 767" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 755 592 l 12 -6 v 12 Z" fill="#2b4050"/>
+    <text x="800" y="582" font-size="27" fill="#243846" font-family="Cambria, Times New Roman, serif"><tspan font-style="italic">γ</tspan><tspan dy="5" font-size="18">1</tspan><tspan dy="-5">, </tspan><tspan font-style="italic">β</tspan><tspan dy="5" font-size="18">1</tspan></text>
+    <path d="M 845 452 H 767" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 755 452 l 12 -6 v 12 Z" fill="#2b4050"/>
+    <text x="800" y="442" font-size="27" fill="#243846" font-family="Cambria, Times New Roman, serif"><tspan font-style="italic">α</tspan><tspan dy="5" font-size="18">1</tspan></text>
+    <path d="M 845 267 H 767" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 755 267 l 12 -6 v 12 Z" fill="#2b4050"/>
+    <text x="800" y="257" font-size="27" fill="#243846" font-family="Cambria, Times New Roman, serif"><tspan font-style="italic">γ</tspan><tspan dy="5" font-size="18">2</tspan><tspan dy="-5">, </tspan><tspan font-style="italic">β</tspan><tspan dy="5" font-size="18">2</tspan></text>
+    <path d="M 845 126 H 767" fill="none" stroke="#2b4050" stroke-width="3.6"/>
+    <path d="M 755 126 l 12 -6 v 12 Z" fill="#2b4050"/>
+    <text x="800" y="116" font-size="27" fill="#243846" font-family="Cambria, Times New Roman, serif"><tspan font-style="italic">α</tspan><tspan dy="5" font-size="18">2</tspan></text>
+    <rect x="781" y="613" width="128" height="56" rx="10" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="845" y="648.287" font-size="21" fill="#243846">MLP</text>
+    <rect x="596" y="687" width="158" height="44" rx="7" fill="#d6dce6" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="716.287" font-size="21" fill="#243846">Input Tokens</text>
+    <rect x="766" y="687" width="158" height="44" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="845" y="716.287" font-size="21" fill="#243846">Conditioning</text>
+  </g>
+  <g id="adaln-zero-operations">
+    <rect x="596" y="622" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="648.787" font-size="21" fill="#243846">Layer Norm</text>
+    <rect x="596" y="573" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="599.787" font-size="21" fill="#243846">Scale, Shift</text>
+    <rect x="596" y="482" width="158" height="81" rx="14" fill="#f0d3ad" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="517.607" font-size="21" fill="#243846">Multi-Head</text>
+    <text x="675" y="541.967" font-size="21" fill="#243846">Self-Attention</text>
+    <rect x="596" y="433" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="459.787" font-size="21" fill="#243846">Scale</text>
+    <rect x="596" y="300" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="326.787" font-size="21" fill="#243846">Layer Norm</text>
+    <rect x="596" y="248" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="274.787" font-size="21" fill="#243846">Scale, Shift</text>
+    <rect x="596" y="156" width="158" height="81" rx="14" fill="#c9e2d2" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="191.607" font-size="21" fill="#243846">Pointwise</text>
+    <text x="675" y="215.967" font-size="21" fill="#243846">Feedforward</text>
+    <rect x="596" y="106" width="158" height="39" rx="7" fill="#caddf0" stroke="none" stroke-width="3.3"/>
+    <text x="675" y="132.787" font-size="21" fill="#243846">Scale</text>
+  </g>
+  <g id="cross-attention-block">
+    <rect x="988" y="24" width="418" height="716" rx="36" fill="#f8f9fa" stroke="#647782" stroke-width="3.3"/>
+    <path d="M 1123 695 V 46" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1123 34 l -6 12 h 12 Z" fill="#647782"/>
+    <text x="1197" y="781" font-size="26" fill="#516572">DiT Block with Cross-Attention</text>
+  </g>
+  <g id="cross-attention-residuals">
+    <path d="M 1123 674 H 1009 V 505 H 1091" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1103 505 l -12 -6 v 12 Z" fill="#647782"/>
+    <circle cx="1123" cy="505" r="18" fill="white" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1115 505 h 16 M 1123 497 v 16" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1123 475 H 1009 V 309 H 1091" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1103 309 l -12 -6 v 12 Z" fill="#647782"/>
+    <circle cx="1123" cy="309" r="18" fill="white" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1115 309 h 16 M 1123 301 v 16" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1123 268 H 1009 V 90 H 1091" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1103 90 l -12 -6 v 12 Z" fill="#647782"/>
+    <circle cx="1123" cy="90" r="18" fill="white" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1115 90 h 16 M 1123 82 v 16" fill="none" stroke="#647782" stroke-width="3.6"/>
+  </g>
+  <g id="cross-attention-conditioning">
+    <path d="M 1293 702 V 376 H 1215" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1203 376 l 12 -6 v 12 Z" fill="#647782"/>
+    <rect x="1044" y="687" width="158" height="44" rx="7" fill="#e6eaf0" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="716.287" font-size="21" fill="#516572">Input Tokens</text>
+    <rect x="1214" y="687" width="158" height="44" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1293" y="716.287" font-size="21" fill="#516572">Conditioning</text>
+  </g>
+  <g id="cross-attention-operations">
+    <rect x="1044" y="215" width="158" height="39" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="241.787" font-size="21" fill="#516572">Layer Norm</text>
+    <rect x="1044" y="128" width="158" height="81" rx="14" fill="#dceee3" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="163.607" font-size="21" fill="#516572">Pointwise</text>
+    <text x="1123" y="187.967" font-size="21" fill="#516572">Feedforward</text>
+    <rect x="1044" y="622" width="158" height="39" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="648.787" font-size="21" fill="#516572">Layer Norm</text>
+    <rect x="1044" y="536" width="158" height="81" rx="14" fill="#f6e5cd" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="571.607" font-size="21" fill="#516572">Multi-Head</text>
+    <text x="1123" y="595.967" font-size="21" fill="#516572">Self-Attention</text>
+    <rect x="1044" y="422" width="158" height="39" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="448.787" font-size="21" fill="#516572">Layer Norm</text>
+    <rect x="1044" y="336" width="158" height="81" rx="14" fill="#f1d8d6" stroke="none" stroke-width="3.3"/>
+    <text x="1123" y="371.84" font-size="20" fill="#516572">Multi-Head</text>
+    <text x="1123" y="395.04" font-size="20" fill="#516572">Cross-Attention</text>
+  </g>
+  <g id="in-context-block">
+    <rect x="1436" y="24" width="418" height="716" rx="36" fill="#f8f9fa" stroke="#647782" stroke-width="3.3"/>
+    <path d="M 1571 695 V 46" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1571 34 l -6 12 h 12 Z" fill="#647782"/>
+    <text x="1645" y="781" font-size="26" fill="#516572">DiT Block with In-Context Conditioning</text>
+  </g>
+  <g id="in-context-residuals">
+    <path d="M 1571 534 H 1457 V 320 H 1539" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1551 320 l -12 -6 v 12 Z" fill="#647782"/>
+    <circle cx="1571" cy="320" r="18" fill="white" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1563 320 h 16 M 1571 312 v 16" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1571 268 H 1457 V 90 H 1539" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1551 90 l -12 -6 v 12 Z" fill="#647782"/>
+    <circle cx="1571" cy="90" r="18" fill="white" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1563 90 h 16 M 1571 82 v 16" fill="none" stroke="#647782" stroke-width="3.6"/>
+  </g>
+  <g id="in-context-conditioning">
+    <path d="M 1741 702 V 610 H 1663" fill="none" stroke="#647782" stroke-width="3.6"/>
+    <path d="M 1651 610 l 12 -6 v 12 Z" fill="#647782"/>
+    <rect x="1492" y="687" width="158" height="44" rx="7" fill="#e6eaf0" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="716.287" font-size="21" fill="#516572">Input Tokens</text>
+    <rect x="1662" y="687" width="158" height="44" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1741" y="716.287" font-size="21" fill="#516572">Conditioning</text>
+  </g>
+  <g id="in-context-operations">
+    <rect x="1492" y="215" width="158" height="39" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="241.787" font-size="21" fill="#516572">Layer Norm</text>
+    <rect x="1492" y="128" width="158" height="81" rx="14" fill="#dceee3" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="163.607" font-size="21" fill="#516572">Pointwise</text>
+    <text x="1571" y="187.967" font-size="21" fill="#516572">Feedforward</text>
+    <rect x="1492" y="563" width="158" height="94" rx="14" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="592.927" font-size="21" fill="#516572">Concatenate</text>
+    <text x="1571" y="617.287" font-size="21" fill="#516572">on Sequence</text>
+    <text x="1571" y="641.647" font-size="21" fill="#516572">Dimension</text>
+    <rect x="1492" y="468" width="158" height="39" rx="7" fill="#dfebf5" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="494.787" font-size="21" fill="#516572">Layer Norm</text>
+    <rect x="1492" y="381" width="158" height="81" rx="14" fill="#f6e5cd" stroke="none" stroke-width="3.3"/>
+    <text x="1571" y="416.607" font-size="21" fill="#516572">Multi-Head</text>
+    <text x="1571" y="440.967" font-size="21" fill="#516572">Self-Attention</text>
+  </g>
+</svg>

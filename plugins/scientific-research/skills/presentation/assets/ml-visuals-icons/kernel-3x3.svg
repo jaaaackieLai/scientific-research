@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="312" viewBox="-4 -4 104 104" role="img" aria-labelledby="kernel-3x3-title kernel-3x3-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="kernel-3x3-title">3 × 3 卷積核</title>
+<desc id="kernel-3x3-source">Adapted from dair.ai, ML Visuals, slide 29. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="96" height="96" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.9"/>
+<path d="M32 0 v96 M64 0 v96 M0 32 h96 M0 64 h96" stroke="#385364" stroke-width="1.9" fill="none"/>
+</svg>

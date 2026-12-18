@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="180" viewBox="-4 -4 230 60" role="img" aria-labelledby="tokenize-title tokenize-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="tokenize-title">分詞</title>
+<desc id="tokenize-source">Adapted from dair.ai, ML Visuals, slide 12. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="222" height="52" rx="26" fill="#E0EFEB" stroke="#385364" stroke-width="1.9"/>
+<text x="111" y="33.48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#284354">Tokenize</text>
+</svg>

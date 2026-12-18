@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1524" height="150" viewBox="-4 -4 508 50" role="img" aria-labelledby="dataset-split-title dataset-split-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="dataset-split-title">資料集切分</title>
+<desc id="dataset-split-source">Adapted from dair.ai, ML Visuals, slide 44. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="315.025" height="42" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.8"/>
+<text x="157.513" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">Train</text>
+<rect x="315.025" y="0" width="115.186" height="42" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.8"/>
+<text x="372.619" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">Valid</text>
+<rect x="430.212" y="0" width="69.788" height="42" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<text x="465.106" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">Test</text>
+</svg>

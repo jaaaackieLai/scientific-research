@@ -20,6 +20,8 @@
 
 ## 文字、圖形和外部圖片
 
+[模型架構範本與小圖示](diagram-assets.md)是獨立 SVG。將所需元件複製到工作副本，依原始 `viewBox` 的起點和比例換算座標。展開 `use`、`transform` 與 `tspan`，將虛線或裁切效果改畫成可見線段與圖形。把元件放進具有唯一 `id` 的 `g`，保留可編輯文字。不要在頁面中嵌套 `svg` 或用 `image` 連到 SVG。
+
 - 匯出工具依書寫順序堆疊物件。用 `g` 群組物件，用 `id` 設定選取窗格中的名稱。
 - 每行文字使用一個 `text`，`y` 代表基線。可指定 `font-family`、`font-size`、`font-weight="bold"` 和 `text-anchor`（`start`、`middle`、`end`）。工具會估算文字框尺寸，也可用 `data-pptx-width` 和 `data-pptx-height` 指定。
 - 圖形支援 `rect`、`circle`、`ellipse`、`line`、`polygon`、`polyline` 和 `path`。用 `fill`、`stroke` 和 `stroke-width` 指定填色和線條。色碼使用 `#RRGGBB`，無填色使用 `fill="none"`。

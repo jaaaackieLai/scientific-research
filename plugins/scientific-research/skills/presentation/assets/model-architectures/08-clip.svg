@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="108 130 1112 418" width="2224" height="836" role="img" aria-labelledby="clip-title clip-desc"
+     font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" fill="#172C3A" stroke-linejoin="round">
+  <title id="clip-title">CLIP</title>
+  <desc id="clip-desc">Redrawn from Figure 1, page 2, in Radford et al., Learning Transferable Visual Models From Natural Language Supervision (2021), https://arxiv.org/pdf/2103.00020#page=2. The paired captions and images form the diagonal of a batch similarity matrix. The same text encoder embeds prompts for the class names. A new image is matched to the most similar prompt. The data photographs are represented by vector drawings.</desc>
+  <g id="contrastive-pre-training">
+    <text x="126" y="164" text-anchor="start" font-size="16" font-weight="600">(1) Contrastive pre-training</text>
+  <g id="text-batch">
+    <rect x="147" y="232" width="90" height="50" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <rect x="142" y="227" width="90" height="50" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <rect x="137" y="222" width="90" height="50" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <rect x="132" y="217" width="90" height="50" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <text x="177" y="239" font-family="Consolas, Courier New, monospace" font-size="13.2">Pepper the</text>
+    <text x="177" y="254" font-family="Consolas, Courier New, monospace" font-size="13.2">aussie pup</text>
+    <path d="M237 250H267" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M273 250l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M274 190l80 20v80l-80 20Z" fill="#E4DEED" stroke="#8B76A3" stroke-width="1.3"/>
+    <text x="314" y="247">Text</text>
+    <text x="314" y="262">Encoder</text>
+    <path d="M354 250H634" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M474 250V274" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M474 280l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M514 250V274" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M514 280l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M554 250V274" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M554 280l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M634 250V274" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M634 280l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <text x="594" y="266.2" font-size="13">…</text>
+    <rect x="454" y="280" width="200" height="40" fill="#E4DEED" stroke="#8B76A3" stroke-width="1"/>
+    <text x="474" y="303.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <path d="M494 280v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="514" y="303.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <path d="M534 280v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="554" y="303.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <path d="M574 280v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="594" y="303" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <path d="M614 280v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="634" y="303.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+  </g>
+  <g id="image-batch">
+    <g transform="translate(146 392)">
+    <rect x="15" y="15" width="60" height="60" fill="#C9BBA5" stroke="#304656" stroke-width="0.85"/>
+    <rect x="10" y="10" width="60" height="60" fill="#ADC0CA" stroke="#304656" stroke-width="0.85"/>
+    <rect x="5" y="5" width="60" height="60" fill="#B9CDAC" stroke="#304656" stroke-width="0.85"/>
+    <rect x="0" y="0" width="60" height="60" fill="#C1D8D1" stroke="#304656" stroke-width="0"/>
+    <path d="M0 7L7 10 14 7 23 21 42 13 54 17 60 9V60H0Z" fill="#9DBA94"/>
+    <path d="M0 35Q20 31 36 40T60 36V60H0Z" fill="#7E9C71"/>
+    <path d="M8 60Q11 35 23 33H40Q51 38 53 60Z" fill="#344151"/>
+    <path d="M19 33L29 41 42 30 37 53 31 60H25Z" fill="#F9F6E9"/>
+    <path d="M12 22C13 2 45 2 48 22L46 31C45 50 15 48 13 30Z" fill="#303C49"/>
+    <path d="M20 10Q11 8 5 22L9 32Q15 28 20 10M40 10Q51 8 56 23L51 31Q46 30 40 10" fill="#212F3C"/>
+    <path d="M28 7L31 7 33 24Q42 30 39 36Q29 48 20 36Q18 28 28 25Z" fill="#FBF7E9"/>
+    <path d="M17 22Q21 16 25 20L22 22ZM35 20Q39 16 43 22L37 22Z" fill="#CA9262"/>
+    <circle cx="21" cy="25" r="2.5" fill="#16202B"/>
+    <circle cx="20.3" cy="24.3" r="0.75" fill="white"/>
+    <circle cx="39" cy="25" r="2.5" fill="#16202B"/>
+    <circle cx="38.3" cy="24.3" r="0.75" fill="white"/>
+    <path d="M25 37Q30 40 35 37L34 43Q29 49 26 43Z" fill="#D89B98"/>
+    <path d="M30 34V36Q27 40 23 37M30 36Q33 40 37 37" fill="none" stroke="#30404C" stroke-width="1"/>
+    <path d="M25 31Q30 28 35 31Q35 34 30 36Q25 35 25 31Z" fill="#1E2B36"/>
+    <rect x="0" y="0" width="60" height="60" fill="none" stroke="#304656" stroke-width="0.9"/>
+    </g>
+    <path d="M221 430H267" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M273 430l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M274 370l80 20v80l-80 20Z" fill="#DBE9DE" stroke="#66937C" stroke-width="1.3"/>
+    <text x="314" y="427">Image</text>
+    <text x="314" y="442">Encoder</text>
+    <path d="M354 430H379M379 350V510" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M379 350H397" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M403 350l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M379 390H397" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M403 390l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M379 430H397" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M403 430l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M379 510H397" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M403 510l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <text x="389" y="473">⋮</text>
+    <rect x="404" y="330" width="40" height="200" fill="#DBE9DE" stroke="#66937C" stroke-width="1"/>
+    <text x="424" y="353.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <path d="M404 370h40" fill="none" stroke="#66937C" stroke-width="1"/>
+    <text x="424" y="393.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <path d="M404 410h40" fill="none" stroke="#66937C" stroke-width="1"/>
+    <text x="424" y="433.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <path d="M404 450h40" fill="none" stroke="#66937C" stroke-width="1"/>
+    <text x="424" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋮</text>
+    <path d="M404 490h40" fill="none" stroke="#66937C" stroke-width="1"/>
+    <text x="424" y="513.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">N</tspan></text>
+  </g>
+  <g id="pairwise-similarities">
+    <rect x="454" y="330" width="200" height="200" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M494 330v200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M454 370h200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M534 330v200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M454 410h200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M574 330v200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M454 450h200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M614 330v200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M454 490h200" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <rect x="454" y="330" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="474" y="353.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <text x="514" y="353.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <text x="554" y="353.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <text x="594" y="353" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <text x="634" y="353.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+    <text x="474" y="393.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">2</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <rect x="494" y="370" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="514" y="393.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">2</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <text x="554" y="393.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">2</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <text x="594" y="393" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <text x="634" y="393.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">2</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+    <text x="474" y="433.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">3</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <text x="514" y="433.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">3</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <rect x="534" y="410" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="554" y="433.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">3</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <text x="594" y="433" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <text x="634" y="433.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">3</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+    <text x="474" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋮</text>
+    <text x="514" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋮</text>
+    <text x="554" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋮</text>
+    <rect x="574" y="450" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="594" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋱</text>
+    <text x="634" y="473" font-family="Cambria Math, DejaVu Sans, sans-serif">⋮</text>
+    <text x="474" y="513.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">N</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <text x="514" y="513.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">N</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <text x="554" y="513.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">N</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <text x="594" y="513" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <rect x="614" y="490" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="634" y="513.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">N</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+  </g>
+  </g>
+  <g id="class-prompts">
+    <text x="675" y="164" text-anchor="start" font-size="16" font-weight="600">(2) Create dataset classifier from label text</text>
+    <rect x="683" y="180" width="50" height="30" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <text x="708" y="199" font-family="Consolas, Courier New, monospace" font-size="13.2" fill="#A04766">plane</text>
+    <path d="M733 195H758" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <rect x="683" y="210" width="50" height="30" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <text x="708" y="229" font-family="Consolas, Courier New, monospace" font-size="13.2" fill="#A04766">car</text>
+    <path d="M733 225H758" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <rect x="683" y="240" width="50" height="30" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <text x="708" y="259" font-family="Consolas, Courier New, monospace" font-size="13.2" fill="#A04766">dog</text>
+    <path d="M733 255H758" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <rect x="683" y="300" width="50" height="30" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <text x="708" y="319" font-family="Consolas, Courier New, monospace" font-size="13.2" fill="#A04766">bird</text>
+    <path d="M733 315H758" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M758 195V315" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <text x="708" y="288">⋮</text>
+    <text x="746" y="288">⋮</text>
+    <path d="M758 255H776" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M782 255l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <rect x="783" y="235" width="100" height="40" fill="#fff" stroke="#304656" stroke-width="1.1"/>
+    <text x="833" y="251" font-family="Consolas, Courier New, monospace" font-size="13.2">A photo of</text>
+    <text x="833" y="266" font-family="Consolas, Courier New, monospace" font-size="13.2">a <tspan fill="#A04766">(object)</tspan>.</text>
+    <path d="M883 255H906" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M912 255l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M913 195l80 20v80l-80 20Z" fill="#E4DEED" stroke="#8B76A3" stroke-width="1.3"/>
+    <text x="953" y="252">Text</text>
+    <text x="953" y="267">Encoder</text>
+    <path d="M993 255H1183" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1023 255V363" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1023 369l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M1063 255V363" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1063 369l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M1103 255V363" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1103 369l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <path d="M1183 255V363" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1183 369l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <text x="1143" y="285" font-size="13">…</text>
+    <rect x="1003" y="369" width="200" height="40" fill="#E4DEED" stroke="#8B76A3" stroke-width="1"/>
+    <text x="1023" y="392.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <path d="M1043 369v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="1063" y="392.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <path d="M1083 369v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="1103" y="392.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <path d="M1123 369v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="1143" y="392" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <path d="M1163 369v40" fill="none" stroke="#8B76A3" stroke-width="1"/>
+    <text x="1183" y="392.4" font-family="Times New Roman, Times, serif" font-size="14.4">T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+  </g>
+  <g id="zero-shot-prediction">
+    <text x="675" y="364" text-anchor="start" font-size="16" font-weight="600">(3) Use for zero-shot prediction</text>
+    <g transform="translate(752 410)">
+    <rect x="0" y="0" width="60" height="60" fill="#B8CED6" stroke="#304656" stroke-width="0"/>
+    <path d="M0 24L10 18 19 23 40 17 60 22V60H0Z" fill="#85A998"/>
+    <path d="M0 42Q22 31 45 39L60 34V60H0Z" fill="#769663"/>
+    <path d="M0 50Q18 45 60 49V60H0Z" fill="#9EAD7B"/>
+    <path d="M37 27Q52 29 55 18Q55 33 41 33Z" fill="#344151"/>
+    <path d="M16 22Q17 13 11 16L6 18 6 21 11 23 14 24 15 34 18 39 16 51H20L24 38 27 48H30L29 36 39 36 43 43 40 51H44L48 42 46 34 50 48H53L50 35Q49 23 36 25Q21 28 20 18Z" fill="#27394B"/>
+    <path d="M15 17L12 10 18 14Q27 16 22 24L16 27 13 23 8 22 7 18Z" fill="#27394B"/>
+    <path d="M17 17L19 11 21 16Z" fill="#263444"/>
+    <path d="M14 23L19 25 22 31 18 38Z" fill="#F6F2E8"/>
+    <path d="M6 19L11 20 14 22 9 22Z" fill="#F6F2E8"/>
+    <circle cx="14" cy="17.2" r="1.1" fill="white"/>
+    <circle cx="6.4" cy="18.8" r="1.5" fill="#304656"/>
+    <path d="M16 51h3.8" fill="none" stroke="#F4F1E3" stroke-width="1.7"/>
+    <path d="M40 51h3.8" fill="none" stroke="#F4F1E3" stroke-width="1.7"/>
+    <rect x="0" y="0" width="60" height="60" fill="none" stroke="#304656" stroke-width="0.9"/>
+    </g>
+    <path d="M812 440H836" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M842 440l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <path d="M843 380l80 20v80l-80 20Z" fill="#DBE9DE" stroke="#66937C" stroke-width="1.3"/>
+    <text x="883" y="437">Image</text>
+    <text x="883" y="452">Encoder</text>
+    <path d="M923 440H946" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M952 440l-9 -4.6 1.9 4.6 -1.9 4.6Z" fill="#304656"/>
+    <rect x="953" y="420" width="40" height="40" fill="#DBE9DE" stroke="#66937C" stroke-width="1"/>
+    <text x="973" y="443.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <rect x="1003" y="420" width="200" height="40" fill="#FFFFFF" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M1043 420v40" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M1083 420v40" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M1123 420v40" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <path d="M1163 420v40" fill="none" stroke="#91A0AA" stroke-width="1"/>
+    <text x="1023" y="443.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">1</tspan></text>
+    <text x="1063" y="443.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">2</tspan></text>
+    <rect x="1083" y="420" width="40" height="40" fill="#D8E9F9" stroke="#658DC4" stroke-width="1.15"/>
+    <text x="1103" y="443.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">3</tspan></text>
+    <text x="1143" y="443" font-family="Cambria Math, DejaVu Sans, sans-serif">…</text>
+    <text x="1183" y="443.4" font-family="Times New Roman, Times, serif" font-size="14.4">I<tspan dy="3.4" font-size="9.9">1</tspan><tspan dy="-3.4">·</tspan>T<tspan dy="3.4" font-size="9.9">N</tspan></text>
+    <path d="M1103 460V483" fill="none" stroke="#304656" stroke-width="1.25"/>
+    <path d="M1103 489l-4.6 -9 4.6 1.9 4.6 -1.9Z" fill="#304656"/>
+    <rect x="1053" y="490" width="100" height="40" fill="#fff" stroke="#304656" stroke-width="1.1"/>
+    <text x="1103" y="506" font-family="Consolas, Courier New, monospace" font-size="13.2">A photo of</text>
+    <text x="1103" y="521" font-family="Consolas, Courier New, monospace" font-size="13.2">a <tspan fill="#A04766">dog</tspan>.</text>
+  </g>
+</svg>

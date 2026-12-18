@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="654" height="162" viewBox="-4 -4 218 54" role="img" aria-labelledby="transpose-conv-title transpose-conv-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="transpose-conv-title">轉置卷積層</title>
+<desc id="transpose-conv-source">Adapted from dair.ai, ML Visuals, slide 55. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="210" height="46" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.9"/>
+<text x="105" y="29.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">ConvTranspose2d</text>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="564" viewBox="-4 -4 58 188" role="img" aria-labelledby="channel-bar-title channel-bar-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="channel-bar-title">通道長條</title>
+<desc id="channel-bar-source">Adapted from dair.ai, ML Visuals, slides 7, 32. Geometry redrawn with a muted palette.</desc>
+<path d="M0 17 L17 0 L50 0 L33 17 Z" stroke="#385364" stroke-width="1.7" fill="#E0EFEB"/>
+<path d="M33 17 L50 0 L50 163 L33 180 Z" stroke="#385364" stroke-width="1.7" fill="#90B9B1"/>
+<rect x="0" y="17" width="33" height="163" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.7"/>
+</svg>

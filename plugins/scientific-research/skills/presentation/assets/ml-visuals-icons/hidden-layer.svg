@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="606" viewBox="-4 -4 46 202" role="img" aria-labelledby="hidden-layer-title hidden-layer-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="hidden-layer-title">隱藏層</title>
+<desc id="hidden-layer-source">Adapted from dair.ai, ML Visuals, slide 13. Geometry redrawn with a muted palette.</desc>
+<circle cx="19" cy="19" r="18" fill="#E2DEEF" stroke="#385364" stroke-width="1.6"/>
+<circle cx="19" cy="64" r="18" fill="#E2DEEF" stroke="#385364" stroke-width="1.6"/>
+<circle cx="19" cy="109" r="18" fill="#E2DEEF" stroke="#385364" stroke-width="1.6"/>
+<circle cx="19" cy="175" r="18" fill="#E2DEEF" stroke="#385364" stroke-width="1.6"/>
+<circle cx="19" cy="135" r="1.55" fill="#385364" stroke="#385364" stroke-width="0"/>
+<circle cx="19" cy="142" r="1.55" fill="#385364" stroke="#385364" stroke-width="0"/>
+<circle cx="19" cy="149" r="1.55" fill="#385364" stroke="#385364" stroke-width="0"/>
+</svg>

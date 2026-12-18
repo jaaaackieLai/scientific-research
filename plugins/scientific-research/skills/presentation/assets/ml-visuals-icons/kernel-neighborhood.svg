@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="402" viewBox="-4 -4 170 134" role="img" aria-labelledby="kernel-neighborhood-title kernel-neighborhood-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="kernel-neighborhood-title">卷積取樣範圍</title>
+<desc id="kernel-neighborhood-source">Adapted from dair.ai, ML Visuals, slide 30. Geometry redrawn with a muted palette.</desc>
+<g transform="translate(18 0)">
+<rect x="0" y="0" width="126" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="18" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="18" y="18" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="36" y="18" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="54" y="18" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="72" y="18" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="90" y="18" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="108" y="18" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="36" width="126" height="18" rx="0" fill="#4A7993" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="54" width="126" height="18" rx="0" fill="#4A7993" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="72" width="126" height="18" rx="0" fill="#4A7993" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="90" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="18" y="90" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="36" y="90" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="54" y="90" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="72" y="90" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="90" y="90" width="18" height="18" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="108" y="90" width="18" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="108" width="126" height="18" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="0" width="126" height="126" rx="0" fill="none" stroke="#536F82" stroke-width="0.864"/>
+<path d="M18 0 v126 M36 0 v126 M54 0 v126 M72 0 v126 M90 0 v126 M108 0 v126 M0 18 h126 M0 36 h126 M0 54 h126 M0 72 h126 M0 90 h126 M0 108 h126" stroke="#536F82" stroke-width="0.864" fill="none"/>
+<circle cx="27" cy="27" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="63" cy="27" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="99" cy="27" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="27" cy="63" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="63" cy="63" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="99" cy="63" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="99" cy="99" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="63" cy="99" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+<circle cx="27" cy="99" r="3.96" fill="#F2D5A8" stroke="#385364" stroke-width="0.81"/>
+</g>
+<rect x="0" y="54" width="18" height="18" rx="0" fill="#4A7993" stroke="#385364" stroke-width="1"/>
+<rect x="144" y="54" width="18" height="18" rx="0" fill="#4A7993" stroke="#385364" stroke-width="1"/>
+</svg>

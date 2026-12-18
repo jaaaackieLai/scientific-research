@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1683" height="912" viewBox="0 0 1122 608"
+     role="img" aria-labelledby="title desc" fill="#1D2830" text-anchor="middle"
+     stroke-linecap="round" stroke-linejoin="round" font-family="'Arial Narrow', 'Calibri', 'Liberation Sans Narrow', sans-serif">
+  <title id="title">Long short-term memory (LSTM)</title>
+  <desc id="desc">Four recurrent cells show the cell state and hidden state moving forward in time. The expanded cell at t shows the forget gate, input gate, candidate state and output gate. The input and previous hidden state feed all four activations. The cell state is updated by adding retained and candidate information. The output gate filters the tanh of the updated cell state.</desc>
+  <g id="time-before">
+    <rect x="133" y="72" width="94" height="84" rx="12" fill="#E6EFF6" stroke="#1D2830" stroke-width="1.15"/>
+    <text x="180" y="108" font-size="20.7" fill="#1D2830">LSTM</text>
+    <text x="180" y="133" font-size="20.7" fill="#1D2830">cell</text>
+    <path d="M 180 71.5 V 39" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 180 33 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="180" y="22" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">y<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <path d="M 180 192.5 V 162.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 180 156.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="180" y="209" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">x<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <text x="180" y="244" font-size="18" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-weight="bold"><tspan font-style="italic">t</tspan> − 1</text>
+  </g>
+  <g id="time-current">
+    <rect x="383" y="72" width="102" height="84" rx="12" fill="#E6EFF6" stroke="#1D2830" stroke-width="1.15"/>
+    <text x="434" y="108" font-size="20.7" fill="#1D2830">LSTM</text>
+    <text x="434" y="133" font-size="20.7" fill="#1D2830">cell</text>
+    <path d="M 434 71.5 V 39" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 434 33 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="434" y="22" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">y<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <path d="M 434 192.5 V 162.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 434 156.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="434" y="209" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">x<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="434" y="244" font-size="18" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-weight="bold"><tspan font-style="italic">t</tspan></text>
+  </g>
+  <g id="time-after">
+    <rect x="620" y="72" width="98" height="84" rx="12" fill="#E6EFF6" stroke="#1D2830" stroke-width="1.15"/>
+    <text x="669" y="108" font-size="20.7" fill="#1D2830">LSTM</text>
+    <text x="669" y="133" font-size="20.7" fill="#1D2830">cell</text>
+    <path d="M 669 71.5 V 39" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 669 33 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="669" y="22" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">y<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">+1</tspan></tspan></tspan></text>
+    <path d="M 669 192.5 V 162.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 669 156.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="669" y="209" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">x<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">+1</tspan></tspan></tspan></text>
+    <text x="669" y="244" font-size="18" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-weight="bold"><tspan font-style="italic">t</tspan> + 1</text>
+  </g>
+  <g id="time-after-next">
+    <rect x="874" y="72" width="98" height="84" rx="12" fill="#E6EFF6" stroke="#1D2830" stroke-width="1.15"/>
+    <text x="923" y="108" font-size="20.7" fill="#1D2830">LSTM</text>
+    <text x="923" y="133" font-size="20.7" fill="#1D2830">cell</text>
+    <path d="M 923 71.5 V 39" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 923 33 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="923" y="22" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">y<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">+2</tspan></tspan></tspan></text>
+    <path d="M 923 192.5 V 162.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 923 156.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="923" y="209" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">x<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">+2</tspan></tspan></tspan></text>
+    <text x="923" y="244" font-size="18" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-weight="bold"><tspan font-style="italic">t</tspan> + 2</text>
+  </g>
+  <g id="recurrent-paths">
+    <path d="M 46 81 H 126" fill="none" stroke="#375F3A" stroke-width="1.65"/>
+    <path d="M 132 81 l -7.7 -4.05 v 8.1 Z" fill="#375F3A"/>
+    <path d="M 46 117 H 126" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 132 117 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="68" y="67" font-size="18.5" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.3">t<tspan font-style="normal">−2</tspan></tspan></tspan></text>
+    <text x="68" y="107" font-size="17.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="12.5">t<tspan font-style="normal">−2</tspan></tspan></tspan></text>
+    <path d="M 227 81 H 376" fill="none" stroke="#375F3A" stroke-width="1.65"/>
+    <path d="M 382 81 l -7.7 -4.05 v 8.1 Z" fill="#375F3A"/>
+    <path d="M 227 117 H 376" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 382 117 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="303" y="67" font-size="18.5" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.3">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <text x="303" y="107" font-size="17.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="12.5">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <path d="M 485 81 H 613" fill="none" stroke="#375F3A" stroke-width="1.65"/>
+    <path d="M 619 81 l -7.7 -4.05 v 8.1 Z" fill="#375F3A"/>
+    <path d="M 485 117 H 613" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 619 117 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="548" y="67" font-size="18.5" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.3">t</tspan></tspan></text>
+    <text x="548" y="107" font-size="17.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="12.5">t</tspan></tspan></text>
+    <path d="M 718 81 H 867" fill="none" stroke="#375F3A" stroke-width="1.65"/>
+    <path d="M 873 81 l -7.7 -4.05 v 8.1 Z" fill="#375F3A"/>
+    <path d="M 718 117 H 867" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 873 117 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="789" y="67" font-size="18.5" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.3">t<tspan font-style="normal">+1</tspan></tspan></tspan></text>
+    <text x="789" y="107" font-size="17.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="12.5">t<tspan font-style="normal">+1</tspan></tspan></tspan></text>
+    <path d="M 972 81 H 1077" fill="none" stroke="#375F3A" stroke-width="1.65"/>
+    <path d="M 1083 81 l -7.7 -4.05 v 8.1 Z" fill="#375F3A"/>
+    <path d="M 972 117 H 1077" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 1083 117 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="1026" y="67" font-size="18.5" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.3">t<tspan font-style="normal">+2</tspan></tspan></tspan></text>
+    <text x="1026" y="107" font-size="17.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="12.5">t<tspan font-style="normal">+2</tspan></tspan></tspan></text>
+    <text x="22" y="119" font-size="18.5" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif">⋯</text>
+    <text x="1103" y="83" font-size="18.5" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif">⋯</text>
+  </g>
+  <g id="detail-boundary">
+    <rect x="372" y="68" width="124" height="97" rx="11" fill="none" stroke="#344C88" stroke-width="1.4" stroke-dasharray="6 6"/>
+    <path d="M 372 155 L 370 288 M 495 161 L 649 191 M 699 201 L 897 241 M 960 253 L 1091 281" fill="none" stroke="#344C88" stroke-width="1.4" stroke-dasharray="6 6"/>
+    <rect x="367" y="281" width="738" height="315" rx="19" fill="none" stroke="#344C88" stroke-width="1.4" stroke-dasharray="6 6"/>
+    <text x="555" y="266" font-size="18.5" fill="#1D2830">hidden state <tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+  </g>
+  <g id="cell-state">
+    <text x="429" y="308" font-size="19" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <text x="429" y="330" font-size="15.4" fill="#1D2830">(cell state)</text>
+    <path d="M 467 312 H 525" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 531 312 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <circle cx="545" cy="312" r="13" fill="#FFFFFF" stroke="#1D2830" stroke-width="1.2"/>
+    <path d="M 540.85 307.85 l 8.3 8.3 M 540.85 316.15 l 8.3 -8.3" fill="none" stroke="#1D2830" stroke-width="1.4"/>
+    <path d="M 558 312 H 686" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 692 312 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <circle cx="706" cy="312" r="13" fill="#FFFFFF" stroke="#1D2830" stroke-width="1.2"/>
+    <path d="M 701.4 312 h 9.2 M 706 307.4 v 9.2" fill="none" stroke="#1D2830" stroke-width="1.4"/>
+    <path d="M 719 312 H 1018" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 1024 312 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="1054" y="309" font-size="19" fill="#375F3A"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="1054" y="331" font-size="15.4" fill="#1D2830">(cell state)</text>
+  </g>
+  <g id="inputs">
+    <text x="426" y="503" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="13.7">t<tspan font-style="normal">−1</tspan></tspan></tspan></text>
+    <text x="423" y="525" font-size="15.4" fill="#1D2830">(hidden state)</text>
+    <path d="M 464 503 H 843" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 545 503 V 521 H 843 V 503" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 589 538 V 509" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 589 503 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="589" y="556" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">x<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="589" y="576" font-size="15.4" fill="#1D2830">(input)</text>
+    <circle cx="545" cy="503" r="2.1" fill="#1D2830"/>
+    <circle cx="589" cy="521" r="2.1" fill="#1D2830"/>
+    <circle cx="626" cy="521" r="2.1" fill="#1D2830"/>
+    <circle cx="706" cy="521" r="2.1" fill="#1D2830"/>
+  </g>
+  <g id="forget-gate">
+    <path d="M 545 503 V 450" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 545 444 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <rect x="522" y="411" width="46" height="32" rx="4.5" fill="#E5EDF8" stroke="#486598" stroke-width="1.15"/>
+    <text x="545" y="434" font-size="23" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-style="italic">σ</text>
+    <path d="M 545 410 V 331.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 545 325.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="531" y="402" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">f<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="502" y="357" font-size="15.5" fill="#344C88">forget gate <tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">f<tspan dy="4.4" font-size="11.9">t</tspan></tspan></text>
+  </g>
+  <g id="input-gate">
+    <path d="M 626 521 V 508 C 619.5 508 619.5 498 626 498 V 450" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 626 444 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <rect x="603" y="411" width="46" height="32" rx="4.5" fill="#E5EDF8" stroke="#486598" stroke-width="1.15"/>
+    <text x="626" y="434" font-size="23" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-style="italic">σ</text>
+    <path d="M 626 410 V 364 H 686" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 692 364 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="614" y="402" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">i<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="622" y="357" font-size="15.5" fill="#344C88">input gate <tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">i<tspan dy="4.4" font-size="11.9">t</tspan></tspan></text>
+  </g>
+  <g id="candidate-state">
+    <path d="M 706 521 V 508 C 699.5 508 699.5 498 706 498 V 452" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 706 446 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <rect x="681" y="414" width="50" height="31" rx="4.5" fill="#F6E3D2" stroke="#A3663D" stroke-width="1.15"/>
+    <text x="706" y="435.4" font-size="17.5" fill="#1D2830">tanh</text>
+    <path d="M 706 413.5 V 384" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 706 378 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <text x="693" y="404" font-size="18.3" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c̃<tspan dy="4.4" font-size="13.2">t</tspan></tspan></text>
+    <text x="773" y="375" font-size="15" fill="#344C88">candidate state</text>
+    <text x="743" y="395" font-size="16.5" fill="#344C88"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">c̃<tspan dy="4.4" font-size="11.9">t</tspan></tspan></text>
+    <text x="763" y="395" font-size="15" fill="#344C88">(or</text>
+    <text x="783" y="395" font-size="17" fill="#344C88"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">g<tspan dy="4.4" font-size="12.2">t</tspan></tspan></text>
+    <text x="795" y="395" font-size="15" fill="#344C88">)</text>
+    <circle cx="706" cy="364" r="13" fill="#FFFFFF" stroke="#1D2830" stroke-width="1.2"/>
+    <path d="M 701.85 359.85 l 8.3 8.3 M 701.85 368.15 l 8.3 -8.3" fill="none" stroke="#1D2830" stroke-width="1.4"/>
+    <path d="M 706 350.5 V 331.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 706 325.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+  </g>
+  <g id="output-gate">
+    <path d="M 843 503 V 485.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 843 479.5 l -4.05 7.7 h 8.1 Z" fill="#1D2830"/>
+    <rect x="820" y="447" width="46" height="32" rx="4.5" fill="#E5EDF8" stroke="#486598" stroke-width="1.15"/>
+    <text x="843" y="470" font-size="23" fill="#1D2830" font-family="'Cambria', 'Times New Roman', serif" font-style="italic">σ</text>
+    <path d="M 843 446.5 V 423 H 903" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 909 423 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="830" y="439" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">o<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="857" y="411" font-size="15.3" fill="#344C88">output gate <tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">o<tspan dy="4.4" font-size="12.2">t</tspan></tspan></text>
+    <circle cx="923" cy="312" r="2.1" fill="#1D2830"/>
+    <path d="M 923 312 V 330.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 923 336.5 l -4.05 -7.7 h 8.1 Z" fill="#1D2830"/>
+    <rect x="898" y="337" width="50" height="31" rx="4.5" fill="#F6E3D2" stroke="#A3663D" stroke-width="1.15"/>
+    <text x="923" y="358.4" font-size="17.5" fill="#1D2830">tanh</text>
+    <path d="M 923 368.5 V 403.5" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 923 409.5 l -4.05 -7.7 h 8.1 Z" fill="#1D2830"/>
+    <circle cx="923" cy="423" r="13" fill="#FFFFFF" stroke="#1D2830" stroke-width="1.2"/>
+    <path d="M 918.85 418.85 l 8.3 8.3 M 918.85 427.15 l 8.3 -8.3" fill="none" stroke="#1D2830" stroke-width="1.4"/>
+    <path d="M 936.5 423 H 1017" fill="none" stroke="#1D2830" stroke-width="1.65"/>
+    <path d="M 1023 423 l -7.7 -4.05 v 8.1 Z" fill="#1D2830"/>
+    <text x="1054" y="429" font-size="19" fill="#1D2830"><tspan font-family="'Cambria', 'Times New Roman', serif" font-style="italic">h<tspan dy="4.4" font-size="13.7">t</tspan></tspan></text>
+    <text x="1054" y="451" font-size="15.4" fill="#1D2830">(hidden state)</text>
+  </g>
+</svg>
