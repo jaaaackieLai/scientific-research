@@ -26,11 +26,13 @@
 
 ## 資料小圖示
 
-除非使用者指定其他素材，有對應資料小圖示時，直接取用該 SVG 的可編輯元件。影像沿用 `image.svg` 的小狗，影片沿用 `video.svg` 的連續影格。裁切、遮蔽、增強與預測都從同一筆樣本衍生，僅改動操作影響的部分。
+除非使用者指定其他素材，有對應資料小圖示時，直接取用該 SVG 的可編輯元件。同一筆樣本的裁切、遮蔽、增強與預測沿用原圖，僅改動操作影響的部分。
 
 | 小圖示 | 畫法 |
 |---|---|
-| [文字](../assets/data-icons/text.svg)、[圖片](../assets/data-icons/image.svg)、[影片](../assets/data-icons/video.svg) | 直接呈現句子、單張圖片或連續影格。圖片與影片中的主體朝向資料流方向。 |
+| 圖片（[坐姿小狗](../assets/data-icons/image.svg)、[站姿小狗](../assets/data-icons/image-standing.svg)、[邀玩姿勢小狗](../assets/data-icons/image-playing.svg)） | 預設用坐姿小狗。需要區分多筆樣本時，每筆選用不同的小狗。小狗朝向資料流方向。 |
+| [圖片（雙貓）](../assets/data-icons/image-cats.svg) | 可用於同一張圖片中的兩個物件，或與小狗區分類別。背景透明。黑貓與棕色虎斑貓各自成組，可單獨取用。 |
+| [文字](../assets/data-icons/text.svg)、[影片](../assets/data-icons/video.svg) | 直接呈現句子或連續影格。影片中的主體朝向資料流方向。 |
 | [深度圖](../assets/data-icons/depth-map.svg) | 以同一輪廓示意深度，近處亮、遠處暗。 |
 | [分割遮罩](../assets/data-icons/segmentation-mask.svg) | 保留原圖的物件位置與輪廓，以單色標出前景。 |
 | [多視角影像](../assets/data-icons/multi-view.svg) | 同一場景的兩個視角。對照固定地標的遮擋變化，兩張圖各自成組。 |
