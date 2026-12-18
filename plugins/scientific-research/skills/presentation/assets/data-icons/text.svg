@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="144" viewBox="0 0 192 144">
+<title>文字</title>
+<desc>單句純文字。</desc>
+<g id="text">
+<text x="96" y="80" font-family="Calibri" font-size="28" text-anchor="middle" fill="#28333D" data-pptx-width="184">A dog runs.</text>
+</g>
+</svg>
