@@ -17,6 +17,18 @@
 | [LSTM](../assets/model-architectures/10-lstm.svg) | 時間展開、狀態傳遞、單一時間步的內部運算 | 使用者提供的參考圖 |
 | [MLP](../assets/model-architectures/11-mlp.svg) | 神經元分層與全連接 | 使用者提供的參考圖 |
 
+## 資料小圖示
+
+依研究資料選用下列 SVG。比較操作前後時，沿用同一筆樣本與相同配色，只在操作發生時標出作用範圍。
+
+| 小圖示 | 畫法 |
+|---|---|
+| [文字](../assets/data-icons/text.svg)、[圖片](../assets/data-icons/image.svg)、[影片](../assets/data-icons/video.svg) | 直接呈現句子、單張圖片或連續影格。圖片與影片中的主體朝向資料流方向。 |
+| [單變量時間序列](../assets/data-icons/time-series-univariate.svg)、[多變量時間序列](../assets/data-icons/time-series-multivariate.svg) | 各 channel 分列顯示，對齊相同時間點。省略號表示未畫出的 channel。 |
+| [單軌音訊](../assets/data-icons/audio-single-track.svg)、[多軌音訊](../assets/data-icons/audio-multitrack.svg) | 以等距直條表示振幅。每軌各自成組，方便單獨操作。 |
+| [表格](../assets/data-icons/tabular.svg)、[圖結構](../assets/data-icons/graph.svg) | 依研究內容調整欄位與資料列，或節點與邊。 |
+| [點雲](../assets/data-icons/point-cloud.svg)、[分群點雲](../assets/data-icons/point-cloud-clustered.svg) | 用單色點呈現原始點雲。呈現分群時，用顏色區分各群。 |
+
 ## 《ML Visuals》小圖示
 
 小圖示依 dair.ai《ML Visuals》重繪，採用低飽和配色。各檔的 `desc` 記錄原始投影片頁碼。依實際資料維度調整格數、層數與標籤。匯出前依 [SVG 規格](svg.md)轉成可編輯元件。

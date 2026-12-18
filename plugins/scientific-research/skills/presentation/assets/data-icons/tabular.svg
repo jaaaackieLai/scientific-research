@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="144" viewBox="0 0 192 144">
+<title>表格</title>
+<desc>三個欄位和三筆模擬資料。</desc>
+<g id="tabular">
+<path d="M 27 23 H 165 M 27 48 H 165 M 27 121 H 165" fill="none" stroke="#28333D" stroke-width="1.45"/>
+<g id="table-row-0">
+<text x="52" y="41" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">A</text>
+<text x="96" y="41" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">B</text>
+<text x="140" y="41" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">C</text>
+</g>
+<g id="table-row-1">
+<text x="52" y="65" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">2.5</text>
+<text x="96" y="65" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">7.1</text>
+<text x="140" y="65" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">3.2</text>
+</g>
+<g id="table-row-2">
+<text x="52" y="89" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">4.1</text>
+<text x="96" y="89" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">6.2</text>
+<text x="140" y="89" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">5.8</text>
+</g>
+<g id="table-row-3">
+<text x="52" y="113" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">1.8</text>
+<text x="96" y="113" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">4.8</text>
+<text x="140" y="113" font-family="Calibri" font-size="17" text-anchor="middle" fill="#28333D" data-pptx-width="41">4.3</text>
+</g>
+</g>
+</svg>
