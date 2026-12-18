@@ -10,7 +10,6 @@
 | [U-Net](../assets/model-architectures/02-unet.svg) | 多尺度特徵圖、對稱升降採樣、同層跳接 | 使用者提供的參考圖 |
 | [ResNet-18](../assets/model-architectures/03-resnet.svg) | 影像輸入、分階段堆疊殘差區塊、通道數變化 | 使用者提供的參考圖 |
 | [GAN](../assets/model-architectures/04-gan.svg) | 生成器、真實與生成樣本、共用判別器 | 使用者提供的參考圖 |
-| [Latent Diffusion](../assets/model-architectures/06-latent-diffusion.svg) | 像素空間、潛在空間、條件輸入 | Rombach 等人，圖 3 |
 | [DiT](../assets/model-architectures/07-dit.svg) | 主幹與局部放大圖、條件化方式比較 | Peebles 與 Xie，圖 3 |
 | [CLIP](../assets/model-architectures/08-clip.svg) | 雙編碼器、相似度矩陣、預訓練與推論 | Radford 等人，圖 1 |
 | [I-JEPA](../assets/model-architectures/09-ijepa.svg) | 可見區塊、預測器、目標編碼器與對應位置 | Assran 等人，圖 3 |
