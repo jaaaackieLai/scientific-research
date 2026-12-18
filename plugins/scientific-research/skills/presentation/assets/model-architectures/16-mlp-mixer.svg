@@ -4,10 +4,10 @@
 <!-- Implementation: https://github.com/google-research/vision_transformer/tree/64801f1b3b367b3611cc27a3d45cc22870a36fb3 -->
 
 <g id="mixer-block-expansion">
-<polygon points="472,102 655,102 1118,175 15,175" fill="#EFF4F9"/>
-<line x1="472" y1="102" x2="15" y2="175" stroke="#B4C3D0" stroke-width="1.6"/>
-<line x1="655" y1="102" x2="1118" y2="175" stroke="#B4C3D0" stroke-width="1.6"/>
-<rect x="5" y="175" width="1123" height="209" rx="12" fill="#F6F9FC" stroke="#B4C3D0" stroke-width="1.8"/>
+<polygon points="472,102 655,102 1118,175 15,175" fill="#F4F4F4"/>
+<line x1="472" y1="102" x2="15" y2="175" stroke="#8D8D8D" stroke-width="1.6"/>
+<line x1="655" y1="102" x2="1118" y2="175" stroke="#8D8D8D" stroke-width="1.6"/>
+<rect x="5" y="175" width="1123" height="209" rx="12" fill="#FFFFFF" stroke="#8D8D8D" stroke-width="1.8"/>
 </g>
 <g id="image-patches">
 <g id="input-image">
@@ -73,25 +73,25 @@
 </g>
 </g>
 
-<rect x="6" y="10" width="117" height="117" rx="0" fill="none" stroke="#354D60" stroke-width="1.5"/>
+<rect x="6" y="10" width="117" height="117" rx="0" fill="none" stroke="#161616" stroke-width="1.5"/>
 <line x1="45" y1="10" x2="45" y2="127" stroke="#FFFFFF" stroke-width="3.2"/>
 <line x1="6" y1="49" x2="123" y2="49" stroke="#FFFFFF" stroke-width="3.2"/>
-<line x1="45" y1="10" x2="45" y2="127" stroke="#354D60" stroke-width="1.1"/>
-<line x1="6" y1="49" x2="123" y2="49" stroke="#354D60" stroke-width="1.1"/>
+<line x1="45" y1="10" x2="45" y2="127" stroke="#161616" stroke-width="1.1"/>
+<line x1="6" y1="49" x2="123" y2="49" stroke="#161616" stroke-width="1.1"/>
 <line x1="84" y1="10" x2="84" y2="127" stroke="#FFFFFF" stroke-width="3.2"/>
 <line x1="6" y1="88" x2="123" y2="88" stroke="#FFFFFF" stroke-width="3.2"/>
-<line x1="84" y1="10" x2="84" y2="127" stroke="#354D60" stroke-width="1.1"/>
-<line x1="6" y1="88" x2="123" y2="88" stroke="#354D60" stroke-width="1.1"/>
+<line x1="84" y1="10" x2="84" y2="127" stroke="#161616" stroke-width="1.1"/>
+<line x1="6" y1="88" x2="123" y2="88" stroke="#161616" stroke-width="1.1"/>
 </g>
 <g id="patch-projection">
-<line x1="127" y1="64" x2="141" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="150,64 140.0,58.5 140.0,69.5" fill="#354D60"/>
-<rect x="151" y="21" width="151" height="82" rx="9" fill="#EDF3F8" stroke="#95ABBE" stroke-width="1.7"/>
-<text x="226" y="55" font-family="Calibri" font-size="32" fill="#1C3246" text-anchor="middle" font-weight="normal">Patch</text>
-<text x="226" y="88" font-family="Calibri" font-size="32" fill="#1C3246" text-anchor="middle" font-weight="normal">projection</text>
-<line x1="304" y1="64" x2="331" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="340,64 330.0,58.5 330.0,69.5" fill="#354D60"/>
-<rect x="344" y="13" width="82" height="90" rx="0" fill="#D8E5F0" stroke="#829BB0" stroke-width="1.5"/>
+<line x1="127" y1="64" x2="141" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="150,64 140.0,58.5 140.0,69.5" fill="#161616"/>
+<rect x="151" y="21" width="151" height="82" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.7"/>
+<text x="226" y="55" font-family="Calibri" font-size="32" fill="#161616" text-anchor="middle" font-weight="normal">Patch</text>
+<text x="226" y="88" font-family="Calibri" font-size="32" fill="#161616" text-anchor="middle" font-weight="normal">projection</text>
+<line x1="304" y1="64" x2="331" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="340,64 330.0,58.5 330.0,69.5" fill="#161616"/>
+<rect x="344" y="13" width="82" height="90" rx="0" fill="#CFCECE" stroke="#525252" stroke-width="1.5"/>
 <line x1="357.6667" y1="13" x2="357.6667" y2="103" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="371.3333" y1="13" x2="371.3333" y2="103" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="385.0" y1="13" x2="385.0" y2="103" stroke="#FFFFFF" stroke-width="1.6"/>
@@ -105,55 +105,55 @@
 <line x1="344" y1="73.0" x2="426" y2="73.0" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="344" y1="83.0" x2="426" y2="83.0" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="344" y1="93.0" x2="426" y2="93.0" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="565" y="160" font-family="Calibri" font-size="27" fill="#344F6B" text-anchor="middle" font-weight="normal">One row per token, one column per channel</text>
-<line x1="430" y1="64" x2="460" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="469,64 459.0,58.5 459.0,69.5" fill="#354D60"/>
+<text x="565" y="160" font-family="Calibri" font-size="27" fill="#525252" text-anchor="middle" font-weight="normal">One row per token, one column per channel</text>
+<line x1="430" y1="64" x2="460" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="469,64 459.0,58.5 459.0,69.5" fill="#161616"/>
 </g>
 <g id="mixer-stack">
-<rect x="470" y="21" width="187" height="82" rx="9" fill="#DAE8F6" stroke="#476D99" stroke-width="2.4"/>
-<text x="563.5" y="55" font-family="Calibri" font-size="32" fill="#21476E" text-anchor="middle" font-weight="bold">Mixer block</text>
-<text x="563.5" y="89" font-family="Calibri" font-size="32" fill="#21476E" text-anchor="middle" font-weight="bold">× L</text>
+<rect x="470" y="21" width="187" height="82" rx="9" fill="#525252" stroke="#161616" stroke-width="2.4"/>
+<text x="563.5" y="55" font-family="Calibri" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Mixer block</text>
+<text x="563.5" y="89" font-family="Calibri" font-size="32" fill="#FFFFFF" text-anchor="middle" font-weight="bold">× L</text>
 </g>
 <g id="classification">
-<line x1="660" y1="64" x2="682" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="691,64 681.0,58.5 681.0,69.5" fill="#354D60"/>
-<rect x="692" y="21" width="166" height="82" rx="9" fill="#EDF3F8" stroke="#95ABBE" stroke-width="1.7"/>
-<text x="775" y="53" font-family="Calibri" font-size="30" fill="#1C3246" text-anchor="middle" font-weight="normal">LayerNorm</text>
-<line x1="703" y1="62" x2="847" y2="62" stroke="#95ABBE" stroke-width="1.3"/>
-<text x="775" y="90" font-family="Calibri" font-size="29" fill="#1C3246" text-anchor="middle" font-weight="normal">Token mean</text>
-<line x1="861" y1="64" x2="881" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="890,64 880.0,58.5 880.0,69.5" fill="#354D60"/>
-<rect x="891" y="21" width="112" height="82" rx="9" fill="#EDF3F8" stroke="#95ABBE" stroke-width="1.7"/>
-<text x="947" y="55" font-family="Calibri" font-size="32" fill="#1C3246" text-anchor="middle" font-weight="normal">Linear</text>
-<text x="947" y="88" font-family="Calibri" font-size="32" fill="#1C3246" text-anchor="middle" font-weight="normal">head</text>
-<line x1="1006" y1="64" x2="1031" y2="64" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="1040,64 1030.0,58.5 1030.0,69.5" fill="#354D60"/>
-<text x="1086" y="74" font-family="Calibri" font-size="32" fill="#1C3246" text-anchor="middle" font-weight="bold">Logits</text>
+<line x1="660" y1="64" x2="682" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="691,64 681.0,58.5 681.0,69.5" fill="#161616"/>
+<rect x="692" y="21" width="166" height="82" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.7"/>
+<text x="775" y="53" font-family="Calibri" font-size="30" fill="#161616" text-anchor="middle" font-weight="normal">LayerNorm</text>
+<line x1="703" y1="62" x2="847" y2="62" stroke="#525252" stroke-width="1.3"/>
+<text x="775" y="90" font-family="Calibri" font-size="29" fill="#161616" text-anchor="middle" font-weight="normal">Token mean</text>
+<line x1="861" y1="64" x2="881" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="890,64 880.0,58.5 880.0,69.5" fill="#161616"/>
+<rect x="891" y="21" width="112" height="82" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.7"/>
+<text x="947" y="55" font-family="Calibri" font-size="32" fill="#161616" text-anchor="middle" font-weight="normal">Linear</text>
+<text x="947" y="88" font-family="Calibri" font-size="32" fill="#161616" text-anchor="middle" font-weight="normal">head</text>
+<line x1="1006" y1="64" x2="1031" y2="64" stroke="#161616" stroke-width="2.6"/>
+<polygon points="1040,64 1030.0,58.5 1030.0,69.5" fill="#161616"/>
+<text x="1086" y="74" font-family="Calibri" font-size="32" fill="#161616" text-anchor="middle" font-weight="bold">Logits</text>
 </g>
 <g id="block-data-flow">
-<line x1="13" y1="298" x2="45" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="54,298 44.0,292.5 44.0,303.5" fill="#354D60"/>
-<line x1="527" y1="298" x2="587" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="596,298 586.0,292.5 586.0,303.5" fill="#354D60"/>
-<line x1="1076" y1="298" x2="1111" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="1120,298 1110.0,292.5 1110.0,303.5" fill="#354D60"/>
+<line x1="13" y1="298" x2="45" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="54,298 44.0,292.5 44.0,303.5" fill="#161616"/>
+<line x1="527" y1="298" x2="587" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="596,298 586.0,292.5 586.0,303.5" fill="#161616"/>
+<line x1="1076" y1="298" x2="1111" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="1120,298 1110.0,292.5 1110.0,303.5" fill="#161616"/>
 </g>
 <g id="token-mixing">
 <g id="token-residual">
-<circle cx="32" cy="298" r="4" fill="#354D60" stroke="none" stroke-width="2.5"/>
-<polyline points="32,298 32,205 515,205 515,224" stroke="#354D60" stroke-width="2.6" fill="none"/>
-<line x1="515" y1="223" x2="515" y2="269" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="515,278 520.5,268.0 509.5,268.0" fill="#354D60"/>
+<circle cx="32" cy="298" r="4" fill="#161616" stroke="none" stroke-width="2.5"/>
+<polyline points="32,298 32,205 515,205 515,224" stroke="#161616" stroke-width="2.6" fill="none"/>
+<line x1="515" y1="223" x2="515" y2="269" stroke="#161616" stroke-width="2.6"/>
+<polygon points="515,278 520.5,268.0 509.5,268.0" fill="#161616"/>
 </g>
 <g id="token-pre-norm">
-<rect x="55" y="266" width="145" height="64" rx="9" fill="#FFFFFF" stroke="#8DA4B9" stroke-width="1.8"/>
-<text x="127" y="308" font-family="Calibri" font-size="28" fill="#1C3246" text-anchor="middle" font-weight="normal">LayerNorm</text>
-<line x1="202" y1="298" x2="216" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="225,298 215.0,292.5 215.0,303.5" fill="#354D60"/>
+<rect x="55" y="266" width="145" height="64" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="127" y="308" font-family="Calibri" font-size="28" fill="#161616" text-anchor="middle" font-weight="normal">LayerNorm</text>
+<line x1="202" y1="298" x2="216" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="225,298 215.0,292.5 215.0,303.5" fill="#161616"/>
 </g>
 <g id="shared-token-mlp">
-<rect x="226" y="231" width="248" height="134" rx="9" fill="#E3F7F1" stroke="#006D69" stroke-width="2"/>
-<rect x="235" y="243.0" width="64" height="79.2" rx="0" fill="#D8E5F0" stroke="#829BB0" stroke-width="1.5"/>
+<rect x="226" y="231" width="248" height="134" rx="9" fill="#5D338C" stroke="#161616" stroke-width="2"/>
+<rect x="235" y="243.0" width="64" height="79.2" rx="0" fill="#CFCECE" stroke="#525252" stroke-width="1.5"/>
 <line x1="245.6667" y1="243.0" x2="245.6667" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="256.3333" y1="243.0" x2="256.3333" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="267.0" y1="243.0" x2="267.0" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
@@ -167,7 +167,7 @@
 <line x1="235" y1="295.8" x2="299" y2="295.8" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="235" y1="304.6" x2="299" y2="304.6" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="235" y1="313.4" x2="299" y2="313.4" stroke="#FFFFFF" stroke-width="1.6"/>
-<rect x="245.6667" y="243.0" width="10.6667" height="79.2" rx="3" fill="#B0E8DB" stroke="#006D69" stroke-width="1.6"/>
+<rect x="245.6667" y="243.0" width="10.6667" height="79.2" rx="3" fill="#FFFFFF" stroke="#5D338C" stroke-width="1.6"/>
 <line x1="246.6667" y1="251.8" x2="255.3333" y2="251.8" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="246.6667" y1="260.6" x2="255.3333" y2="260.6" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="246.6667" y1="269.4" x2="255.3333" y2="269.4" stroke="#FFFFFF" stroke-width="1.4"/>
@@ -176,9 +176,9 @@
 <line x1="246.6667" y1="295.8" x2="255.3333" y2="295.8" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="246.6667" y1="304.6" x2="255.3333" y2="304.6" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="246.6667" y1="313.4" x2="255.3333" y2="313.4" stroke="#FFFFFF" stroke-width="1.4"/>
-<line x1="251.0" y1="247.32" x2="251.0" y2="312.84" stroke="#006D69" stroke-width="2.4"/>
-<polygon points="251.0,317.88 255.4,312.12 246.6,312.12" fill="#006D69"/>
-<rect x="277.6667" y="243.0" width="10.6667" height="79.2" rx="3" fill="#B0E8DB" stroke="#006D69" stroke-width="1.6"/>
+<line x1="251.0" y1="247.32" x2="251.0" y2="312.84" stroke="#5D338C" stroke-width="2.4"/>
+<polygon points="251.0,317.88 255.4,312.12 246.6,312.12" fill="#5D338C"/>
+<rect x="277.6667" y="243.0" width="10.6667" height="79.2" rx="3" fill="#FFFFFF" stroke="#5D338C" stroke-width="1.6"/>
 <line x1="278.6667" y1="251.8" x2="287.3333" y2="251.8" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="278.6667" y1="260.6" x2="287.3333" y2="260.6" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="278.6667" y1="269.4" x2="287.3333" y2="269.4" stroke="#FFFFFF" stroke-width="1.4"/>
@@ -187,37 +187,37 @@
 <line x1="278.6667" y1="295.8" x2="287.3333" y2="295.8" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="278.6667" y1="304.6" x2="287.3333" y2="304.6" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="278.6667" y1="313.4" x2="287.3333" y2="313.4" stroke="#FFFFFF" stroke-width="1.4"/>
-<line x1="283.0" y1="247.32" x2="283.0" y2="312.84" stroke="#006D69" stroke-width="2.4"/>
-<polygon points="283.0,317.88 287.4,312.12 278.6,312.12" fill="#006D69"/>
-<text x="388" y="259" font-family="Calibri" font-size="28" fill="#006D69" text-anchor="middle" font-weight="bold">Token MLP</text>
-<text x="388" y="288" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle" font-weight="normal">shared by</text>
-<text x="388" y="316" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle" font-weight="normal">all channels</text>
-<text x="350" y="353" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle">FC → GELU → FC</text>
+<line x1="283.0" y1="247.32" x2="283.0" y2="312.84" stroke="#5D338C" stroke-width="2.4"/>
+<polygon points="283.0,317.88 287.4,312.12 278.6,312.12" fill="#5D338C"/>
+<text x="388" y="259" font-family="Calibri" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Token MLP</text>
+<text x="388" y="288" font-family="Calibri" font-size="27" fill="#FFFFFF" text-anchor="middle" font-weight="normal">shared by</text>
+<text x="388" y="316" font-family="Calibri" font-size="27" fill="#FFFFFF" text-anchor="middle" font-weight="normal">all channels</text>
+<text x="350" y="353" font-family="Calibri" font-size="27" fill="#FFFFFF" text-anchor="middle">FC → GELU → FC</text>
 </g>
 <g id="token-addition">
-<line x1="475" y1="298" x2="487" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="496,298 486.0,292.5 486.0,303.5" fill="#354D60"/>
-<circle cx="515" cy="298" r="18" fill="#FFFFFF" stroke="#354D60" stroke-width="2.5"/>
-<line x1="505" y1="298" x2="525" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<line x1="515" y1="288" x2="515" y2="308" stroke="#354D60" stroke-width="2.6"/>
+<line x1="475" y1="298" x2="487" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="496,298 486.0,292.5 486.0,303.5" fill="#161616"/>
+<circle cx="515" cy="298" r="18" fill="#FFFFFF" stroke="#161616" stroke-width="2.5"/>
+<line x1="505" y1="298" x2="525" y2="298" stroke="#161616" stroke-width="2.6"/>
+<line x1="515" y1="288" x2="515" y2="308" stroke="#161616" stroke-width="2.6"/>
 </g>
 </g>
 <g id="channel-mixing">
 <g id="channel-residual">
-<circle cx="574" cy="298" r="4" fill="#354D60" stroke="none" stroke-width="2.5"/>
-<polyline points="574,298 574,205 1057,205 1057,224" stroke="#354D60" stroke-width="2.6" fill="none"/>
-<line x1="1057" y1="223" x2="1057" y2="269" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="1057,278 1062.5,268.0 1051.5,268.0" fill="#354D60"/>
+<circle cx="574" cy="298" r="4" fill="#161616" stroke="none" stroke-width="2.5"/>
+<polyline points="574,298 574,205 1057,205 1057,224" stroke="#161616" stroke-width="2.6" fill="none"/>
+<line x1="1057" y1="223" x2="1057" y2="269" stroke="#161616" stroke-width="2.6"/>
+<polygon points="1057,278 1062.5,268.0 1051.5,268.0" fill="#161616"/>
 </g>
 <g id="channel-pre-norm">
-<rect x="597" y="266" width="145" height="64" rx="9" fill="#FFFFFF" stroke="#8DA4B9" stroke-width="1.8"/>
-<text x="669" y="308" font-family="Calibri" font-size="28" fill="#1C3246" text-anchor="middle" font-weight="normal">LayerNorm</text>
-<line x1="744" y1="298" x2="758" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="767,298 757.0,292.5 757.0,303.5" fill="#354D60"/>
+<rect x="597" y="266" width="145" height="64" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="669" y="308" font-family="Calibri" font-size="28" fill="#161616" text-anchor="middle" font-weight="normal">LayerNorm</text>
+<line x1="744" y1="298" x2="758" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="767,298 757.0,292.5 757.0,303.5" fill="#161616"/>
 </g>
 <g id="shared-channel-mlp">
-<rect x="768" y="231" width="248" height="134" rx="9" fill="#FFF1E6" stroke="#A64819" stroke-width="2"/>
-<rect x="777" y="243.0" width="64" height="79.2" rx="0" fill="#D8E5F0" stroke="#829BB0" stroke-width="1.5"/>
+<rect x="768" y="231" width="248" height="134" rx="9" fill="#F0A928" stroke="#161616" stroke-width="2"/>
+<rect x="777" y="243.0" width="64" height="79.2" rx="0" fill="#CFCECE" stroke="#525252" stroke-width="1.5"/>
 <line x1="787.6667" y1="243.0" x2="787.6667" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="798.3333" y1="243.0" x2="798.3333" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="809.0" y1="243.0" x2="809.0" y2="322.2" stroke="#FFFFFF" stroke-width="1.6"/>
@@ -231,33 +231,33 @@
 <line x1="777" y1="295.8" x2="841" y2="295.8" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="777" y1="304.6" x2="841" y2="304.6" stroke="#FFFFFF" stroke-width="1.6"/>
 <line x1="777" y1="313.4" x2="841" y2="313.4" stroke="#FFFFFF" stroke-width="1.6"/>
-<rect x="777" y="260.6" width="64" height="8.8" rx="3" fill="#FFCEAD" stroke="#A64819" stroke-width="1.6"/>
+<rect x="777" y="260.6" width="64" height="8.8" rx="3" fill="#FFFFFF" stroke="#6B380C" stroke-width="1.6"/>
 <line x1="787.6667" y1="261.32" x2="787.6667" y2="268.68" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="798.3333" y1="261.32" x2="798.3333" y2="268.68" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="809.0" y1="261.32" x2="809.0" y2="268.68" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="819.6667" y1="261.32" x2="819.6667" y2="268.68" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="830.3333" y1="261.32" x2="830.3333" y2="268.68" stroke="#FFFFFF" stroke-width="1.4"/>
-<line x1="782" y1="265.0" x2="829" y2="265.0" stroke="#A64819" stroke-width="2.4"/>
-<polygon points="836,265.0 828.0,261.832 828.0,268.168" fill="#A64819"/>
-<rect x="777" y="295.8" width="64" height="8.8" rx="3" fill="#FFCEAD" stroke="#A64819" stroke-width="1.6"/>
+<line x1="782" y1="265.0" x2="829" y2="265.0" stroke="#6B380C" stroke-width="2.4"/>
+<polygon points="836,265.0 828.0,261.832 828.0,268.168" fill="#6B380C"/>
+<rect x="777" y="295.8" width="64" height="8.8" rx="3" fill="#FFFFFF" stroke="#6B380C" stroke-width="1.6"/>
 <line x1="787.6667" y1="296.52" x2="787.6667" y2="303.88" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="798.3333" y1="296.52" x2="798.3333" y2="303.88" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="809.0" y1="296.52" x2="809.0" y2="303.88" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="819.6667" y1="296.52" x2="819.6667" y2="303.88" stroke="#FFFFFF" stroke-width="1.4"/>
 <line x1="830.3333" y1="296.52" x2="830.3333" y2="303.88" stroke="#FFFFFF" stroke-width="1.4"/>
-<line x1="782" y1="300.2" x2="829" y2="300.2" stroke="#A64819" stroke-width="2.4"/>
-<polygon points="836,300.2 828.0,297.032 828.0,303.368" fill="#A64819"/>
-<text x="930" y="259" font-family="Calibri" font-size="28" fill="#A64819" text-anchor="middle" font-weight="bold">Channel MLP</text>
-<text x="930" y="288" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle" font-weight="normal">shared by</text>
-<text x="930" y="316" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle" font-weight="normal">all tokens</text>
-<text x="892" y="353" font-family="Calibri" font-size="27" fill="#1C3246" text-anchor="middle">FC → GELU → FC</text>
+<line x1="782" y1="300.2" x2="829" y2="300.2" stroke="#6B380C" stroke-width="2.4"/>
+<polygon points="836,300.2 828.0,297.032 828.0,303.368" fill="#6B380C"/>
+<text x="930" y="259" font-family="Calibri" font-size="28" fill="#161616" text-anchor="middle" font-weight="bold">Channel MLP</text>
+<text x="930" y="288" font-family="Calibri" font-size="27" fill="#161616" text-anchor="middle" font-weight="normal">shared by</text>
+<text x="930" y="316" font-family="Calibri" font-size="27" fill="#161616" text-anchor="middle" font-weight="normal">all tokens</text>
+<text x="892" y="353" font-family="Calibri" font-size="27" fill="#161616" text-anchor="middle">FC → GELU → FC</text>
 </g>
 <g id="channel-addition">
-<line x1="1017" y1="298" x2="1029" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<polygon points="1038,298 1028.0,292.5 1028.0,303.5" fill="#354D60"/>
-<circle cx="1057" cy="298" r="18" fill="#FFFFFF" stroke="#354D60" stroke-width="2.5"/>
-<line x1="1047" y1="298" x2="1067" y2="298" stroke="#354D60" stroke-width="2.6"/>
-<line x1="1057" y1="288" x2="1057" y2="308" stroke="#354D60" stroke-width="2.6"/>
+<line x1="1017" y1="298" x2="1029" y2="298" stroke="#161616" stroke-width="2.6"/>
+<polygon points="1038,298 1028.0,292.5 1028.0,303.5" fill="#161616"/>
+<circle cx="1057" cy="298" r="18" fill="#FFFFFF" stroke="#161616" stroke-width="2.5"/>
+<line x1="1047" y1="298" x2="1067" y2="298" stroke="#161616" stroke-width="2.6"/>
+<line x1="1057" y1="288" x2="1057" y2="308" stroke="#161616" stroke-width="2.6"/>
 </g>
 </g>
 </svg>

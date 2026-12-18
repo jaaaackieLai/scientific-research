@@ -3,7 +3,7 @@
 <desc>Visible patches enter the encoder. The decoder restores patch order and the loss compares only masked positions.</desc>
 <!-- Implementation: https://github.com/facebookresearch/mae/tree/efb2a8062c206524e35e47d04501ed4f544c0ae8 -->
 <g id="input-patches">
-<text x="82" y="57" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#183342">Input image</text>
+<text x="82" y="57" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#161616">Input image</text>
 <g id="input-image">
 <rect x="10.0" y="90.0" width="144.0" height="144.0" fill="#F7F7F7" />
 <g id="input-image-dog">
@@ -67,28 +67,28 @@
 </g>
 </g>
 
-<rect x="10" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="46" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="82" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="118" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="10" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="46" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="82" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="118" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="10" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="46" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="82" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="118" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="10" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="46" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="82" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="118" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
+<rect x="10" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="46" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="82" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="118" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="10" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="46" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="82" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="118" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="10" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="46" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="82" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="118" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="10" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="46" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="82" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="118" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
 </g>
 <g id="random-patch-selection">
-<path d="M161 162 L161 162 L187 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="184,155 184,169 197,162" fill="#183342" stroke="none" stroke-width="0"/>
-<text x="274" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#183342">Random mask</text>
-<text x="274" y="69" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#183342">75% by default</text>
+<path d="M161 162 L161 162 L187 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="184,155 184,169 197,162" fill="#161616" stroke="none" stroke-width="0"/>
+<text x="274" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#161616">Random mask</text>
+<text x="274" y="69" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#161616">75% by default</text>
 <g id="visible-image">
 <rect x="202.0" y="90.0" width="144.0" height="144.0" fill="#F7F7F7" />
 <g id="visible-image-dog">
@@ -152,82 +152,82 @@
 </g>
 </g>
 
-<rect x="202" y="90" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="238" y="90" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="274" y="90" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="202" y="126" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="238" y="126" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="310" y="126" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="238" y="162" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="274" y="162" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="310" y="162" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="202" y="198" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="274" y="198" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="310" y="198" width="36" height="36" rx="0" fill="#E5EAED" stroke="#FFFFFF" stroke-width="2"/>
-<rect x="203" y="163" width="34" height="34" rx="0" fill="none" stroke="#12685F" stroke-width="3"/>
-<rect x="311" y="91" width="34" height="34" rx="0" fill="none" stroke="#12685F" stroke-width="3"/>
-<rect x="239" y="199" width="34" height="34" rx="0" fill="none" stroke="#12685F" stroke-width="3"/>
-<rect x="275" y="127" width="34" height="34" rx="0" fill="none" stroke="#12685F" stroke-width="3"/>
+<rect x="202" y="90" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="238" y="90" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="274" y="90" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="202" y="126" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="238" y="126" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="310" y="126" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="238" y="162" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="274" y="162" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="310" y="162" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="202" y="198" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="274" y="198" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="310" y="198" width="36" height="36" rx="0" fill="#CFCECE" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="203" y="163" width="34" height="34" rx="0" fill="none" stroke="#014E31" stroke-width="3"/>
+<rect x="311" y="91" width="34" height="34" rx="0" fill="none" stroke="#014E31" stroke-width="3"/>
+<rect x="239" y="199" width="34" height="34" rx="0" fill="none" stroke="#014E31" stroke-width="3"/>
+<rect x="275" y="127" width="34" height="34" rx="0" fill="none" stroke="#014E31" stroke-width="3"/>
 </g>
 <g id="encode-visible-patches">
-<path d="M351 162 L351 162 L376 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="373,155 373,169 386,162" fill="#183342" stroke="none" stroke-width="0"/>
-<text x="487" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#12685F">Visible only</text>
-<polygon points="390,61 533,99 533,225 390,263" fill="#CEEBE5" stroke="#12685F" stroke-width="2.5"/>
-<text x="461" y="155" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#12685F">ViT</text>
-<text x="461" y="190" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#12685F">Encoder</text>
-<path d="M538 162 L538 162 L556 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="553,155 553,169 566,162" fill="#183342" stroke="none" stroke-width="0"/>
-<rect x="571" y="92" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="571" y="128" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="571" y="164" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="571" y="200" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
+<path d="M351 162 L351 162 L376 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="373,155 373,169 386,162" fill="#161616" stroke="none" stroke-width="0"/>
+<text x="487" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#014E31">Visible only</text>
+<polygon points="390,61 533,99 533,225 390,263" fill="#1F7B42" stroke="#014E31" stroke-width="2.5"/>
+<text x="461" y="155" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">ViT</text>
+<text x="461" y="190" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Encoder</text>
+<path d="M538 162 L538 162 L556 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="553,155 553,169 566,162" fill="#161616" stroke="none" stroke-width="0"/>
+<rect x="571" y="92" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="571" y="128" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="571" y="164" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="571" y="200" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
 </g>
 <g id="restore-patch-order">
-<path d="M607 162 L607 162 L630 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="627,155 627,169 640,162" fill="#183342" stroke="none" stroke-width="0"/>
-<text x="712" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#183342">Mask tokens</text>
-<text x="712" y="69" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#183342">Restore order</text>
-<rect x="645" y="92" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="661" cy="108" r="4.5" fill="#995414"/>
-<rect x="681" y="92" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="697" cy="108" r="4.5" fill="#995414"/>
-<rect x="717" y="92" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="733" cy="108" r="4.5" fill="#995414"/>
-<rect x="753" y="92" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="645" y="128" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="661" cy="144" r="4.5" fill="#995414"/>
-<rect x="681" y="128" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="697" cy="144" r="4.5" fill="#995414"/>
-<rect x="717" y="128" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="753" y="128" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="769" cy="144" r="4.5" fill="#995414"/>
-<rect x="645" y="164" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="681" y="164" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="697" cy="180" r="4.5" fill="#995414"/>
-<rect x="717" y="164" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="733" cy="180" r="4.5" fill="#995414"/>
-<rect x="753" y="164" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="769" cy="180" r="4.5" fill="#995414"/>
-<rect x="645" y="200" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="661" cy="216" r="4.5" fill="#995414"/>
-<rect x="681" y="200" width="32" height="32" rx="3" fill="#5CB4A3" stroke="#12685F" stroke-width="2"/>
-<rect x="717" y="200" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="733" cy="216" r="4.5" fill="#995414"/>
-<rect x="753" y="200" width="32" height="32" rx="3" fill="#FFE4BB" stroke="#C87C2E" stroke-width="2"/>
-<circle cx="769" cy="216" r="4.5" fill="#995414"/>
+<path d="M607 162 L607 162 L630 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="627,155 627,169 640,162" fill="#161616" stroke="none" stroke-width="0"/>
+<text x="712" y="37" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#161616">Mask tokens</text>
+<text x="712" y="69" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#161616">Restore order</text>
+<rect x="645" y="92" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="661" cy="108" r="4.5" fill="#161616"/>
+<rect x="681" y="92" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="697" cy="108" r="4.5" fill="#161616"/>
+<rect x="717" y="92" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="733" cy="108" r="4.5" fill="#161616"/>
+<rect x="753" y="92" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="645" y="128" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="661" cy="144" r="4.5" fill="#161616"/>
+<rect x="681" y="128" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="697" cy="144" r="4.5" fill="#161616"/>
+<rect x="717" y="128" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="753" y="128" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="769" cy="144" r="4.5" fill="#161616"/>
+<rect x="645" y="164" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="681" y="164" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="697" cy="180" r="4.5" fill="#161616"/>
+<rect x="717" y="164" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="733" cy="180" r="4.5" fill="#161616"/>
+<rect x="753" y="164" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="769" cy="180" r="4.5" fill="#161616"/>
+<rect x="645" y="200" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="661" cy="216" r="4.5" fill="#161616"/>
+<rect x="681" y="200" width="32" height="32" rx="3" fill="#1F7B42" stroke="#014E31" stroke-width="2"/>
+<rect x="717" y="200" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="733" cy="216" r="4.5" fill="#161616"/>
+<rect x="753" y="200" width="32" height="32" rx="3" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<circle cx="769" cy="216" r="4.5" fill="#161616"/>
 </g>
 <g id="decode-all-patches">
-<path d="M790 162 L790 162 L811 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="808,155 808,169 821,162" fill="#183342" stroke="none" stroke-width="0"/>
-<polygon points="825,115 939,87 939,237 825,209" fill="#DFE9FA" stroke="#38557F" stroke-width="2.5"/>
-<text x="882" y="155" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#253F67">ViT</text>
-<text x="882" y="189" font-family="Calibri" font-size="29" font-weight="bold" text-anchor="middle" fill="#253F67">Decoder</text>
-<path d="M944 162 L944 162 L964 162" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="961,155 961,169 974,162" fill="#183342" stroke="none" stroke-width="0"/>
+<path d="M790 162 L790 162 L811 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="808,155 808,169 821,162" fill="#161616" stroke="none" stroke-width="0"/>
+<polygon points="825,115 939,87 939,237 825,209" fill="#525252" stroke="#161616" stroke-width="2.5"/>
+<text x="882" y="155" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#FFFFFF">ViT</text>
+<text x="882" y="189" font-family="Calibri" font-size="29" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Decoder</text>
+<path d="M944 162 L944 162 L964 162" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="961,155 961,169 974,162" fill="#161616" stroke="none" stroke-width="0"/>
 </g>
 <g id="pixel-predictions">
-<text x="1051" y="57" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#183342">Predictions</text>
+<text x="1051" y="57" font-family="Calibri" font-size="30" font-weight="bold" text-anchor="middle" fill="#161616">Predictions</text>
 <g id="predicted-image">
 <rect x="979.0" y="90.0" width="144.0" height="144.0" fill="#F7F7F7" />
 <g id="predicted-image-dog">
@@ -291,46 +291,46 @@
 </g>
 </g>
 
-<rect x="979" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1015" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1051" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1087" y="90" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="979" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1015" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1051" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1087" y="126" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="979" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1015" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1051" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1087" y="162" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="979" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1015" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1051" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="1087" y="198" width="36" height="36" rx="0" fill="none" stroke="#A4B1BD" stroke-width="1"/>
-<rect x="980.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1016.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1052.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="980.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1016.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1088.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1016.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1052.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1088.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="980.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1052.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
-<rect x="1088.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#C87C2E" stroke-width="2"/>
+<rect x="979" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1015" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1051" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1087" y="90" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="979" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1015" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1051" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1087" y="126" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="979" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1015" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1051" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1087" y="162" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="979" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1015" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1051" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="1087" y="198" width="36" height="36" rx="0" fill="none" stroke="#525252" stroke-width="1"/>
+<rect x="980.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1016.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1052.5" y="91.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="980.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1016.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1088.5" y="127.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1016.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1052.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1088.5" y="163.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="980.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1052.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
+<rect x="1088.5" y="199.5" width="33" height="33" rx="0" fill="none" stroke="#8A3800" stroke-width="2"/>
 </g>
 <g id="masked-pixel-loss">
-<rect x="822" y="282" width="301" height="93" rx="12" fill="#FFF2DE" stroke="#BC742B" stroke-width="2.5"/>
-<text x="972" y="321" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#995414">Pixel MSE</text>
-<text x="972" y="355" font-family="Calibri" font-size="27" font-weight="bold" text-anchor="middle" fill="#995414">Masked patches only</text>
-<path d="M1051 239 L1051 270" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="1044,267 1058,267 1051,280" fill="#183342" stroke="none" stroke-width="0"/>
-<path d="M82 239 L82 354 L806 354" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="803,347 803,361 816,354" fill="#183342" stroke="none" stroke-width="0"/>
-<text x="352" y="345" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#183342">Original patch pixels</text>
-<path d="M274 239 L274 302 L806 302" stroke="#183342" stroke-width="3" fill="none"/>
-<polygon points="803,295 803,309 816,302" fill="#183342" stroke="none" stroke-width="0"/>
-<text x="404" y="291" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#183342">Binary mask</text>
+<rect x="822" y="282" width="301" height="93" rx="12" fill="#FFFFFF" stroke="#8A3800" stroke-width="2.5"/>
+<text x="972" y="321" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#161616">Pixel MSE</text>
+<text x="972" y="355" font-family="Calibri" font-size="27" font-weight="bold" text-anchor="middle" fill="#161616">Masked patches only</text>
+<path d="M1051 239 L1051 270" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="1044,267 1058,267 1051,280" fill="#161616" stroke="none" stroke-width="0"/>
+<path d="M82 239 L82 354 L806 354" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="803,347 803,361 816,354" fill="#161616" stroke="none" stroke-width="0"/>
+<text x="352" y="345" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#161616">Original patch pixels</text>
+<path d="M274 239 L274 302 L806 302" stroke="#161616" stroke-width="3" fill="none"/>
+<polygon points="803,295 803,309 816,302" fill="#161616" stroke="none" stroke-width="0"/>
+<text x="404" y="291" font-family="Calibri" font-size="27" font-weight="normal" text-anchor="middle" fill="#161616">Binary mask</text>
 </g>
 </svg>

@@ -26,7 +26,7 @@ description: 製作論文簡報與研究方法報告，直接繪製論文框架�
 
 預設聽眾熟悉同領域的常用運算。製作 Method Detail 時，先寫出每頁要回答的研究問題和一句核心主張，再選圖。若省略某項操作的細節仍能解釋貢獻，圖中標出操作名稱即可。依[方法流程圖規則](references/method-diagrams.md#method-detail-選材與驗收)逐頁檢查選材和條列。
 
-論文框架圖、模型架構、模組細節與資料轉換由 `presentation` 直接繪製 SVG。先讀[方法流程圖規則](references/method-diagrams.md)和[框架圖繪製規則](references/framework-overview.md)。一般系統架構、實驗流程與條件判斷才交給 [diagram-design](../diagram-design/SKILL.md)。
+論文框架圖、模型架構、模組細節與資料轉換由 `presentation` 直接繪製 SVG。先讀[方法流程圖規則](references/method-diagrams.md)和[框架圖繪製規則](references/framework-overview.md)，依[方法流程圖配色](references/diagram-colors.md)選色。一般系統架構、實驗流程與條件判斷才交給 [diagram-design](../diagram-design/SKILL.md)。
 
 獨立方法報告可直接從 Method Overview 開始。局部修改既有簡報時，維持使用者指定的範圍。
 

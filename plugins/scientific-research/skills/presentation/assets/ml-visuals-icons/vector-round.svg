@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1074" height="177" viewBox="-4 -4 358 59" role="img" aria-labelledby="vector-round-title vector-round-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="vector-round-title">七格圓角向量</title>
-<desc id="vector-round-source">Adapted from dair.ai, ML Visuals, slide 4. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="350" height="51" rx="9" fill="#E8F1F6" stroke="#385364" stroke-width="2.1"/>
-<path d="M50 0 v51 M100 0 v51 M150 0 v51 M200 0 v51 M250 0 v51 M300 0 v51" stroke="#385364" stroke-width="1.85" fill="none"/>
+<desc id="vector-round-source">Adapted from dair.ai, ML Visuals, slide 4. Geometry redrawn.</desc>
+<rect x="0" y="0" width="350" height="51" rx="9" fill="#3290CB" stroke="#161616" stroke-width="2.1"/>
+<path d="M50 0 v51 M100 0 v51 M150 0 v51 M200 0 v51 M250 0 v51 M300 0 v51" stroke="#161616" stroke-width="1.85" fill="none"/>
 </svg>

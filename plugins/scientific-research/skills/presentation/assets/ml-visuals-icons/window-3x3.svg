@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="504" height="504" viewBox="-4 -4 168 168" role="img" aria-labelledby="window-3x3-title window-3x3-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="window-3x3-title">卷積視窗</title>
-<desc id="window-3x3-source">Adapted from dair.ai, ML Visuals, slide 29. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="48" height="16" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
-<rect x="48" y="0" width="112" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="16" width="48" height="16" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
-<rect x="48" y="16" width="112" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="32" width="48" height="16" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
-<rect x="48" y="32" width="112" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="48" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="64" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="80" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="96" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="112" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="128" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="144" width="160" height="16" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
-<rect x="0" y="0" width="160" height="160" rx="0" fill="none" stroke="#536F82" stroke-width="0.8"/>
-<path d="M16 0 v160 M32 0 v160 M48 0 v160 M64 0 v160 M80 0 v160 M96 0 v160 M112 0 v160 M128 0 v160 M144 0 v160 M0 16 h160 M0 32 h160 M0 48 h160 M0 64 h160 M0 80 h160 M0 96 h160 M0 112 h160 M0 128 h160 M0 144 h160" stroke="#536F82" stroke-width="0.8" fill="none"/>
+<desc id="window-3x3-source">Adapted from dair.ai, ML Visuals, slide 29. Geometry redrawn.</desc>
+<rect x="0" y="0" width="48" height="16" rx="0" fill="#6DBFE2" stroke="#161616" stroke-width="0"/>
+<rect x="48" y="0" width="112" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="16" width="48" height="16" rx="0" fill="#6DBFE2" stroke="#161616" stroke-width="0"/>
+<rect x="48" y="16" width="112" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="32" width="48" height="16" rx="0" fill="#6DBFE2" stroke="#161616" stroke-width="0"/>
+<rect x="48" y="32" width="112" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="48" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="64" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="80" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="96" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="112" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="128" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="144" width="160" height="16" rx="0" fill="#F4F4F4" stroke="#161616" stroke-width="0"/>
+<rect x="0" y="0" width="160" height="160" rx="0" fill="none" stroke="#161616" stroke-width="0.8"/>
+<path d="M16 0 v160 M32 0 v160 M48 0 v160 M64 0 v160 M80 0 v160 M96 0 v160 M112 0 v160 M128 0 v160 M144 0 v160 M0 16 h160 M0 32 h160 M0 48 h160 M0 64 h160 M0 80 h160 M0 96 h160 M0 112 h160 M0 128 h160 M0 144 h160" stroke="#161616" stroke-width="0.8" fill="none"/>
 </svg>

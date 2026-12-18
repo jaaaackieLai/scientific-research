@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1185" height="474" viewBox="-4 -4 395 158" role="img" aria-labelledby="decoder-scales-title decoder-scales-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="decoder-scales-title">解碼器特徵尺寸</title>
-<desc id="decoder-scales-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn with a muted palette.</desc>
+<desc id="decoder-scales-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn.</desc>
 <g id="scale-1">
-<path d="M0 71 L10 61 L19 61 L9 71 Z" stroke="#385364" stroke-width="1.45" fill="#EFF5FA"/>
-<path d="M9 71 L19 61 L19 79 L9 89 Z" stroke="#385364" stroke-width="1.45" fill="#8EAFCA"/>
-<rect x="0" y="71" width="9" height="18" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M0 71 L10 61 L19 61 L9 71 Z" stroke="#161616" stroke-width="1.45" fill="#6DBFE2"/>
+<path d="M9 71 L19 61 L19 79 L9 89 Z" stroke="#161616" stroke-width="1.45" fill="#23629E"/>
+<rect x="0" y="71" width="9" height="18" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
 </g>
-<path d="M24 75 L52.5 75" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M55 75 L50 72.5 L50 77.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
+<path d="M24 75 L52.5 75" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M55 75 L50 72.5 L50 77.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
 <g id="scale-2">
-<path d="M60 67.5 L77 50.5 L86 50.5 L69 67.5 Z" stroke="#385364" stroke-width="1.45" fill="#EFF5FA"/>
-<path d="M69 67.5 L86 50.5 L86 82.5 L69 99.5 Z" stroke="#385364" stroke-width="1.45" fill="#8EAFCA"/>
-<rect x="60" y="67.5" width="9" height="32" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M60 67.5 L77 50.5 L86 50.5 L69 67.5 Z" stroke="#161616" stroke-width="1.45" fill="#6DBFE2"/>
+<path d="M69 67.5 L86 50.5 L86 82.5 L69 99.5 Z" stroke="#161616" stroke-width="1.45" fill="#23629E"/>
+<rect x="60" y="67.5" width="9" height="32" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
 </g>
-<path d="M91 75 L124.5 75" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M127 75 L122 72.5 L122 77.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
+<path d="M91 75 L124.5 75" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M127 75 L122 72.5 L122 77.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
 <g id="scale-3">
-<path d="M132 64 L159 37 L169 37 L142 64 Z" stroke="#385364" stroke-width="1.45" fill="#EFF5FA"/>
-<path d="M142 64 L169 37 L169 86 L142 113 Z" stroke="#385364" stroke-width="1.45" fill="#8EAFCA"/>
-<rect x="132" y="64" width="10" height="49" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M132 64 L159 37 L169 37 L142 64 Z" stroke="#161616" stroke-width="1.45" fill="#6DBFE2"/>
+<path d="M142 64 L169 37 L169 86 L142 113 Z" stroke="#161616" stroke-width="1.45" fill="#23629E"/>
+<rect x="132" y="64" width="10" height="49" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
 </g>
-<path d="M174 75 L210.5 75" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M213 75 L208 72.5 L208 77.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
+<path d="M174 75 L210.5 75" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M213 75 L208 72.5 L208 77.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
 <g id="scale-4">
-<path d="M218 59 L255 22 L266 22 L229 59 Z" stroke="#385364" stroke-width="1.45" fill="#EFF5FA"/>
-<path d="M229 59 L266 22 L266 91 L229 128 Z" stroke="#385364" stroke-width="1.45" fill="#8EAFCA"/>
-<rect x="218" y="59" width="11" height="69" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M218 59 L255 22 L266 22 L229 59 Z" stroke="#161616" stroke-width="1.45" fill="#6DBFE2"/>
+<path d="M229 59 L266 22 L266 91 L229 128 Z" stroke="#161616" stroke-width="1.45" fill="#23629E"/>
+<rect x="218" y="59" width="11" height="69" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
 </g>
-<path d="M271 75 L314.5 75" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M317 75 L312 72.5 L312 77.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
+<path d="M271 75 L314.5 75" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M317 75 L312 72.5 L312 77.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
 <g id="scale-5">
-<path d="M322 52 L374 0 L386 0 L334 52 Z" stroke="#385364" stroke-width="1.45" fill="#EFF5FA"/>
-<path d="M334 52 L386 0 L386 98 L334 150 Z" stroke="#385364" stroke-width="1.45" fill="#8EAFCA"/>
-<rect x="322" y="52" width="12" height="98" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M322 52 L374 0 L386 0 L334 52 Z" stroke="#161616" stroke-width="1.45" fill="#6DBFE2"/>
+<path d="M334 52 L386 0 L386 98 L334 150 Z" stroke="#161616" stroke-width="1.45" fill="#23629E"/>
+<rect x="322" y="52" width="12" height="98" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
 </g>
 </svg>

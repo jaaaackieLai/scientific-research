@@ -4,16 +4,15 @@
 <!-- Implementation: https://github.com/microsoft/Swin-Transformer/tree/f82860bfb5225915aca09c3227159ee9e1df874d -->
 <rect x="0" y="0" width="1133" height="389" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
 <g id="stage-3-detail-leaders">
-<polygon points="616,152 734,152 1126,186 7,186" fill="#E6F4F3" stroke="none" stroke-width="2"/>
-<rect x="6" y="186" width="1121" height="198" rx="9" fill="#FAFDFC" stroke="#66A6A3" stroke-width="1.7"/>
-<line x1="616" y1="152" x2="12" y2="186" stroke="#66A6A3" stroke-width="1.7"/>
-<line x1="734" y1="152" x2="1121" y2="186" stroke="#66A6A3" stroke-width="1.7"/>
-<rect x="616" y="3" width="118" height="155" rx="8" fill="#E6F4F3" stroke="#66A6A3" stroke-width="1.7"/>
-<rect x="277" y="169" width="579" height="34" rx="10" fill="#FAFDFC" stroke="none" stroke-width="0"/>
-<text x="566.5" y="194" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="27" fill="#116E72">Swin block pair   •   7 × 7 windows   •   3-token shift</text>
+<polygon points="619,156 731,156 1118,173 15,173" fill="#F4F4F4" stroke="none" stroke-width="2"/>
+<rect x="6" y="173" width="1121" height="211" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.7"/>
+<line x1="619" y1="156" x2="15" y2="173" stroke="#525252" stroke-width="1.7"/>
+<line x1="731" y1="156" x2="1118" y2="173" stroke="#525252" stroke-width="1.7"/>
+<rect x="616" y="3" width="118" height="155" rx="8" fill="#F4F4F4" stroke="#525252" stroke-width="1.7"/>
+<text x="566.5" y="198" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="27" fill="#163973">Swin block pair   •   7 × 7 windows   •   3-token shift</text>
 </g>
 <g id="image-to-patch-embedding">
-<text x="53" y="27" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="27" fill="#116E72">Input</text>
+<text x="53" y="27" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="27" fill="#163973">Input</text>
 <g id="input-image">
 <rect x="9.0" y="33.0" width="88.0" height="88.0" fill="#F7F7F7" />
 <g id="input-image-dog">
@@ -77,21 +76,21 @@
 </g>
 </g>
 
-<text x="53" y="147" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">224²</text>
-<line x1="100" y1="78" x2="118" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="128,78 117.0,72.5 117.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="130" y="21" width="104" height="114" rx="8" fill="#F0F4F8" stroke="#688497" stroke-width="1.8"/>
-<text x="182" y="56" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">4 × 4</text>
-<text x="182" y="88" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">patch</text>
-<text x="182" y="120" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">embed</text>
-<line x1="235" y1="78" x2="269" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="279,78 268.0,72.5 268.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
+<text x="53" y="147" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">224²</text>
+<line x1="100" y1="78" x2="118" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="128,78 117.0,72.5 117.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="130" y="21" width="104" height="114" rx="8" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="182" y="56" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">4 × 4</text>
+<text x="182" y="88" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">patch</text>
+<text x="182" y="120" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">embed</text>
+<line x1="235" y1="78" x2="269" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="279,78 268.0,72.5 268.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
 </g>
 <g id="stage-1">
-<text x="326" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#116E72">1 pair</text>
-<polygon points="285.5,41.25 290.5,38.75 366.5,38.75 361.5,41.25" fill="#C3E4DD" stroke="#116E72" stroke-width="1.6"/>
-<polygon points="361.5,41.25 366.5,38.75 366.5,114.75 361.5,117.25" fill="#5FA4A1" stroke="#116E72" stroke-width="1.6"/>
-<rect x="285.5" y="41.25" width="76" height="76" rx="0" fill="#98CFC8" stroke="#116E72" stroke-width="1.8"/>
+<text x="326" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#163973">1 pair</text>
+<polygon points="285.5,41.25 290.5,38.75 366.5,38.75 361.5,41.25" fill="#6DBFE2" stroke="#163973" stroke-width="1.6"/>
+<polygon points="361.5,41.25 366.5,38.75 366.5,114.75 361.5,117.25" fill="#23629E" stroke="#163973" stroke-width="1.6"/>
+<rect x="285.5" y="41.25" width="76" height="76" rx="0" fill="#3290CB" stroke="#163973" stroke-width="1.8"/>
 <line x1="295.0" y1="41.25" x2="295.0" y2="117.25" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="285.5" y1="50.75" x2="361.5" y2="50.75" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="304.5" y1="41.25" x2="304.5" y2="117.25" stroke="#FFFFFF" stroke-width="1.2"/>
@@ -106,94 +105,94 @@
 <line x1="285.5" y1="98.25" x2="361.5" y2="98.25" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="352.0" y1="41.25" x2="352.0" y2="117.25" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="285.5" y1="107.75" x2="361.5" y2="107.75" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="326" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">56² × 96</text>
+<text x="326" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">56² × 96</text>
 </g>
 <g id="patch-merge-1">
-<text x="416" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">Patch</text>
-<line x1="384" y1="78" x2="438" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="448,78 437.0,72.5 437.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
-<text x="416" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">merge</text>
+<text x="416" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">Patch</text>
+<line x1="384" y1="78" x2="438" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="448,78 437.0,72.5 437.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
+<text x="416" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">merge</text>
 </g>
 <g id="stage-2">
-<text x="501" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#116E72">1 pair</text>
-<polygon points="467.0,51.5 477.0,46.5 535.0,46.5 525.0,51.5" fill="#C3E4DD" stroke="#116E72" stroke-width="1.6"/>
-<polygon points="525.0,51.5 535.0,46.5 535.0,104.5 525.0,109.5" fill="#5FA4A1" stroke="#116E72" stroke-width="1.6"/>
-<rect x="467.0" y="51.5" width="58" height="58" rx="0" fill="#98CFC8" stroke="#116E72" stroke-width="1.8"/>
+<text x="501" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#163973">1 pair</text>
+<polygon points="467.0,51.5 477.0,46.5 535.0,46.5 525.0,51.5" fill="#6DBFE2" stroke="#163973" stroke-width="1.6"/>
+<polygon points="525.0,51.5 535.0,46.5 535.0,104.5 525.0,109.5" fill="#23629E" stroke="#163973" stroke-width="1.6"/>
+<rect x="467.0" y="51.5" width="58" height="58" rx="0" fill="#3290CB" stroke="#163973" stroke-width="1.8"/>
 <line x1="481.5" y1="51.5" x2="481.5" y2="109.5" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="467.0" y1="66.0" x2="525.0" y2="66.0" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="496.0" y1="51.5" x2="496.0" y2="109.5" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="467.0" y1="80.5" x2="525.0" y2="80.5" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="510.5" y1="51.5" x2="510.5" y2="109.5" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="467.0" y1="95.0" x2="525.0" y2="95.0" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="501" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">28² × 192</text>
+<text x="501" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">28² × 192</text>
 </g>
 <g id="patch-merge-2">
-<text x="576" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">Patch</text>
-<line x1="544" y1="78" x2="598" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="608,78 597.0,72.5 597.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
-<text x="576" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">merge</text>
+<text x="576" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">Patch</text>
+<line x1="544" y1="78" x2="598" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="608,78 597.0,72.5 597.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
+<text x="576" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">merge</text>
 </g>
 <g id="stage-3">
-<text x="675" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#116E72">3 pairs</text>
-<polygon points="643.5,61.5 663.5,51.5 706.5,51.5 686.5,61.5" fill="#C3E4DD" stroke="#116E72" stroke-width="1.6"/>
-<polygon points="686.5,61.5 706.5,51.5 706.5,94.5 686.5,104.5" fill="#5FA4A1" stroke="#116E72" stroke-width="1.6"/>
-<rect x="643.5" y="61.5" width="43" height="43" rx="0" fill="#98CFC8" stroke="#116E72" stroke-width="1.8"/>
+<text x="675" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#163973">3 pairs</text>
+<polygon points="643.5,61.5 663.5,51.5 706.5,51.5 686.5,61.5" fill="#6DBFE2" stroke="#163973" stroke-width="1.6"/>
+<polygon points="686.5,61.5 706.5,51.5 706.5,94.5 686.5,104.5" fill="#23629E" stroke="#163973" stroke-width="1.6"/>
+<rect x="643.5" y="61.5" width="43" height="43" rx="0" fill="#3290CB" stroke="#163973" stroke-width="1.8"/>
 <line x1="665.0" y1="61.5" x2="665.0" y2="104.5" stroke="#FFFFFF" stroke-width="1.2"/>
 <line x1="643.5" y1="83.0" x2="686.5" y2="83.0" stroke="#FFFFFF" stroke-width="1.2"/>
-<text x="675" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">14² × 384</text>
+<text x="675" y="148" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">14² × 384</text>
 </g>
 <g id="patch-merge-3">
-<text x="774" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">Patch</text>
-<line x1="742" y1="78" x2="796" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="806,78 795.0,72.5 795.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
-<text x="774" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">merge</text>
+<text x="774" y="63" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">Patch</text>
+<line x1="742" y1="78" x2="796" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="806,78 795.0,72.5 795.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
+<text x="774" y="110" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">merge</text>
 </g>
 <g id="stage-4">
-<text x="850" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">2 blocks</text>
-<polygon points="814.0,72.0 854.0,52.0 886.0,52.0 846.0,72.0" fill="#C3E4DD" stroke="#116E72" stroke-width="1.6"/>
-<polygon points="846.0,72.0 886.0,52.0 886.0,84.0 846.0,104.0" fill="#5FA4A1" stroke="#116E72" stroke-width="1.6"/>
-<rect x="814.0" y="72.0" width="32" height="32" rx="0" fill="#98CFC8" stroke="#116E72" stroke-width="1.8"/>
-<text x="854" y="126" font-family="Calibri" font-size="27" text-anchor="middle" fill="#116E72">No shift</text>
-<text x="850" y="153" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#183247">7² × 768</text>
+<text x="850" y="30" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">2 blocks</text>
+<polygon points="814.0,72.0 854.0,52.0 886.0,52.0 846.0,72.0" fill="#6DBFE2" stroke="#163973" stroke-width="1.6"/>
+<polygon points="846.0,72.0 886.0,52.0 886.0,84.0 846.0,104.0" fill="#23629E" stroke="#163973" stroke-width="1.6"/>
+<rect x="814.0" y="72.0" width="32" height="32" rx="0" fill="#3290CB" stroke="#163973" stroke-width="1.8"/>
+<text x="854" y="124" font-family="Calibri" font-size="27" text-anchor="middle" fill="#163973">No shift</text>
+<text x="850" y="150" text-anchor="middle" font-family="Calibri" font-weight="normal" font-size="27" fill="#161616">7² × 768</text>
 </g>
 <g id="classifier">
-<line x1="893" y1="78" x2="929" y2="78" stroke="#183247" stroke-width="2.8"/>
-<polygon points="939,78 928.0,72.5 928.0,83.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="941" y="5" width="185" height="101" rx="9" fill="#F0F4F8" stroke="#688497" stroke-width="1.8"/>
-<text x="1033.5" y="33" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">LN</text>
-<text x="1033.5" y="65" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">Avg pool</text>
-<text x="1033.5" y="97" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">Linear</text>
-<line x1="1033.5" y1="106" x2="1033.5" y2="116" stroke="#183247" stroke-width="2.8"/>
-<polygon points="1033.5,126 1028.0,115.0 1039.0,115.0" fill="#183247" stroke="none" stroke-width="2"/>
-<text x="1033.5" y="151" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#116E72">Class logits</text>
+<line x1="893" y1="78" x2="929" y2="78" stroke="#161616" stroke-width="2.8"/>
+<polygon points="939,78 928.0,72.5 928.0,83.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="941" y="5" width="185" height="101" rx="9" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="1033.5" y="33" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">LN</text>
+<text x="1033.5" y="65" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">Avg pool</text>
+<text x="1033.5" y="97" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">Linear</text>
+<line x1="1033.5" y1="106" x2="1033.5" y2="116" stroke="#161616" stroke-width="2.8"/>
+<polygon points="1033.5,126 1028.0,115.0 1039.0,115.0" fill="#161616" stroke="none" stroke-width="2"/>
+<text x="1033.5" y="151" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#163973">Class logits</text>
 </g>
 <g id="regular-block">
-<circle cx="20" cy="296" r="3.7" fill="#183247" stroke="none" stroke-width="2"/>
-<polyline points="20,296 20,209 304,209 304,255" fill="none" stroke="#183247" stroke-width="2.4"/>
-<line x1="304" y1="255" x2="304" y2="269" stroke="#183247" stroke-width="2.8"/>
-<polygon points="304,279 298.5,268.0 309.5,268.0" fill="#183247" stroke="none" stroke-width="2"/>
-<circle cx="304" cy="296" r="16" fill="#FFFFFF" stroke="#183247" stroke-width="2.4"/>
-<line x1="296" y1="296" x2="312" y2="296" stroke="#183247" stroke-width="2.6"/>
-<line x1="304" y1="288" x2="304" y2="304" stroke="#183247" stroke-width="2.6"/>
-<circle cx="335" cy="296" r="3.7" fill="#183247" stroke="none" stroke-width="2"/>
-<polyline points="335,296 335,209 533,209 533,255" fill="none" stroke="#183247" stroke-width="2.4"/>
-<line x1="533" y1="255" x2="533" y2="269" stroke="#183247" stroke-width="2.8"/>
-<polygon points="533,279 527.5,268.0 538.5,268.0" fill="#183247" stroke="none" stroke-width="2"/>
-<circle cx="533" cy="296" r="16" fill="#FFFFFF" stroke="#183247" stroke-width="2.4"/>
-<line x1="525" y1="296" x2="541" y2="296" stroke="#183247" stroke-width="2.6"/>
-<line x1="533" y1="288" x2="533" y2="304" stroke="#183247" stroke-width="2.6"/>
-<line x1="12" y1="296" x2="29" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="39,296 28.0,290.5 28.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="40" y="270" width="51" height="52" rx="7" fill="#E7EEF4" stroke="#688497" stroke-width="1.8"/>
-<text x="65.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">LN</text>
-<line x1="92" y1="296" x2="103" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="113,296 102.0,290.5 102.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
+<circle cx="20" cy="296" r="3.7" fill="#161616" stroke="none" stroke-width="2"/>
+<polyline points="20,296 20,211 304,211 304,255" fill="none" stroke="#161616" stroke-width="2.4"/>
+<line x1="304" y1="255" x2="304" y2="269" stroke="#161616" stroke-width="2.8"/>
+<polygon points="304,279 298.5,268.0 309.5,268.0" fill="#161616" stroke="none" stroke-width="2"/>
+<circle cx="304" cy="296" r="16" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/>
+<line x1="296" y1="296" x2="312" y2="296" stroke="#161616" stroke-width="2.6"/>
+<line x1="304" y1="288" x2="304" y2="304" stroke="#161616" stroke-width="2.6"/>
+<circle cx="335" cy="296" r="3.7" fill="#161616" stroke="none" stroke-width="2"/>
+<polyline points="335,296 335,211 533,211 533,255" fill="none" stroke="#161616" stroke-width="2.4"/>
+<line x1="533" y1="255" x2="533" y2="269" stroke="#161616" stroke-width="2.8"/>
+<polygon points="533,279 527.5,268.0 538.5,268.0" fill="#161616" stroke="none" stroke-width="2"/>
+<circle cx="533" cy="296" r="16" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/>
+<line x1="525" y1="296" x2="541" y2="296" stroke="#161616" stroke-width="2.6"/>
+<line x1="533" y1="288" x2="533" y2="304" stroke="#161616" stroke-width="2.6"/>
+<line x1="12" y1="296" x2="29" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="39,296 28.0,290.5 28.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="40" y="270" width="51" height="52" rx="7" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="65.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">LN</text>
+<line x1="92" y1="296" x2="103" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="113,296 102.0,290.5 102.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
 <g id="regular-window-attention">
-<rect x="114" y="220" width="156" height="153" rx="8" fill="#EAF7F5" stroke="#116E72" stroke-width="2"/>
-<rect x="136" y="228" width="56" height="56" rx="0" fill="#80CBC5" stroke="none" stroke-width="2"/>
-<rect x="192" y="228" width="56" height="56" rx="0" fill="#F4CF83" stroke="none" stroke-width="2"/>
-<rect x="136" y="284" width="56" height="56" rx="0" fill="#A8BCED" stroke="none" stroke-width="2"/>
-<rect x="192" y="284" width="56" height="56" rx="0" fill="#F0AAA0" stroke="none" stroke-width="2"/>
+<rect x="114" y="220" width="156" height="153" rx="8" fill="#FFFFFF" stroke="#163973" stroke-width="2"/>
+<rect x="136" y="228" width="56" height="56" rx="0" fill="#06B6D4" stroke="none" stroke-width="2"/>
+<rect x="192" y="228" width="56" height="56" rx="0" fill="#F0A928" stroke="none" stroke-width="2"/>
+<rect x="136" y="284" width="56" height="56" rx="0" fill="#AA94BE" stroke="none" stroke-width="2"/>
+<rect x="192" y="284" width="56" height="56" rx="0" fill="#EE5396" stroke="none" stroke-width="2"/>
 <line x1="144.0" y1="228" x2="144.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="136" y1="236.0" x2="248" y2="236.0" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="152.0" y1="228" x2="152.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
@@ -220,51 +219,51 @@
 <line x1="136" y1="324.0" x2="248" y2="324.0" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="240.0" y1="228" x2="240.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="136" y1="332.0" x2="248" y2="332.0" stroke="#FFFFFF" stroke-width="0.95"/>
-<rect x="136" y="228" width="112" height="112" rx="0" fill="none" stroke="#183247" stroke-width="2"/>
-<line x1="192" y1="228" x2="192" y2="340" stroke="#183247" stroke-width="2.5"/>
-<line x1="136" y1="284" x2="248" y2="284" stroke="#183247" stroke-width="2.5"/>
-<text x="192" y="367" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#116E72">W-MSA</text>
+<rect x="136" y="228" width="112" height="112" rx="0" fill="none" stroke="#161616" stroke-width="2"/>
+<line x1="192" y1="228" x2="192" y2="340" stroke="#161616" stroke-width="2.5"/>
+<line x1="136" y1="284" x2="248" y2="284" stroke="#161616" stroke-width="2.5"/>
+<text x="192" y="367" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#163973">W-MSA</text>
 </g>
-<line x1="271" y1="296" x2="277" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="287,296 276.0,290.5 276.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<line x1="320" y1="296" x2="344" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="354,296 343.0,290.5 343.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="355" y="270" width="51" height="52" rx="7" fill="#E7EEF4" stroke="#688497" stroke-width="1.8"/>
-<text x="380.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">LN</text>
-<line x1="407" y1="296" x2="416" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="426,296 415.0,290.5 415.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="427" y="270" width="73" height="52" rx="7" fill="#E8E4F6" stroke="#7967A6" stroke-width="1.8"/>
-<text x="463.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">MLP</text>
-<line x1="501" y1="296" x2="506" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="516,296 505.0,290.5 505.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
+<line x1="271" y1="296" x2="277" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="287,296 276.0,290.5 276.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<line x1="320" y1="296" x2="344" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="354,296 343.0,290.5 343.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="355" y="270" width="51" height="52" rx="7" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="380.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">LN</text>
+<line x1="407" y1="296" x2="416" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="426,296 415.0,290.5 415.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="427" y="270" width="73" height="52" rx="7" fill="#CFCECE" stroke="#525252" stroke-width="1.8"/>
+<text x="463.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">MLP</text>
+<line x1="501" y1="296" x2="506" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="516,296 505.0,290.5 505.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
 </g>
 <g id="shifted-block">
-<circle cx="578" cy="296" r="3.7" fill="#183247" stroke="none" stroke-width="2"/>
-<polyline points="578,296 578,209 862,209 862,255" fill="none" stroke="#183247" stroke-width="2.4"/>
-<line x1="862" y1="255" x2="862" y2="269" stroke="#183247" stroke-width="2.8"/>
-<polygon points="862,279 856.5,268.0 867.5,268.0" fill="#183247" stroke="none" stroke-width="2"/>
-<circle cx="862" cy="296" r="16" fill="#FFFFFF" stroke="#183247" stroke-width="2.4"/>
-<line x1="854" y1="296" x2="870" y2="296" stroke="#183247" stroke-width="2.6"/>
-<line x1="862" y1="288" x2="862" y2="304" stroke="#183247" stroke-width="2.6"/>
-<circle cx="893" cy="296" r="3.7" fill="#183247" stroke="none" stroke-width="2"/>
-<polyline points="893,296 893,209 1091,209 1091,255" fill="none" stroke="#183247" stroke-width="2.4"/>
-<line x1="1091" y1="255" x2="1091" y2="269" stroke="#183247" stroke-width="2.8"/>
-<polygon points="1091,279 1085.5,268.0 1096.5,268.0" fill="#183247" stroke="none" stroke-width="2"/>
-<circle cx="1091" cy="296" r="16" fill="#FFFFFF" stroke="#183247" stroke-width="2.4"/>
-<line x1="1083" y1="296" x2="1099" y2="296" stroke="#183247" stroke-width="2.6"/>
-<line x1="1091" y1="288" x2="1091" y2="304" stroke="#183247" stroke-width="2.6"/>
-<line x1="549" y1="296" x2="587" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="597,296 586.0,290.5 586.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="598" y="270" width="51" height="52" rx="7" fill="#E7EEF4" stroke="#688497" stroke-width="1.8"/>
-<text x="623.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">LN</text>
-<line x1="650" y1="296" x2="661" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="671,296 660.0,290.5 660.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
+<circle cx="578" cy="296" r="3.7" fill="#161616" stroke="none" stroke-width="2"/>
+<polyline points="578,296 578,211 862,211 862,255" fill="none" stroke="#161616" stroke-width="2.4"/>
+<line x1="862" y1="255" x2="862" y2="269" stroke="#161616" stroke-width="2.8"/>
+<polygon points="862,279 856.5,268.0 867.5,268.0" fill="#161616" stroke="none" stroke-width="2"/>
+<circle cx="862" cy="296" r="16" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/>
+<line x1="854" y1="296" x2="870" y2="296" stroke="#161616" stroke-width="2.6"/>
+<line x1="862" y1="288" x2="862" y2="304" stroke="#161616" stroke-width="2.6"/>
+<circle cx="893" cy="296" r="3.7" fill="#161616" stroke="none" stroke-width="2"/>
+<polyline points="893,296 893,211 1091,211 1091,255" fill="none" stroke="#161616" stroke-width="2.4"/>
+<line x1="1091" y1="255" x2="1091" y2="269" stroke="#161616" stroke-width="2.8"/>
+<polygon points="1091,279 1085.5,268.0 1096.5,268.0" fill="#161616" stroke="none" stroke-width="2"/>
+<circle cx="1091" cy="296" r="16" fill="#FFFFFF" stroke="#161616" stroke-width="2.4"/>
+<line x1="1083" y1="296" x2="1099" y2="296" stroke="#161616" stroke-width="2.6"/>
+<line x1="1091" y1="288" x2="1091" y2="304" stroke="#161616" stroke-width="2.6"/>
+<line x1="549" y1="296" x2="587" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="597,296 586.0,290.5 586.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="598" y="270" width="51" height="52" rx="7" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="623.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">LN</text>
+<line x1="650" y1="296" x2="661" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="671,296 660.0,290.5 660.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
 <g id="shifted-window-attention">
-<rect x="672" y="220" width="156" height="153" rx="8" fill="#FFF5EE" stroke="#B9431A" stroke-width="2"/>
-<rect x="694" y="228" width="56" height="56" rx="0" fill="#80CBC5" stroke="none" stroke-width="2"/>
-<rect x="750" y="228" width="56" height="56" rx="0" fill="#F4CF83" stroke="none" stroke-width="2"/>
-<rect x="694" y="284" width="56" height="56" rx="0" fill="#A8BCED" stroke="none" stroke-width="2"/>
-<rect x="750" y="284" width="56" height="56" rx="0" fill="#F0AAA0" stroke="none" stroke-width="2"/>
+<rect x="672" y="220" width="156" height="153" rx="8" fill="#FFFFFF" stroke="#161616" stroke-width="2"/>
+<rect x="694" y="228" width="56" height="56" rx="0" fill="#06B6D4" stroke="none" stroke-width="2"/>
+<rect x="750" y="228" width="56" height="56" rx="0" fill="#F0A928" stroke="none" stroke-width="2"/>
+<rect x="694" y="284" width="56" height="56" rx="0" fill="#AA94BE" stroke="none" stroke-width="2"/>
+<rect x="750" y="284" width="56" height="56" rx="0" fill="#EE5396" stroke="none" stroke-width="2"/>
 <line x1="702.0" y1="228" x2="702.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="694" y1="236.0" x2="806" y2="236.0" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="710.0" y1="228" x2="710.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
@@ -291,27 +290,27 @@
 <line x1="694" y1="324.0" x2="806" y2="324.0" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="798.0" y1="228" x2="798.0" y2="340" stroke="#FFFFFF" stroke-width="0.95"/>
 <line x1="694" y1="332.0" x2="806" y2="332.0" stroke="#FFFFFF" stroke-width="0.95"/>
-<rect x="694" y="228" width="112" height="112" rx="0" fill="none" stroke="#183247" stroke-width="2"/>
-<line x1="718" y1="228" x2="718" y2="340" stroke="#183247" stroke-width="2.5"/>
-<line x1="694" y1="252" x2="806" y2="252" stroke="#183247" stroke-width="2.5"/>
-<line x1="774" y1="228" x2="774" y2="340" stroke="#183247" stroke-width="2.5"/>
-<line x1="694" y1="308" x2="806" y2="308" stroke="#183247" stroke-width="2.5"/>
-<rect x="718" y="252" width="56" height="56" rx="0" fill="none" stroke="#B9431A" stroke-width="4"/>
-<text x="750" y="367" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#B9431A">SW-MSA</text>
+<rect x="694" y="228" width="112" height="112" rx="0" fill="none" stroke="#161616" stroke-width="2"/>
+<line x1="718" y1="228" x2="718" y2="340" stroke="#161616" stroke-width="2.5"/>
+<line x1="694" y1="252" x2="806" y2="252" stroke="#161616" stroke-width="2.5"/>
+<line x1="774" y1="228" x2="774" y2="340" stroke="#161616" stroke-width="2.5"/>
+<line x1="694" y1="308" x2="806" y2="308" stroke="#161616" stroke-width="2.5"/>
+<rect x="718" y="252" width="56" height="56" rx="0" fill="none" stroke="#161616" stroke-width="4"/>
+<text x="750" y="367" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">SW-MSA</text>
 </g>
-<line x1="829" y1="296" x2="835" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="845,296 834.0,290.5 834.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<line x1="878" y1="296" x2="902" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="912,296 901.0,290.5 901.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="913" y="270" width="51" height="52" rx="7" fill="#E7EEF4" stroke="#688497" stroke-width="1.8"/>
-<text x="938.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">LN</text>
-<line x1="965" y1="296" x2="974" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="984,296 973.0,290.5 973.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
-<rect x="985" y="270" width="73" height="52" rx="7" fill="#E8E4F6" stroke="#7967A6" stroke-width="1.8"/>
-<text x="1021.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#183247">MLP</text>
-<line x1="1059" y1="296" x2="1064" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="1074,296 1063.0,290.5 1063.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
+<line x1="829" y1="296" x2="835" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="845,296 834.0,290.5 834.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<line x1="878" y1="296" x2="902" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="912,296 901.0,290.5 901.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="913" y="270" width="51" height="52" rx="7" fill="#FFFFFF" stroke="#525252" stroke-width="1.8"/>
+<text x="938.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">LN</text>
+<line x1="965" y1="296" x2="974" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="984,296 973.0,290.5 973.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
+<rect x="985" y="270" width="73" height="52" rx="7" fill="#CFCECE" stroke="#525252" stroke-width="1.8"/>
+<text x="1021.5" y="306" text-anchor="middle" font-family="Calibri" font-weight="bold" font-size="32" fill="#161616">MLP</text>
+<line x1="1059" y1="296" x2="1064" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="1074,296 1063.0,290.5 1063.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
 </g>
-<line x1="1107" y1="296" x2="1113" y2="296" stroke="#183247" stroke-width="2.8"/>
-<polygon points="1123,296 1112.0,290.5 1112.0,301.5" fill="#183247" stroke="none" stroke-width="2"/>
+<line x1="1107" y1="296" x2="1113" y2="296" stroke="#161616" stroke-width="2.8"/>
+<polygon points="1123,296 1112.0,290.5 1112.0,301.5" fill="#161616" stroke="none" stroke-width="2"/>
 </svg>

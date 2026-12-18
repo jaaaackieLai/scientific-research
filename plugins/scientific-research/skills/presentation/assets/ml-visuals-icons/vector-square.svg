@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="744" height="189" viewBox="-4 -4 248 63" role="img" aria-labelledby="vector-square-title vector-square-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="vector-square-title">五格向量</title>
-<desc id="vector-square-source">Adapted from dair.ai, ML Visuals, slide 5. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="240" height="55" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="2"/>
-<path d="M48 0 v55 M96 0 v55 M144 0 v55 M192 0 v55" stroke="#385364" stroke-width="2" fill="none"/>
+<desc id="vector-square-source">Adapted from dair.ai, ML Visuals, slide 5. Geometry redrawn.</desc>
+<rect x="0" y="0" width="240" height="55" rx="0" fill="#06B6D4" stroke="#161616" stroke-width="2"/>
+<path d="M48 0 v55 M96 0 v55 M144 0 v55 M192 0 v55" stroke="#161616" stroke-width="2" fill="none"/>
 </svg>

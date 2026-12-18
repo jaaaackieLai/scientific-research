@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="690" height="168" viewBox="-4 -4 230 56" role="img" aria-labelledby="basic-neuron-title basic-neuron-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="basic-neuron-title">單一神經元</title>
-<desc id="basic-neuron-source">Adapted from dair.ai, ML Visuals, slide 37. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="10" width="52" height="28" rx="1" fill="#E7ECEF" stroke="#385364" stroke-width="1.8"/>
-<text x="26" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#284354">X</text>
-<path d="M52 24 L83.5 24" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M87 24 L80 20.5 L80 27.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
-<circle cx="111" cy="24" r="23" fill="#E2DEEF" stroke="#385364" stroke-width="1.8"/>
-<path d="M134 24 L165.5 24" stroke="#385364" stroke-width="2" fill="none"/>
-<path d="M169 24 L162 20.5 L162 27.5 Z" stroke="#385364" stroke-width="0" fill="#385364"/>
-<rect x="170" y="10" width="52" height="28" rx="1" fill="#E7ECEF" stroke="#385364" stroke-width="1.8"/>
-<text x="196" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#284354">Y</text>
+<desc id="basic-neuron-source">Adapted from dair.ai, ML Visuals, slide 37. Geometry redrawn.</desc>
+<rect x="0" y="10" width="52" height="28" rx="1" fill="#FFFFFF" stroke="#161616" stroke-width="1.8"/>
+<text x="26" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#161616">X</text>
+<path d="M52 24 L83.5 24" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M87 24 L80 20.5 L80 27.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
+<circle cx="111" cy="24" r="23" fill="#F0A928" stroke="#161616" stroke-width="1.8"/>
+<path d="M134 24 L165.5 24" stroke="#161616" stroke-width="2" fill="none"/>
+<path d="M169 24 L162 20.5 L162 27.5 Z" stroke="#161616" stroke-width="0" fill="#161616"/>
+<rect x="170" y="10" width="52" height="28" rx="1" fill="#FFFFFF" stroke="#161616" stroke-width="1.8"/>
+<text x="196" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#161616">Y</text>
 </svg>

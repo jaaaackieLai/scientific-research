@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="252" height="252" viewBox="-4 -4 84 84" role="img" aria-labelledby="positional-encoding-title positional-encoding-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="positional-encoding-title">位置編碼</title>
-<desc id="positional-encoding-source">Adapted from dair.ai, ML Visuals, slide 10. Geometry redrawn with a muted palette.</desc>
-<circle cx="38" cy="38" r="38" fill="#E0EFEB" stroke="#385364" stroke-width="2.1"/>
-<path d="M1 38 C8 14 25 14 38 38 S68 62 75 38" stroke="#284354" stroke-width="3.1" fill="none"/>
+<desc id="positional-encoding-source">Adapted from dair.ai, ML Visuals, slide 10. Geometry redrawn.</desc>
+<circle cx="38" cy="38" r="38" fill="#FFFFFF" stroke="#161616" stroke-width="2.1"/>
+<path d="M1 38 C8 14 25 14 38 38 S68 62 75 38" stroke="#161616" stroke-width="3.1" fill="none"/>
 </svg>

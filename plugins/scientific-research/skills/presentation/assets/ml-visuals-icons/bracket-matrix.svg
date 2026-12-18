@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="486" height="444" viewBox="-4 -4 162 148" role="img" aria-labelledby="bracket-matrix-title bracket-matrix-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="bracket-matrix-title">括號矩陣</title>
-<desc id="bracket-matrix-source">Adapted from dair.ai, ML Visuals, slide 16. Geometry redrawn with a muted palette.</desc>
-<rect x="17" y="10" width="120" height="120" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
-<path d="M41 10 v120 M65 10 v120 M89 10 v120 M113 10 v120 M17 34 h120 M17 58 h120 M17 82 h120 M17 106 h120" stroke="#385364" stroke-width="1.45" fill="none"/>
-<path d="M13 0 Q0 0 0 18 V122 Q0 140 13 140 M141 0 Q154 0 154 18 V122 Q154 140 141 140" stroke="#385364" stroke-width="2.2" fill="none"/>
+<desc id="bracket-matrix-source">Adapted from dair.ai, ML Visuals, slide 16. Geometry redrawn.</desc>
+<rect x="17" y="10" width="120" height="120" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.45"/>
+<path d="M41 10 v120 M65 10 v120 M89 10 v120 M113 10 v120 M17 34 h120 M17 58 h120 M17 82 h120 M17 106 h120" stroke="#161616" stroke-width="1.45" fill="none"/>
+<path d="M13 0 Q0 0 0 18 V122 Q0 140 13 140 M141 0 Q154 0 154 18 V122 Q154 140 141 140" stroke="#161616" stroke-width="2.2" fill="none"/>
 </svg>

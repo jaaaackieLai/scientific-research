@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="489" height="360" viewBox="-4 -4 163 120" role="img" aria-labelledby="decoder-wedge-title decoder-wedge-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="decoder-wedge-title">梯形解碼器</title>
-<desc id="decoder-wedge-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn with a muted palette.</desc>
-<path d="M0 22 L155 0 L155 112 L0 90 Z" stroke="#385364" stroke-width="2" fill="#D2DEE6"/>
-<text x="80" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#284354">Decoder</text>
+<desc id="decoder-wedge-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn.</desc>
+<path d="M0 22 L155 0 L155 112 L0 90 Z" stroke="#161616" stroke-width="2" fill="#F0A928"/>
+<text x="80" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#161616">Decoder</text>
 </svg>

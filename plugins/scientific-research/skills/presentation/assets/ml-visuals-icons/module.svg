@@ -2,15 +2,15 @@
   <title>通用模組</title>
   <desc>Adapted from dair.ai, ML Visuals, slides 3, 10 and 52. Choose one editable group and replace its label.</desc>
   <g id="module-square">
-    <rect x="4" y="20" width="192" height="60" fill="#C7E2DB" stroke="#385364" stroke-width="2"/>
-    <text x="100" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#172932">Module</text>
+    <rect x="4" y="20" width="192" height="60" fill="#23629E" stroke="#161616" stroke-width="2"/>
+    <text x="100" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#FFFFFF">Module</text>
   </g>
   <g id="module-rounded">
-    <rect x="216" y="20" width="192" height="60" rx="9" fill="#E2DEEF" stroke="#385364" stroke-width="2"/>
-    <text x="312" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#172932">Module</text>
+    <rect x="216" y="20" width="192" height="60" rx="9" fill="#F0A928" stroke="#161616" stroke-width="2"/>
+    <text x="312" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#161616">Module</text>
   </g>
   <g id="module-capsule">
-    <rect x="428" y="20" width="192" height="60" rx="30" fill="#E8F1F6" stroke="#385364" stroke-width="2"/>
-    <text x="524" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#172932">Module</text>
+    <rect x="428" y="20" width="192" height="60" rx="30" fill="#FFFFFF" stroke="#161616" stroke-width="2"/>
+    <text x="524" y="60" text-anchor="middle" font-family="Calibri" font-size="32" fill="#161616">Module</text>
   </g>
 </svg>

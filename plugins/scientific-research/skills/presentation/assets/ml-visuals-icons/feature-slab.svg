@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="246" height="504" viewBox="-4 -4 82 168" role="img" aria-labelledby="feature-slab-title feature-slab-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="feature-slab-title">立體特徵圖</title>
-<desc id="feature-slab-source">Adapted from dair.ai, ML Visuals, slides 7, 60. Geometry redrawn with a muted palette.</desc>
-<path d="M0 51 L51 0 L74 0 L23 51 Z" stroke="#385364" stroke-width="1.7" fill="#EFF5FA"/>
-<path d="M23 51 L74 0 L74 109 L23 160 Z" stroke="#385364" stroke-width="1.7" fill="#8EAFCA"/>
-<rect x="0" y="51" width="23" height="109" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.7"/>
+<desc id="feature-slab-source">Adapted from dair.ai, ML Visuals, slides 7, 60. Geometry redrawn.</desc>
+<path d="M0 51 L51 0 L74 0 L23 51 Z" stroke="#161616" stroke-width="1.7" fill="#6DBFE2"/>
+<path d="M23 51 L74 0 L74 109 L23 160 Z" stroke="#161616" stroke-width="1.7" fill="#23629E"/>
+<rect x="0" y="51" width="23" height="109" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.7"/>
 </svg>

@@ -1,65 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="597" height="537" viewBox="-4 -4 199 179" role="img" aria-labelledby="activation-stack-title activation-stack-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="activation-stack-title">多通道特徵堆疊</title>
-<desc id="activation-stack-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn with a muted palette.</desc>
+<desc id="activation-stack-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn.</desc>
 <g id="map-12">
-<rect x="110" y="0" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M111 26 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M111 42 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="110" y="0" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M111 26 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M111 42 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-11">
-<rect x="100" y="8" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M101 34 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M101 50 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="100" y="8" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M101 34 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M101 50 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-10">
-<rect x="90" y="16" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M91 42 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M91 58 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="90" y="16" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M91 42 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M91 58 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-9">
-<rect x="80" y="24" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M81 50 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M81 66 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="80" y="24" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M81 50 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M81 66 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-8">
-<rect x="70" y="32" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M71 58 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M71 74 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="70" y="32" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M71 58 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M71 74 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-7">
-<rect x="60" y="40" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M61 66 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M61 82 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="60" y="40" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M61 66 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M61 82 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-6">
-<rect x="50" y="48" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M51 74 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M51 90 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="50" y="48" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M51 74 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M51 90 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-5">
-<rect x="40" y="56" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M41 82 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M41 98 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="40" y="56" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M41 82 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M41 98 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-4">
-<rect x="30" y="64" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M31 90 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M31 106 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="30" y="64" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M31 90 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M31 106 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-3">
-<rect x="20" y="72" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M21 98 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M21 114 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="20" y="72" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M21 98 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M21 114 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-2">
-<rect x="10" y="80" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M11 106 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M11 122 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="10" y="80" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M11 106 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M11 122 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 <g id="map-1">
-<rect x="0" y="88" width="81" height="83" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.6"/>
-<path d="M1 114 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#385364" stroke-width="0" fill="#BCCFC5"/>
-<path d="M1 130 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#385364" stroke-width="0" fill="#8CB5A8"/>
+<rect x="0" y="88" width="81" height="83" rx="0" fill="#67E8F9" stroke="#161616" stroke-width="1.6"/>
+<path d="M1 114 q20 -15 43 -4 t36 -1 v33 q-17 12 -39 1 t-40 6 Z" stroke="#161616" stroke-width="0" fill="#06B6D4"/>
+<path d="M1 130 q26 -25 49 -10 t30 -1 v16 q-14 11 -34 0 t-45 6 Z" stroke="#161616" stroke-width="0" fill="#0E7490"/>
 </g>
 </svg>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="372" height="372" viewBox="-4 -4 124 124" role="img" aria-labelledby="kernel-cube-title kernel-cube-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="kernel-cube-title">立體卷積核</title>
-<desc id="kernel-cube-source">Adapted from dair.ai, ML Visuals, slides 7, 60, 61. Geometry redrawn with a muted palette.</desc>
-<path d="M0 26 L30 26 L56 0 L26 0 Z" stroke="#385364" stroke-width="1.6" fill="#E0EFEB"/>
-<rect x="0" y="26" width="30" height="90" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.6"/>
-<path d="M30 26 L60 26 L86 0 L56 0 Z" stroke="#385364" stroke-width="1.6" fill="#E8F1F6"/>
-<rect x="30" y="26" width="30" height="90" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.6"/>
-<path d="M60 26 L90 26 L116 0 L86 0 Z" stroke="#385364" stroke-width="1.6" fill="#FCF2DA"/>
-<rect x="60" y="26" width="30" height="90" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.6"/>
-<path d="M90 26 L116 0 L116 90 L90 116 Z" stroke="#385364" stroke-width="1.6" fill="#B5C9CE"/>
-<path d="M0 56 h90 l26 -26" stroke="#385364" stroke-width="1.6" fill="none"/>
-<path d="M0 86 h90 l26 -26" stroke="#385364" stroke-width="1.6" fill="none"/>
+<desc id="kernel-cube-source">Adapted from dair.ai, ML Visuals, slides 7, 60, 61. Geometry redrawn.</desc>
+<path d="M0 26 L30 26 L56 0 L26 0 Z" stroke="#161616" stroke-width="1.6" fill="#ADCCB6"/>
+<rect x="0" y="26" width="30" height="90" rx="0" fill="#83AA90" stroke="#161616" stroke-width="1.6"/>
+<path d="M30 26 L60 26 L86 0 L56 0 Z" stroke="#161616" stroke-width="1.6" fill="#6DBFE2"/>
+<rect x="30" y="26" width="30" height="90" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<path d="M60 26 L90 26 L116 0 L86 0 Z" stroke="#161616" stroke-width="1.6" fill="#FFC95C"/>
+<rect x="60" y="26" width="30" height="90" rx="0" fill="#F0A928" stroke="#161616" stroke-width="1.6"/>
+<path d="M90 26 L116 0 L116 90 L90 116 Z" stroke="#161616" stroke-width="1.6" fill="#995313"/>
+<path d="M0 56 h90 l26 -26" stroke="#161616" stroke-width="1.6" fill="none"/>
+<path d="M0 86 h90 l26 -26" stroke="#161616" stroke-width="1.6" fill="none"/>
 </svg>

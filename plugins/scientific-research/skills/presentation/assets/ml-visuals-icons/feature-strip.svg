@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="438" height="267" viewBox="-4 -4 146 89" role="img" aria-labelledby="feature-strip-title feature-strip-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="feature-strip-title">薄片特徵圖</title>
-<desc id="feature-strip-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn with a muted palette.</desc>
-<path d="M0 70 L70 0 L138 0 L68 70 Z" stroke="#385364" stroke-width="1.7" fill="#EFF5FA"/>
-<path d="M68 70 L138 0 L138 11 L68 81 Z" stroke="#385364" stroke-width="1.7" fill="#8EAFCA"/>
-<rect x="0" y="70" width="68" height="11" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.7"/>
+<desc id="feature-strip-source">Adapted from dair.ai, ML Visuals, slide 60. Geometry redrawn.</desc>
+<path d="M0 70 L70 0 L138 0 L68 70 Z" stroke="#161616" stroke-width="1.7" fill="#6DBFE2"/>
+<path d="M68 70 L138 0 L138 11 L68 81 Z" stroke="#161616" stroke-width="1.7" fill="#23629E"/>
+<rect x="0" y="70" width="68" height="11" rx="0" fill="#3290CB" stroke="#161616" stroke-width="1.7"/>
 </svg>

@@ -50,7 +50,7 @@
 </g>
 </g>
 
-<circle cx="37" cy="36" r="5.2" fill="#E36A24" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="37" cy="36" r="5.2" fill="#FF832B" stroke="#FFFFFF" stroke-width="1.8"/>
 <g id="example1-video-frame-1">
 <rect x="78.25" y="9.875" width="67.5" height="56.25" fill="#F7F7F7" />
 <g id="example1-video-1-tail">
@@ -98,7 +98,7 @@
 </g>
 </g>
 
-<rect x="80" y="18" width="64" height="34" rx="0" fill="none" stroke="#CB570F" stroke-width="2.4"/>
+<rect x="80" y="18" width="64" height="34" rx="0" fill="none" stroke="#BF4520" stroke-width="2.4"/>
 <g id="example2-video-frame-1">
 <rect x="150.25" y="9.875" width="67.5" height="56.25" fill="#E3F3F0" />
 <g id="example2-video-1-tail">
@@ -146,16 +146,16 @@
 </g>
 </g>
 
-<text x="382" y="34" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#9B5019">Points, box or mask</text>
-<text x="382" y="64" font-family="Calibri" font-size="27" text-anchor="middle" fill="#9B5019">on selected frames</text>
-<polyline points="537,38 627,38" fill="none" stroke="#9B5019" stroke-width="3.2"/>
-<polygon points="637,38 624.0,31.5 624.0,44.5" fill="#9B5019"/>
+<text x="382" y="34" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#8A3800">Points, box or mask</text>
+<text x="382" y="64" font-family="Calibri" font-size="27" text-anchor="middle" fill="#8A3800">on selected frames</text>
+<polyline points="537,38 627,38" fill="none" stroke="#8A3800" stroke-width="3.2"/>
+<polygon points="637,38 624.0,31.5 624.0,44.5" fill="#8A3800"/>
 </g>
 <g id="prompt-encoder">
-<rect x="640" y="9" width="267" height="58" rx="12" fill="#FFF4E4" stroke="#B9793F" stroke-width="2"/>
-<text x="773.5" y="48" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#9B5019">Prompt encoder</text>
-<polyline points="774,68 774,94" fill="none" stroke="#9B5019" stroke-width="3.2"/>
-<polygon points="774,104 780.5,91.0 767.5,91.0" fill="#9B5019"/>
+<rect x="640" y="9" width="267" height="58" rx="12" fill="#FF832B" stroke="#8A3800" stroke-width="2"/>
+<text x="773.5" y="48" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#161616">Prompt encoder</text>
+<polyline points="774,68 774,94" fill="none" stroke="#8A3800" stroke-width="3.2"/>
+<polygon points="774,104 780.5,91.0 767.5,91.0" fill="#8A3800"/>
 </g>
 <g id="input-sequence">
 <g id="input-video">
@@ -299,36 +299,36 @@
 </g>
 </g>
 
-<text x="112" y="210" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#19324A">Video frames</text>
-<polyline points="222,151 243,151" fill="none" stroke="#19324A" stroke-width="3.2"/>
-<polygon points="253,151 240.0,144.5 240.0,157.5" fill="#19324A"/>
+<text x="112" y="210" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#161616">Video frames</text>
+<polyline points="222,151 243,151" fill="none" stroke="#161616" stroke-width="3.2"/>
+<polygon points="253,151 240.0,144.5 240.0,157.5" fill="#161616"/>
 </g>
 <g id="image-encoder">
-<rect x="256" y="107" width="155" height="88" rx="12" fill="#EFF5FB" stroke="#315E85" stroke-width="2"/>
-<text x="333.5" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#315E85">Image</text>
-<text x="333.5" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#315E85">encoder</text>
+<rect x="256" y="107" width="155" height="88" rx="12" fill="#FFFFFF" stroke="#525252" stroke-width="2"/>
+<text x="333.5" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#525252">Image</text>
+<text x="333.5" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#525252">encoder</text>
 </g>
 <g id="memory-attention">
-<rect x="463" y="107" width="177" height="88" rx="12" fill="#DEF3ED" stroke="#086D65" stroke-width="2"/>
-<text x="551.5" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">Memory</text>
-<text x="551.5" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">attention</text>
+<rect x="463" y="107" width="177" height="88" rx="12" fill="#5D338C" stroke="#5D338C" stroke-width="2"/>
+<text x="551.5" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Memory</text>
+<text x="551.5" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">attention</text>
 </g>
 <g id="mask-decoder">
-<rect x="697" y="107" width="154" height="88" rx="12" fill="#EFF5FB" stroke="#315E85" stroke-width="2"/>
-<text x="774.0" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#315E85">Mask</text>
-<text x="774.0" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#315E85">decoder</text>
+<rect x="697" y="107" width="154" height="88" rx="12" fill="#FFFFFF" stroke="#525252" stroke-width="2"/>
+<text x="774.0" y="144" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#525252">Mask</text>
+<text x="774.0" y="178" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#525252">decoder</text>
 </g>
 <g id="frame-features">
-<polyline points="412,151 450,151" fill="none" stroke="#315E85" stroke-width="3.2"/>
-<polygon points="460,151 447.0,144.5 447.0,157.5" fill="#315E85"/>
-<circle cx="435" cy="151" r="5" fill="#315E85" stroke="none" stroke-width="0"/>
-<polyline points="435,151 435,220 310,220 310,239" fill="none" stroke="#315E85" stroke-width="3.2"/>
-<polygon points="310,249 316.5,236.0 303.5,236.0" fill="#315E85"/>
-<text x="293" y="242" font-family="Calibri" font-size="27" text-anchor="end" fill="#315E85">Frame features</text>
+<polyline points="412,151 450,151" fill="none" stroke="#525252" stroke-width="3.2"/>
+<polygon points="460,151 447.0,144.5 447.0,157.5" fill="#525252"/>
+<circle cx="435" cy="151" r="5" fill="#525252" stroke="none" stroke-width="0"/>
+<polyline points="435,151 435,220 310,220 310,239" fill="none" stroke="#525252" stroke-width="3.2"/>
+<polygon points="310,249 316.5,236.0 303.5,236.0" fill="#525252"/>
+<text x="293" y="242" font-family="Calibri" font-size="27" text-anchor="end" fill="#525252">Frame features</text>
 </g>
 <g id="conditioned-features">
-<polyline points="641,151 684,151" fill="none" stroke="#086D65" stroke-width="3.2"/>
-<polygon points="694,151 681.0,144.5 681.0,157.5" fill="#086D65"/>
+<polyline points="641,151 684,151" fill="none" stroke="#5D338C" stroke-width="3.2"/>
+<polygon points="694,151 681.0,144.5 681.0,157.5" fill="#5D338C"/>
 </g>
 <g id="predicted-masks">
 <polyline points="852,151 898,151" fill="none" stroke="#087D72" stroke-width="3.2"/>
@@ -474,34 +474,34 @@
 </g>
 </g>
 </g>
-<text x="1018" y="210" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">Object masks</text>
+<text x="1018" y="210" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#087D72">Object masks</text>
 </g>
 <g id="memory-encoder">
-<rect x="232" y="252" width="155" height="88" rx="12" fill="#DEF3ED" stroke="#086D65" stroke-width="2"/>
-<text x="309.5" y="289" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">Memory</text>
-<text x="309.5" y="323" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">encoder</text>
+<rect x="232" y="252" width="155" height="88" rx="12" fill="#5D338C" stroke="#5D338C" stroke-width="2"/>
+<text x="309.5" y="289" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Memory</text>
+<text x="309.5" y="323" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#FFFFFF">encoder</text>
 </g>
 <g id="mask-feedback">
 <polyline points="878,151 878,366 310,366 310,353" fill="none" stroke="#087D72" stroke-width="3.2"/>
 <polygon points="310,343 303.5,356.0 316.5,356.0" fill="#087D72"/>
-<text x="898" y="300" font-family="Calibri" font-size="27" text-anchor="start" fill="#086D65">Predicted mask at t</text>
+<text x="898" y="300" font-family="Calibri" font-size="27" text-anchor="start" fill="#087D72">Predicted mask at t</text>
 </g>
 <g id="per-object-memory">
-<rect x="526" y="252" width="309" height="88" rx="12" fill="#F2FAF8" stroke="#086D65" stroke-width="2"/>
+<rect x="526" y="252" width="309" height="88" rx="12" fill="#FFFFFF" stroke="#5D338C" stroke-width="2"/>
 <g id="stored-feature-maps">
-<rect x="550.48" y="267.0" width="53.76" height="44.64" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.6"/>
-<rect x="544.24" y="273.24" width="53.76" height="44.64" rx="0" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<rect x="538.0" y="279.48" width="53.76" height="44.64" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.6"/>
+<rect x="550.48" y="267.0" width="53.76" height="44.64" rx="0" fill="#5D338C" stroke="#161616" stroke-width="1.6"/>
+<rect x="544.24" y="273.24" width="53.76" height="44.64" rx="0" fill="#FFFFFF" stroke="#161616" stroke-width="1.6"/>
+<rect x="538.0" y="279.48" width="53.76" height="44.64" rx="0" fill="#AA94BE" stroke="#161616" stroke-width="1.6"/>
 </g>
-<text x="719" y="288" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#086D65">Frame memory</text>
-<text x="719" y="321" font-family="Calibri" font-size="27" text-anchor="middle" fill="#086D65">Prompted + recent</text>
+<text x="719" y="288" font-family="Calibri" font-size="32" font-weight="bold" text-anchor="middle" fill="#5D338C">Frame memory</text>
+<text x="719" y="321" font-family="Calibri" font-size="27" text-anchor="middle" fill="#5D338C">Prompted + recent</text>
 </g>
 <g id="memory-update">
-<polyline points="388,296 513,296" fill="none" stroke="#086D65" stroke-width="3.2"/>
-<polygon points="523,296 510.0,289.5 510.0,302.5" fill="#086D65"/>
-<text x="456" y="282" font-family="Calibri" font-size="27" text-anchor="middle" fill="#086D65">Write at t</text>
-<polyline points="552,251 552,208" fill="none" stroke="#086D65" stroke-width="3.2"/>
-<polygon points="552,198 545.5,211.0 558.5,211.0" fill="#086D65"/>
-<text x="569" y="233" font-family="Calibri" font-size="27" text-anchor="start" fill="#086D65">Read at t + 1</text>
+<polyline points="388,296 513,296" fill="none" stroke="#5D338C" stroke-width="3.2"/>
+<polygon points="523,296 510.0,289.5 510.0,302.5" fill="#5D338C"/>
+<text x="456" y="282" font-family="Calibri" font-size="27" text-anchor="middle" fill="#5D338C">Write at t</text>
+<polyline points="552,251 552,208" fill="none" stroke="#5D338C" stroke-width="3.2"/>
+<polygon points="552,198 545.5,211.0 558.5,211.0" fill="#5D338C"/>
+<text x="569" y="233" font-family="Calibri" font-size="27" text-anchor="start" fill="#5D338C">Read at t + 1</text>
 </g>
 </svg>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="168" height="516" viewBox="-4 -4 56 172" role="img" aria-labelledby="input-layer-title input-layer-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="input-layer-title">輸入層</title>
-<desc id="input-layer-source">Adapted from dair.ai, ML Visuals, slide 13. Geometry redrawn with a muted palette.</desc>
-<path d="M20 0 H0 V164 H20" stroke="#385364" stroke-width="1.8" fill="none"/>
-<circle cx="39" cy="8" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="32" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="56" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="80" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="104" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="128" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
-<circle cx="39" cy="152" r="8" fill="#E8F1F6" stroke="#385364" stroke-width="1.6"/>
+<desc id="input-layer-source">Adapted from dair.ai, ML Visuals, slide 13. Geometry redrawn.</desc>
+<path d="M20 0 H0 V164 H20" stroke="#161616" stroke-width="1.8" fill="none"/>
+<circle cx="39" cy="8" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="32" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="56" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="80" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="104" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="128" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
+<circle cx="39" cy="152" r="8" fill="#3290CB" stroke="#161616" stroke-width="1.6"/>
 </svg>

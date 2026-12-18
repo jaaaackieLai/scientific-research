@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="-4 -4 80 80" role="img" aria-labelledby="neuron-title neuron-source" stroke-linejoin="round" stroke-linecap="round">
 <title id="neuron-title">神經元</title>
-<desc id="neuron-source">Adapted from dair.ai, ML Visuals, slides 6, 13, 42. Geometry redrawn with a muted palette.</desc>
-<circle cx="36" cy="36" r="36" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<desc id="neuron-source">Adapted from dair.ai, ML Visuals, slides 6, 13, 42. Geometry redrawn.</desc>
+<circle cx="36" cy="36" r="36" fill="#06B6D4" stroke="#161616" stroke-width="1.8"/>
 </svg>
