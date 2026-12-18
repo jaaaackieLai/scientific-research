@@ -101,7 +101,10 @@ def apply_style():
         "ytick.labelsize": FONT["tick"],
         "legend.fontsize": FONT["legend"],
         "legend.frameon": False,
-        "axes.spines.top": True,  # full four-sided frame
+        "axes.grid": False,
+        "axes.spines.left": True,
+        "axes.spines.bottom": True,
+        "axes.spines.top": True,
         "axes.spines.right": True,
         "lines.linewidth": LINEWIDTH,
         "lines.markersize": 10,

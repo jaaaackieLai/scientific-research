@@ -33,6 +33,15 @@ class StyleTest(unittest.TestCase):
         for side in ("top", "right", "bottom", "left"):
             self.assertTrue(self.ax.spines[side].get_visible(), side)
 
+    def test_overrides_grid_and_hidden_frame_from_an_existing_style(self):
+        with matplotlib.rc_context({"axes.grid": True, "axes.spines.left": False,
+                                    "axes.spines.bottom": False}):
+            ps.apply_style()
+            fig, ax = plt.subplots()
+            self.addCleanup(plt.close, fig)
+            self.assertFalse(any(g.get_visible() for g in ax.get_xgridlines() + ax.get_ygridlines()))
+            self.assertTrue(all(spine.get_visible() for spine in ax.spines.values()))
+
     def test_frame_and_ticks_use_matplotlib_defaults(self):
         default = matplotlib.rcParamsDefault
         for side in ("top", "right", "bottom", "left"):

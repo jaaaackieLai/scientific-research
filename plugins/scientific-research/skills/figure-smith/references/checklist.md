@@ -10,7 +10,9 @@ Confirm item by item before delivering a figure you made; when reviewing the use
 - All text in the figure is in English, including titles and legends. Keep only the values the claim needs and move other explanations to the caption.
 - Check that metric arrows render. If Graphik Regular was unavailable, report the fallback font.
 - Every number in the figure can be recomputed directly from the user's data; differences, cumulative values, proportions, and lead times are allowed, but no imputed values or arbitrary merging of different metrics
-- Every axis has a name and unit, and metric direction is marked
+- Every measured axis has a name and unit, and metric direction is marked
+- Every data panel has a complete rectangular frame. Only radar charts have interior guides, with dashed rings and spokes and no numeric tick labels.
+- Size keys, observations and peak annotations stay clear of the data. Highlights and arrowheads identify the correct measured values.
 - Very small or very large values use scientific notation according to the rules, keeping the coefficient `1 ×` before `10^n`
 - The legend does not cover data, and labels do not overlap
 - Subplots meant for comparing trends use the same y range; when the y axis does not start at 0, note it in the suggested caption

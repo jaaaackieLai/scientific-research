@@ -19,7 +19,7 @@ Use English for all figure text. Prefer Graphik Regular (Commercial Type), then 
 |---|---|---|---|---|
 | 36 | 28 | 28 | 24 | 24 |
 
-Every axes is framed on all four sides (top and right spines stay on). The frame and tick marks keep matplotlib's default widths and lengths, so the data lines stay heavier than the frame.
+Keep all four sides of the rectangular frame visible. Turn off gridlines. Only radar charts use dashed guides for the radial scale. Keep the default frame and tick widths and lengths.
 
 Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
 
@@ -36,7 +36,8 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 | Baseline lines | `LINE_COLORS` uses the second-darkest bar shade (index 1) for blue, green, yellow and purple. |
 | Two metrics for the proposed method | `OURS` and `OURS_SECONDARY` (`REDS[0]`). Match each axis label to its line. |
 | A group of baseline methods ranked by performance | `ranked(n)`: one hue from dark to light |
-| Bar to emphasize when there is no proposed method | `BLUES[2]`; the rest use `GRAY` |
+| Unranked bars without a proposed method | `BLUES[2]` for emphasis, `GRAY` for context |
+| Largest cost in a ranked horizontal bar chart | `OURS` for the maximum, darker grays for larger remaining costs |
 | Several conditions, each with its own meaning, and no proposed method (analysis or phenomenon papers) | See "Condition palette" below |
 | Reference baseline line | `REFERENCE` (black dashed line at 30% opacity) |
 | Error band of a mean curve | Same-color `fill_between`, ±1 standard deviation, `BAND_ALPHA` |
@@ -58,6 +59,15 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 - For overlapping groups and split distributions, put each panel's legend in the upper right with one entry per row. Use an opaque white background and a dark gray rectangular border to separate the legend markers from the data.
 - For a split distribution, omit panel titles. Show all points in purple, then emphasize each subgroup in red or blue. Draw the other subgroup underneath with `scatter_muted_kw()`.
 - Use `pad_ylim()` to leave room for the legend inside the axes.
+
+### Choosing an encoding
+
+- Bubble charts encode the third quantity by area. Keep a rectangular white legend in the upper right. Show only the circles and their values with units (e.g. 10M, 40M, 90M).
+- Beeswarms preserve measured coordinates. Offset dots only across the unmeasured axis and hide its ticks. Name the observations and their count at the top left. For latency, mark the slowest request in red and point to it with its number alone. Put the unit on the axis.
+- Radar charts use closed profiles on one shared scale. Draw thin dashed spokes and five equally spaced dashed rings without numeric labels. Put the metric, unit and direction below the frame (e.g. Accuracy (%) ↑).
+- Horizontal bars start at zero. For ranked costs, highlight the largest in red and shade the rest from dark to light gray as values decrease.
+- Stacked bars add only non-overlapping components in the same units. Keep their order fixed.
+- Area charts fill from zero to the measured curve. For peak usage, mark the maximum in red and point to it with a matching arrow and value.
 
 ### Heatmaps
 
