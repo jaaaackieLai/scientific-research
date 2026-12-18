@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="624" height="282" viewBox="-4 -4 208 94" role="img" aria-labelledby="masked-attention-title masked-attention-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="masked-attention-title">遮罩多頭注意力</title>
-<desc id="masked-attention-source">Adapted from dair.ai, ML Visuals, slides 10, 11. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="200" height="86" rx="6" fill="#F3E3BF" stroke="#385364" stroke-width="1.9"/>
-<text x="100" y="26.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Masked</text>
-<text x="100" y="49.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Multi-Head</text>
-<text x="100" y="73" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Attention</text>
-</svg>

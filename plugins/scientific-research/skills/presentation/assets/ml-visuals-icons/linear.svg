@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="624" height="138" viewBox="-4 -4 208 46" role="img" aria-labelledby="linear-title linear-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="linear-title">線性層</title>
-<desc id="linear-source">Adapted from dair.ai, ML Visuals, slides 10, 11. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="200" height="38" rx="6" fill="#E2DEEF" stroke="#385364" stroke-width="1.9"/>
-<text x="100" y="25.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Linear</text>
-</svg>

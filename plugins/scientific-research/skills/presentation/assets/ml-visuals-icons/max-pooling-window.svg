@@ -1,53 +1,52 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="810" height="516" viewBox="-4 -4 270 172" role="img" aria-labelledby="max-pooling-window-title max-pooling-window-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="max-pooling-window-title">最大池化視窗</title>
-<desc id="max-pooling-window-source">Adapted from dair.ai, ML Visuals, slide 62. Geometry redrawn with a muted palette.</desc>
-<g transform="translate(0 28)">
-<rect x="0" y="0" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55"/>
-<text x="17" y="23.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
-<rect x="34" y="0" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55"/>
-<text x="51" y="23.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
-<rect x="68" y="0" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55"/>
-<text x="85" y="23.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
-<rect x="102" y="0" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55"/>
-<text x="119" y="23.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">4</text>
-<rect x="0" y="34" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55"/>
-<text x="17" y="57.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">5</text>
-<rect x="34" y="34" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55"/>
-<text x="51" y="57.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">6</text>
-<rect x="68" y="34" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55"/>
-<text x="85" y="57.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">7</text>
-<rect x="102" y="34" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55"/>
-<text x="119" y="57.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">8</text>
-<rect x="0" y="68" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55"/>
-<text x="17" y="91.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">3</text>
-<rect x="34" y="68" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55"/>
-<text x="51" y="91.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
-<rect x="68" y="68" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55"/>
-<text x="85" y="91.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
-<rect x="102" y="68" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55"/>
-<text x="119" y="91.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">0</text>
-<rect x="0" y="102" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55"/>
-<text x="17" y="125.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
-<rect x="34" y="102" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55"/>
-<text x="51" y="125.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
-<rect x="68" y="102" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55"/>
-<text x="85" y="125.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">3</text>
-<rect x="102" y="102" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55"/>
-<text x="119" y="125.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">4</text>
-</g>
-<g transform="translate(178 54)">
-<rect x="0" y="0" width="42" height="42" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55"/>
-<text x="21" y="28.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">6</text>
-<rect x="42" y="0" width="42" height="42" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55"/>
-<text x="63" y="28.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">8</text>
-<rect x="0" y="42" width="42" height="42" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55"/>
-<text x="21" y="70.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">3</text>
-<rect x="42" y="42" width="42" height="42" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55"/>
-<text x="63" y="70.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">4</text>
-</g>
-<rect x="1" y="29" width="66" height="66" rx="5" fill="none" stroke="#906330" stroke-width="3.4"/>
-<path d="M34 29 C34 -10 199 -12 199 48" stroke="#906330" stroke-width="2.3" fill="none"/>
-<path d="M194 43 L204 43 L199 53 Z" stroke="#385364" stroke-width="0" fill="#906330"/>
-<rect x="179" y="55" width="40" height="40" rx="4" fill="none" stroke="#906330" stroke-width="3.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="172" viewBox="0 0 270 172">
+  <title>最大池化視窗</title>
+  <desc>Adapted from dair.ai, ML Visuals, slide 62. Geometry redrawn with a muted palette.</desc>
+  <g id="pool-input">
+    <rect x="4" y="32" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55" />
+    <text x="21" y="55.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
+    <rect x="38" y="32" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55" />
+    <text x="55" y="55.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
+    <rect x="72" y="32" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55" />
+    <text x="89" y="55.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
+    <rect x="106" y="32" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55" />
+    <text x="123" y="55.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">4</text>
+    <rect x="4" y="66" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55" />
+    <text x="21" y="89.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">5</text>
+    <rect x="38" y="66" width="34" height="34" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55" />
+    <text x="55" y="89.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">6</text>
+    <rect x="72" y="66" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55" />
+    <text x="89" y="89.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">7</text>
+    <rect x="106" y="66" width="34" height="34" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55" />
+    <text x="123" y="89.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">8</text>
+    <rect x="4" y="100" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55" />
+    <text x="21" y="123.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">3</text>
+    <rect x="38" y="100" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55" />
+    <text x="55" y="123.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
+    <rect x="72" y="100" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55" />
+    <text x="89" y="123.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
+    <rect x="106" y="100" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55" />
+    <text x="123" y="123.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">0</text>
+    <rect x="4" y="134" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55" />
+    <text x="21" y="157.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">1</text>
+    <rect x="38" y="134" width="34" height="34" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55" />
+    <text x="55" y="157.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">2</text>
+    <rect x="72" y="134" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55" />
+    <text x="89" y="157.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">3</text>
+    <rect x="106" y="134" width="34" height="34" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55" />
+    <text x="123" y="157.46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.36" font-weight="600" fill="#284354">4</text>
+  </g>
+  <g id="pool-output">
+    <rect x="182" y="58" width="42" height="42" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.55" />
+    <text x="203" y="86.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">6</text>
+    <rect x="224" y="58" width="42" height="42" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.55" />
+    <text x="245" y="86.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">8</text>
+    <rect x="182" y="100" width="42" height="42" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.55" />
+    <text x="203" y="128.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">3</text>
+    <rect x="224" y="100" width="42" height="42" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.55" />
+    <text x="245" y="128.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22.68" font-weight="600" fill="#284354">4</text>
+  </g>
+  <rect x="5" y="33" width="66" height="66" rx="5" fill="none" stroke="#906330" stroke-width="3.4" />
+  <path d="M38 33 C38 -6 203 -8 203 52" stroke="#906330" stroke-width="2.3" fill="none" />
+  <path d="M198 47 L208 47 L203 57 Z" stroke="#385364" stroke-width="0" fill="#906330" />
+  <rect x="183" y="59" width="40" height="40" rx="4" fill="none" stroke="#906330" stroke-width="3.4" />
 </svg>

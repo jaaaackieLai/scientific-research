@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1133" height="389" viewBox="0 0 1133 389">
+<title>ELECTRA</title>
+<desc>Compare two sampled words. One changes and the other stays identical to the original.</desc>
+<!-- Implementation: https://github.com/google-research/electra/tree/8a46635f32083ada044d7e9ad09604742600ee7b -->
+<g id="original">
+<g id="source-text">
+<text x="104.0" y="34" font-family="Calibri" font-size="32" text-anchor="middle" fill="#28333D" data-pptx-width="190">A dog runs.</text>
+</g>
+
+<line x1="190" y1="24" x2="216" y2="24" stroke="#465C70" stroke-width="2.8"/><polygon points="216,18 226,24 216,30" fill="#465C70"/>
+<g id="tokens">
+<g id="tokens-1">
+<rect x="232" y="4" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="331" y="34" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">A</text>
+</g>
+<g id="tokens-2">
+<rect x="453" y="4" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="552" y="34" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">dog</text>
+</g>
+<g id="tokens-3">
+<rect x="674" y="4" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="773" y="34" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">runs</text>
+</g>
+<g id="tokens-4">
+<rect x="895" y="4" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="994" y="34" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">.</text>
+</g>
+</g>
+</g>
+<g id="masking">
+<text x="114" y="101" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549" font-weight="bold">Masked input</text>
+<line x1="331" y1="45" x2="331" y2="61" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="325,59 337,59 331,69" fill="#465C70"/>
+<line x1="552" y1="45" x2="552" y2="52" stroke="#624899" stroke-width="3"/>
+<line x1="552" y1="56" x2="552" y2="61" stroke="#624899" stroke-width="3"/>
+<polygon points="546,59 558,59 552,69" fill="#624899"/>
+<line x1="773" y1="45" x2="773" y2="52" stroke="#624899" stroke-width="3"/>
+<line x1="773" y1="56" x2="773" y2="61" stroke="#624899" stroke-width="3"/>
+<polygon points="767,59 779,59 773,69" fill="#624899"/>
+<line x1="994" y1="45" x2="994" y2="61" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="988,59 1000,59 994,69" fill="#465C70"/>
+<g id="masked">
+<g id="masked-1">
+<rect x="232" y="71" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="331" y="101" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">A</text>
+</g>
+<g id="masked-2">
+<rect x="453" y="71" width="198" height="40" rx="7" fill="#EFEAFB" stroke="#8A71BA" stroke-width="2"/>
+<text x="552" y="101" text-anchor="middle" font-family="Calibri" font-size="32" fill="#624899" font-weight="bold">[MASK]</text>
+</g>
+<g id="masked-3">
+<rect x="674" y="71" width="198" height="40" rx="7" fill="#EFEAFB" stroke="#8A71BA" stroke-width="2"/>
+<text x="773" y="101" text-anchor="middle" font-family="Calibri" font-size="32" fill="#624899" font-weight="bold">[MASK]</text>
+</g>
+<g id="masked-4">
+<rect x="895" y="71" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="994" y="101" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">.</text>
+</g>
+</g>
+</g>
+<g id="generator">
+<line x1="393" y1="112" x2="393" y2="125" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="387,123 399,123 393,133" fill="#465C70"/>
+<line x1="552" y1="112" x2="552" y2="125" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="546,123 558,123 552,133" fill="#465C70"/>
+<line x1="773" y1="112" x2="773" y2="125" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="767,123 779,123 773,133" fill="#465C70"/>
+<line x1="932" y1="112" x2="932" y2="125" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="926,123 938,123 932,133" fill="#465C70"/>
+<rect x="366" y="135" width="593" height="44" rx="7" fill="#E2EDF9" stroke="#547A9E" stroke-width="2"/>
+<text x="480" y="167" text-anchor="middle" font-family="Calibri" font-size="32" fill="#204F7F" font-weight="bold">Generator</text>
+<line x1="577" y1="144" x2="577" y2="170" stroke="#547A9E" stroke-width="1.5"/>
+<text x="766" y="166" text-anchor="middle" font-family="Calibri" font-size="27" fill="#204F7F">Masked language modeling</text>
+<line x1="552" y1="180" x2="552" y2="187" stroke="#624899" stroke-width="3"/>
+<line x1="552" y1="191" x2="552" y2="198" stroke="#624899" stroke-width="3"/>
+<line x1="552" y1="201" x2="552" y2="204" stroke="#624899" stroke-width="3"/>
+<polygon points="546,202 558,202 552,212" fill="#624899"/>
+<line x1="773" y1="180" x2="773" y2="187" stroke="#624899" stroke-width="3"/>
+<line x1="773" y1="191" x2="773" y2="198" stroke="#624899" stroke-width="3"/>
+<line x1="773" y1="201" x2="773" y2="204" stroke="#624899" stroke-width="3"/>
+<polygon points="767,202 779,202 773,212" fill="#624899"/>
+<text x="662.5" y="204" text-anchor="middle" font-family="Calibri" font-size="27" fill="#624899" font-weight="bold">Sample</text>
+<line x1="267" y1="112" x2="267" y2="204" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="261,202 273,202 267,212" fill="#465C70"/>
+<line x1="1058" y1="112" x2="1058" y2="204" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="1052,202 1064,202 1058,212" fill="#465C70"/>
+<text x="286" y="166" text-anchor="start" font-family="Calibri" font-size="27" fill="#465C70">Copy</text>
+<text x="1039" y="166" text-anchor="end" font-family="Calibri" font-size="27" fill="#465C70">Copy</text>
+</g>
+<g id="corruption">
+<text x="114" y="244" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549" font-weight="bold">Corrupted input</text>
+<g id="corrupted">
+<g id="corrupted-1">
+<rect x="232" y="214" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="331" y="244" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">A</text>
+</g>
+<g id="corrupted-2">
+<rect x="453" y="214" width="198" height="40" rx="7" fill="#FCE6DC" stroke="#C1532A" stroke-width="2"/>
+<text x="552" y="244" text-anchor="middle" font-family="Calibri" font-size="32" fill="#B0411D" font-weight="bold">cat</text>
+</g>
+<g id="corrupted-3">
+<rect x="674" y="214" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="773" y="244" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">runs</text>
+</g>
+<g id="corrupted-4">
+<rect x="895" y="214" width="198" height="40" rx="7" fill="#F4F7FA" stroke="#A5B6C5" stroke-width="2"/>
+<text x="994" y="244" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549">.</text>
+</g>
+</g>
+</g>
+<g id="discriminator">
+<line x1="331" y1="255" x2="331" y2="268" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="325,266 337,266 331,276" fill="#465C70"/>
+<line x1="552" y1="255" x2="552" y2="268" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="546,266 558,266 552,276" fill="#465C70"/>
+<line x1="773" y1="255" x2="773" y2="268" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="767,266 779,266 773,276" fill="#465C70"/>
+<line x1="994" y1="255" x2="994" y2="268" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="988,266 1000,266 994,276" fill="#465C70"/>
+<rect x="232" y="278" width="861" height="44" rx="7" fill="#DBF0F0" stroke="#388684" stroke-width="2"/>
+<text x="476" y="310" text-anchor="middle" font-family="Calibri" font-size="32" fill="#155D60" font-weight="bold">Discriminator</text>
+<line x1="592" y1="287" x2="592" y2="313" stroke="#388684" stroke-width="1.5"/>
+<text x="764" y="309" text-anchor="middle" font-family="Calibri" font-size="27" fill="#155D60">Replaced token detection</text>
+<line x1="331" y1="323" x2="331" y2="336" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="325,334 337,334 331,344" fill="#465C70"/>
+<line x1="552" y1="323" x2="552" y2="336" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="546,334 558,334 552,344" fill="#465C70"/>
+<line x1="773" y1="323" x2="773" y2="336" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="767,334 779,334 773,344" fill="#465C70"/>
+<line x1="994" y1="323" x2="994" y2="336" stroke="#465C70" stroke-width="2.8"/>
+<polygon points="988,334 1000,334 994,344" fill="#465C70"/>
+<text x="114" y="374" text-anchor="middle" font-family="Calibri" font-size="32" fill="#203549" font-weight="bold">Predictions</text>
+<g id="predictions">
+<g id="predictions-1">
+<rect x="232" y="345" width="198" height="40" rx="7" fill="#E0F3EC" stroke="#439181" stroke-width="2"/>
+<text x="331" y="375" text-anchor="middle" font-family="Calibri" font-size="32" fill="#12685C" font-weight="bold">Original</text>
+</g>
+<g id="predictions-2">
+<rect x="453" y="345" width="198" height="40" rx="7" fill="#FCE6DC" stroke="#C1532A" stroke-width="2"/>
+<text x="552" y="375" text-anchor="middle" font-family="Calibri" font-size="32" fill="#B0411D" font-weight="bold">Replaced</text>
+</g>
+<g id="predictions-3">
+<rect x="674" y="345" width="198" height="40" rx="7" fill="#E0F3EC" stroke="#439181" stroke-width="2"/>
+<text x="773" y="375" text-anchor="middle" font-family="Calibri" font-size="32" fill="#12685C" font-weight="bold">Original</text>
+</g>
+<g id="predictions-4">
+<rect x="895" y="345" width="198" height="40" rx="7" fill="#E0F3EC" stroke="#439181" stroke-width="2"/>
+<text x="994" y="375" text-anchor="middle" font-family="Calibri" font-size="32" fill="#12685C" font-weight="bold">Original</text>
+</g>
+</g>
+</g>
+</svg>

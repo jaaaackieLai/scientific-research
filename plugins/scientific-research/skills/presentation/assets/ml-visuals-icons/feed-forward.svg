@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="624" height="204" viewBox="-4 -4 208 68" role="img" aria-labelledby="feed-forward-title feed-forward-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="feed-forward-title">前饋網路</title>
-<desc id="feed-forward-source">Adapted from dair.ai, ML Visuals, slides 10, 11. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="200" height="60" rx="6" fill="#D1E2EF" stroke="#385364" stroke-width="1.9"/>
-<text x="100" y="25.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Feed</text>
-<text x="100" y="48.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">Forward</text>
-</svg>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="162" viewBox="-4 -4 160 54" role="img" aria-labelledby="fc-title fc-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="fc-title">全連接層標籤</title>
-<desc id="fc-source">Adapted from dair.ai, ML Visuals, slide 52. Geometry redrawn with a muted palette.</desc>
-<rect x="0" y="0" width="152" height="46" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.9"/>
-<text x="76" y="29.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#284354">FC</text>
-</svg>

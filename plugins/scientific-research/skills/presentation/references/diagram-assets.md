@@ -1,6 +1,6 @@
 # 方法流程圖 SVG 資源索引
 
-先依[方法流程圖規則](method-diagrams.md)決定要呈現的關係與構圖。以下 SVG 是可選的繪圖素材。只取適合本次研究的畫法或圖示，在專案副本上改圖。投影片排版依使用者指定的模板，未指定時依[論文簡報模板](../assets/paper-template.pptx)。
+先依[方法流程圖規則](method-diagrams.md)決定要呈現的關係與構圖。資料使用下列對應的小圖示。模型架構範本與運算小圖示按需選用，在專案副本上改圖。投影片排版依使用者指定的模板，未指定時依[論文簡報模板](../assets/paper-template.pptx)。
 
 ## 模型架構範本
 
@@ -8,29 +8,38 @@
 |---|---|---|
 | [Transformer](../assets/model-architectures/01-transformer.svg) | 編碼器與解碼器並列、重複層、跨注意力 | Vaswani 等人，圖 1 |
 | [U-Net](../assets/model-architectures/02-unet.svg) | 多尺度特徵圖、對稱升降採樣、同層跳接 | 使用者提供的參考圖 |
-| [ResNet-18](../assets/model-architectures/03-resnet.svg) | 影像輸入、分階段堆疊殘差區塊、通道數變化 | 使用者提供的參考圖 |
 | [GAN](../assets/model-architectures/04-gan.svg) | 生成器、真實與生成樣本、共用判別器 | 使用者提供的參考圖 |
 | [DiT](../assets/model-architectures/07-dit.svg) | 主幹與局部放大圖、條件化方式比較 | Peebles 與 Xie，圖 3 |
 | [CLIP](../assets/model-architectures/08-clip.svg) | 雙編碼器、相似度矩陣、預訓練與推論 | Radford 等人，圖 1 |
 | [I-JEPA](../assets/model-architectures/09-ijepa.svg) | 可見區塊、預測器、目標編碼器與對應位置 | Assran 等人，圖 3 |
 | [LSTM](../assets/model-architectures/10-lstm.svg) | 時間展開、狀態傳遞、單一時間步的內部運算 | 使用者提供的參考圖 |
-| [MLP](../assets/model-architectures/11-mlp.svg) | 神經元分層與全連接 | 使用者提供的參考圖 |
+| [MAE](../assets/model-architectures/12-mae.svg) | 遮罩、可見區域、位置還原與重建 | 官方程式碼 |
+| [ELECTRA](../assets/model-architectures/13-electra.svg) | 對齊序列，區分取樣後改變與保留的元素 | 官方程式碼 |
+| [SAM 2](../assets/model-architectures/14-sam2.svg) | 影片提示、逐影格遮罩與記憶讀寫 | 官方程式碼 |
+| [DINO](../assets/model-architectures/15-dino.svg) | 多視圖配對、梯度與權重更新方向 | 官方程式碼 |
+| [MLP-Mixer](../assets/model-architectures/16-mlp-mixer.svg) | 局部放大、矩陣運算方向與殘差支路 | 官方程式碼 |
+| [Swin Transformer](../assets/model-architectures/17-swin-transformer.svg) | 多尺度主幹、視窗位移與重複區塊 | 官方程式碼 |
+
+以程式碼繪製的範本在 SVG 註解標出實作版本。盲測選題時排除已收錄的架構。
 
 ## 資料小圖示
 
-依研究資料選用下列 SVG。比較操作前後時，沿用同一筆樣本與相同配色，只在操作發生時標出作用範圍。
+除非使用者指定其他素材，有對應資料小圖示時，直接取用該 SVG 的可編輯元件。影像沿用 `image.svg` 的小狗，影片沿用 `video.svg` 的連續影格。裁切、遮蔽、增強與預測都從同一筆樣本衍生，僅改動操作影響的部分。
 
 | 小圖示 | 畫法 |
 |---|---|
 | [文字](../assets/data-icons/text.svg)、[圖片](../assets/data-icons/image.svg)、[影片](../assets/data-icons/video.svg) | 直接呈現句子、單張圖片或連續影格。圖片與影片中的主體朝向資料流方向。 |
+| [深度圖](../assets/data-icons/depth-map.svg) | 以同一輪廓示意深度，近處亮、遠處暗。 |
+| [分割遮罩](../assets/data-icons/segmentation-mask.svg) | 保留原圖的物件位置與輪廓，以單色標出前景。 |
+| [多視角影像](../assets/data-icons/multi-view.svg) | 同一場景的兩個視角。對照固定地標的遮擋變化，兩張圖各自成組。 |
 | [單變量時間序列](../assets/data-icons/time-series-univariate.svg)、[多變量時間序列](../assets/data-icons/time-series-multivariate.svg) | 各 channel 分列顯示，對齊相同時間點。省略號表示未畫出的 channel。 |
 | [單軌音訊](../assets/data-icons/audio-single-track.svg)、[多軌音訊](../assets/data-icons/audio-multitrack.svg) | 以等距直條表示振幅。每軌各自成組，方便單獨操作。 |
 | [表格](../assets/data-icons/tabular.svg)、[圖結構](../assets/data-icons/graph.svg) | 依研究內容調整欄位與資料列，或節點與邊。 |
 | [點雲](../assets/data-icons/point-cloud.svg)、[分群點雲](../assets/data-icons/point-cloud-clustered.svg) | 用單色點呈現原始點雲。呈現分群時，用顏色區分各群。 |
 
-## 《ML Visuals》小圖示
+## 運算與模組小圖示
 
-小圖示依 dair.ai《ML Visuals》重繪，採用低飽和配色。各檔的 `desc` 記錄原始投影片頁碼。依實際資料維度調整格數、層數與標籤。匯出前依 [SVG 規格](svg.md)轉成可編輯元件。
+除另註來源外，小圖示依 dair.ai《ML Visuals》重繪，原始投影片頁碼見各檔的 `desc`。依實際資料維度調整格數、層數與標籤。匯出前依 [SVG 規格](svg.md)轉成可編輯元件。
 
 ### 立體特徵圖
 
@@ -40,8 +49,8 @@
 ### 卷積與池化
 
 - [3 × 3 卷積核](../assets/ml-visuals-icons/kernel-3x3.svg)、[卷積核權重](../assets/ml-visuals-icons/kernel-weights.svg)、[5 × 5 矩陣](../assets/ml-visuals-icons/matrix-5x5.svg)、[多通道矩陣](../assets/ml-visuals-icons/feature-grids.svg)、[括號矩陣](../assets/ml-visuals-icons/bracket-matrix.svg)、[卷積視窗](../assets/ml-visuals-icons/window-3x3.svg)
-- [卷積視窗投影](../assets/ml-visuals-icons/sliding-window.svg)、[卷積取樣範圍](../assets/ml-visuals-icons/kernel-neighborhood.svg)、[稀疏取樣矩陣](../assets/ml-visuals-icons/sparse-grid.svg)、[擴展取樣範圍](../assets/ml-visuals-icons/expanded-field.svg)、[特徵響應帶](../assets/ml-visuals-icons/response-bands.svg)、[池化輸入](../assets/ml-visuals-icons/pooling-input.svg)
-- [最大池化輸出](../assets/ml-visuals-icons/pooling-output.svg)、[最大池化視窗](../assets/ml-visuals-icons/max-pooling-window.svg)
+- [卷積視窗投影](../assets/ml-visuals-icons/sliding-window.svg)、[卷積取樣範圍](../assets/ml-visuals-icons/kernel-neighborhood.svg)、[稀疏取樣矩陣](../assets/ml-visuals-icons/sparse-grid.svg)、[擴展取樣範圍](../assets/ml-visuals-icons/expanded-field.svg)、[特徵響應帶](../assets/ml-visuals-icons/response-bands.svg)
+- [最大池化視窗](../assets/ml-visuals-icons/max-pooling-window.svg) 的輸入和輸出分別取用 `pool-input` 和 `pool-output` 群組。
 
 ### 資料與向量
 
@@ -50,17 +59,15 @@
 
 ### 神經網路
 
+- [MLP](../assets/ml-visuals-icons/mlp.svg) 示範多層全連接，依使用者提供的參考圖繪製。
 - [神經元](../assets/ml-visuals-icons/neuron.svg)、[隱藏層](../assets/ml-visuals-icons/hidden-layer.svg)、[輸入層](../assets/ml-visuals-icons/input-layer.svg)、[單一神經元](../assets/ml-visuals-icons/basic-neuron.svg)、[多輸入神經元](../assets/ml-visuals-icons/fan-in.svg)、[全連接層](../assets/ml-visuals-icons/dense-pair.svg)
 - [隱藏層與輸出](../assets/ml-visuals-icons/hidden-output.svg)、[神經元丟棄](../assets/ml-visuals-icons/dropout.svg)、[跨層連線](../assets/ml-visuals-icons/skip-connection.svg)、[密集連線](../assets/ml-visuals-icons/dense-connections.svg)
 
 ### 運算符號
 
-- [加總](../assets/ml-visuals-icons/op-sum.svg)、[點積](../assets/ml-visuals-icons/op-dot.svg)、[乘法](../assets/ml-visuals-icons/op-multiply.svg)、[加法](../assets/ml-visuals-icons/op-add.svg)、[位置編碼](../assets/ml-visuals-icons/positional-encoding.svg)、[運算方向](../assets/ml-visuals-icons/chevron.svg)
-- [轉換箭頭](../assets/ml-visuals-icons/striped-arrow.svg)
+- [加總](../assets/ml-visuals-icons/op-sum.svg)、[點積](../assets/ml-visuals-icons/op-dot.svg)、[乘法](../assets/ml-visuals-icons/op-multiply.svg)、[加法](../assets/ml-visuals-icons/op-add.svg)、[位置編碼](../assets/ml-visuals-icons/positional-encoding.svg)
 
 ### 圖層與模組
 
-- [圓角模組](../assets/ml-visuals-icons/capsule.svg)、[Softmax](../assets/ml-visuals-icons/softmax.svg)、[卷積運算](../assets/ml-visuals-icons/convolve.svg)、[銳化](../assets/ml-visuals-icons/sharpen.svg)、[分詞](../assets/ml-visuals-icons/tokenize.svg)、[線性層](../assets/ml-visuals-icons/linear.svg)
-- [相加與正規化](../assets/ml-visuals-icons/add-norm.svg)、[前饋網路](../assets/ml-visuals-icons/feed-forward.svg)、[多頭注意力](../assets/ml-visuals-icons/attention.svg)、[遮罩多頭注意力](../assets/ml-visuals-icons/masked-attention.svg)、[輸入嵌入](../assets/ml-visuals-icons/input-embedding.svg)、[輸出嵌入](../assets/ml-visuals-icons/output-embedding.svg)
-- [編碼器](../assets/ml-visuals-icons/encoder.svg)、[解碼器](../assets/ml-visuals-icons/decoder.svg)、[梯形解碼器](../assets/ml-visuals-icons/decoder-wedge.svg)、[卷積層](../assets/ml-visuals-icons/conv-layer.svg)、[最大池化層](../assets/ml-visuals-icons/max-pool.svg)、[平均池化層](../assets/ml-visuals-icons/avg-pool.svg)
-- [全連接層標籤](../assets/ml-visuals-icons/fc.svg)、[Inception 模組](../assets/ml-visuals-icons/inception.svg)、[轉置卷積層](../assets/ml-visuals-icons/transpose-conv.svg)
+- [通用模組](../assets/ml-visuals-icons/module.svg) 提供直角、圓角、膠囊三個獨立群組。取用一組並改寫標籤，同一角色沿用相同形狀與配色。
+- [梯形解碼器](../assets/ml-visuals-icons/decoder-wedge.svg) 用寬度變化表示資料展開。

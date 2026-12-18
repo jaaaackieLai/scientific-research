@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="222" height="192" viewBox="-4 -4 74 64" role="img" aria-labelledby="chevron-title chevron-source" stroke-linejoin="round" stroke-linecap="round">
-<title id="chevron-title">運算方向</title>
-<desc id="chevron-source">Adapted from dair.ai, ML Visuals, slide 51. Geometry redrawn with a muted palette.</desc>
-<path d="M0 0 L36 0 L66 28 L36 56 L0 56 L29 28 Z" stroke="#385364" stroke-width="1.7" fill="#DDB59A"/>
-</svg>
