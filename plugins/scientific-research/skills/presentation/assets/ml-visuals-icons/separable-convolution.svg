@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="561" viewBox="-4 -4 243 187" role="img" aria-labelledby="separable-convolution-title separable-convolution-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="separable-convolution-title">兩階段卷積投影</title>
+<desc id="separable-convolution-source">Adapted from dair.ai, ML Visuals, slides 60, 61. Geometry redrawn with a muted palette.</desc>
+<g id="input-plane">
+<path d="M0 42 L42 0 L90 0 L48 42 Z" stroke="#385364" stroke-width="1.7" fill="#EFF5FA"/>
+<path d="M48 42 L90 0 L90 137 L48 179 Z" stroke="#385364" stroke-width="1.7" fill="#8EAFCA"/>
+<rect x="0" y="42" width="48" height="137" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.7"/>
+<path d="M0 48 L10 48 L20 38 L10 38 Z" stroke="#385364" stroke-width="1.15" fill="#E0EFEB"/>
+<rect x="0" y="48" width="10" height="30" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.15"/>
+<path d="M10 48 L20 48 L30 38 L20 38 Z" stroke="#385364" stroke-width="1.15" fill="#E8F1F6"/>
+<rect x="10" y="48" width="10" height="30" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.15"/>
+<path d="M20 48 L30 48 L40 38 L30 38 Z" stroke="#385364" stroke-width="1.15" fill="#FCF2DA"/>
+<rect x="20" y="48" width="10" height="30" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.15"/>
+<path d="M30 48 L40 38 L40 68 L30 78 Z" stroke="#385364" stroke-width="1.15" fill="#B5C9CE"/>
+<path d="M0 58 h30 l10 -10" stroke="#385364" stroke-width="1.15" fill="none"/>
+<path d="M0 68 h30 l10 -10" stroke="#385364" stroke-width="1.15" fill="none"/>
+</g>
+<g id="hidden-plane">
+<path d="M100 42 L142 0 L190 0 L148 42 Z" stroke="#385364" stroke-width="1.7" fill="#E0EFEB"/>
+<path d="M148 42 L190 0 L190 137 L148 179 Z" stroke="#385364" stroke-width="1.7" fill="#9CC5B8"/>
+<rect x="100" y="42" width="48" height="137" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.7"/>
+<path d="M100 58 L110 48 L140 48 L130 58 Z" stroke="#385364" stroke-width="1.25" fill="#FCF3E4"/>
+<path d="M130 58 L140 48 L140 58 L130 68 Z" stroke="#385364" stroke-width="1.25" fill="#CEBD8C"/>
+<rect x="100" y="58" width="30" height="10" rx="0" fill="#F3E3BF" stroke="#385364" stroke-width="1.25"/>
+<path d="M110 68 V58 l10 -10 M120 68 V58 l10 -10" stroke="#385364" stroke-width="1.2" fill="none"/>
+</g>
+<g id="output-plane">
+<path d="M181 42 L223 0 L235 0 L193 42 Z" stroke="#385364" stroke-width="1.7" fill="#F7FAFC"/>
+<path d="M193 42 L235 0 L235 137 L193 179 Z" stroke="#385364" stroke-width="1.7" fill="#B2C6CE"/>
+<rect x="181" y="42" width="12" height="137" rx="0" fill="#E7ECEF" stroke="#385364" stroke-width="1.7"/>
+<path d="M181 58 L186 53 L196 53 L191 58 Z" stroke="#385364" stroke-width="1.25" fill="#FAEAE5"/>
+<path d="M191 58 L196 53 L196 63 L191 68 Z" stroke="#385364" stroke-width="1.25" fill="#CFADA7"/>
+<rect x="181" y="58" width="10" height="10" rx="0" fill="#EDD5D1" stroke="#385364" stroke-width="1.25"/>
+</g>
+<path d="M40 53 L100 58 M40 68 H100 M140 52 L181 58 M140 63 L181 68" stroke="#7C6658" stroke-width="1.5" fill="none"/>
+</svg>

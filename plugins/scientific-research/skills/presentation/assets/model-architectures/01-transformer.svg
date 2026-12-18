@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1400" viewBox="0 0 960 1400"
+     role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle" fill="#172A37" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Transformer encoder and decoder</title>
+  <desc id="description">Redrawn from Vaswani et al., Attention Is All You Need, Figure 1 (2017), https://arxiv.org/pdf/1706.03762#page=3. Read from bottom to top. Positional encodings are added to the input embeddings and shifted output embeddings. Each of the N encoder layers has two sublayers and each of the N decoder layers has three. The final encoder output supplies keys and values to decoder cross-attention. Every sublayer has a residual connection and post-layer normalization. Linear projection and softmax produce output probabilities. N equals 6 in the original model.</desc>
+  <g id="encoder-layers"><title>Encoder layer repeated N times</title>
+    <rect x="114" y="526" width="342" height="518" rx="27" fill="#F4F6F7" stroke="#536472" stroke-width="3.6"/>
+    <text x="66" y="796" font-size="35">N×</text>
+  </g>
+  <g id="decoder-layers"><title>Decoder layer repeated N times</title>
+    <rect x="504" y="294" width="342" height="750" rx="27" fill="#F4F6F7" stroke="#536472" stroke-width="3.6"/>
+    <text x="894" y="680" font-size="35">N×</text>
+  </g>
+  <g id="encoder-input"><title>Inputs</title>
+    <text x="314" y="1336" font-size="35">Inputs</text>
+    <path d="M 314 1298 V 1261" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 314 1250 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  </g>
+  <g id="encoder-embedding"><title>Input Embedding</title>
+    <rect x="198" y="1160" width="232" height="88" rx="8" fill="#F0DADB" stroke="#263844" stroke-width="4.3"/>
+    <text x="314" y="1198" font-size="32">Input</text>
+    <text x="314" y="1232" font-size="32">Embedding</text>
+  </g>
+  <g id="encoder-positional-encoding"><title>Add positional encoding to the embedding</title>
+    <path d="M 314 1158 V 1132" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 314 1121 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <circle cx="226" cy="1102" r="34" stroke="#263844" stroke-width="3.1" fill="#fff"/>
+    <path d="M 193 1102 C 197 1076 219 1076 226 1102 S 255 1128 259 1102" fill="none" stroke="#263844" stroke-width="3.1"/>
+    <path d="M 260 1102 H 296" fill="none" stroke="#263844" stroke-width="3.4"/>
+    <circle cx="314" cy="1102" r="17" fill="white" stroke="#263844" stroke-width="3.1"/>
+    <path d="M 303 1102 h 22 M 314 1091 v 22" fill="none" stroke="#263844" stroke-width="3.1"/>
+    <text x="177" y="1095" font-size="33" text-anchor="end">Positional</text>
+    <text x="177" y="1132" font-size="33" text-anchor="end">Encoding</text>
+  </g>
+  <g id="decoder-input"><title>Outputs</title>
+    <text x="646" y="1336" font-size="35">Outputs</text>
+    <text x="646" y="1375" font-size="33">(shifted right)</text>
+    <path d="M 646 1298 V 1261" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 1250 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  </g>
+  <g id="decoder-embedding"><title>Output Embedding</title>
+    <rect x="530" y="1160" width="232" height="88" rx="8" fill="#F0DADB" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="1198" font-size="32">Output</text>
+    <text x="646" y="1232" font-size="32">Embedding</text>
+  </g>
+  <g id="decoder-positional-encoding"><title>Add positional encoding to the embedding</title>
+    <path d="M 646 1158 V 1132" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 1121 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <circle cx="734" cy="1102" r="34" stroke="#263844" stroke-width="3.1" fill="#fff"/>
+    <path d="M 701 1102 C 705 1076 727 1076 734 1102 S 763 1128 767 1102" fill="none" stroke="#263844" stroke-width="3.1"/>
+    <path d="M 700 1102 H 664" fill="none" stroke="#263844" stroke-width="3.4"/>
+    <circle cx="646" cy="1102" r="17" fill="white" stroke="#263844" stroke-width="3.1"/>
+    <path d="M 635 1102 h 22 M 646 1091 v 22" fill="none" stroke="#263844" stroke-width="3.1"/>
+    <text x="783" y="1095" font-size="33" text-anchor="start">Positional</text>
+    <text x="783" y="1132" font-size="33" text-anchor="start">Encoding</text>
+  </g>
+  <g id="encoder-self-attention-qkv"><title>Query, key and value share one source</title>
+    <path d="M 314 1084 V 971" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 314 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 314 993 h -66 q -19 0 -19 -19 v -3" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 229 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 314 993 h 66 q 19 0 19 -19 v -3" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 399 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <circle cx="314" cy="993" r="4.6" fill="#263844"/>
+  </g>
+  <g id="encoder-self-attention-residual"><title>Residual connection</title>
+    <path d="M 314 1020 H 159 q -17 0 -17 -17 V 843 q 0 -17 17 -17 H 185" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 196 826 l -17 -7.6 3 7.6 -3 7.6 Z" fill="#263844"/>
+    <circle cx="314" cy="1020" r="4.6" fill="#263844"/>
+  </g>
+  <g id="encoder-self-attention"><title>Multi-Head Attention</title>
+    <rect x="198" y="870" width="232" height="88" rx="8" fill="#F3DDC5" stroke="#263844" stroke-width="4.3"/>
+    <text x="314" y="908" font-size="32">Multi-Head</text>
+    <text x="314" y="942" font-size="32">Attention</text>
+  </g>
+    <path d="M 314 870 v -22" fill="none" stroke="#263844" stroke-width="3.7"/>
+  <g id="encoder-self-attention-add-norm"><title>Add &amp; Norm</title>
+    <rect x="198" y="804" width="232" height="44" rx="8" fill="#F1EECF" stroke="#263844" stroke-width="4.3"/>
+    <text x="314" y="837" font-size="32">Add &amp; Norm</text>
+  </g>
+  <g id="decoder-masked-attention-qkv"><title>Query, key and value share one source</title>
+    <path d="M 646 1084 V 971" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 646 993 h -66 q -19 0 -19 -19 v -3" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 561 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 646 993 h 66 q 19 0 19 -19 v -3" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 731 960 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <circle cx="646" cy="993" r="4.6" fill="#263844"/>
+  </g>
+  <g id="decoder-masked-attention-residual"><title>Residual connection</title>
+    <path d="M 646 1020 H 801 q 17 0 17 -17 V 817 q 0 -17 -17 -17 H 775" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 764 800 l 17 -7.6 -3 7.6 3 7.6 Z" fill="#263844"/>
+    <circle cx="646" cy="1020" r="4.6" fill="#263844"/>
+  </g>
+  <g id="decoder-masked-attention"><title>Masked Multi-Head Attention</title>
+    <rect x="530" y="844" width="232" height="114" rx="8" fill="#F3DDC5" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="877" font-size="32">Masked</text>
+    <text x="646" y="912" font-size="32">Multi-Head</text>
+    <text x="646" y="947" font-size="32">Attention</text>
+  </g>
+    <path d="M 646 844 v -22" fill="none" stroke="#263844" stroke-width="3.7"/>
+  <g id="decoder-masked-attention-add-norm"><title>Add &amp; Norm</title>
+    <rect x="530" y="778" width="232" height="44" rx="8" fill="#F1EECF" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="811" font-size="32">Add &amp; Norm</text>
+  </g>
+    <path d="M 314 802 V 717" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 314 706 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  <g id="encoder-ffn-residual"><title>Residual connection</title>
+    <path d="M 314 778 H 159 q -17 0 -17 -17 V 589 q 0 -17 17 -17 H 185" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 196 572 l -17 -7.6 3 7.6 -3 7.6 Z" fill="#263844"/>
+    <circle cx="314" cy="778" r="4.6" fill="#263844"/>
+  </g>
+  <g id="encoder-ffn"><title>Feed Forward</title>
+    <rect x="198" y="616" width="232" height="88" rx="8" fill="#CDE4ED" stroke="#263844" stroke-width="4.3"/>
+    <text x="314" y="654" font-size="32">Feed</text>
+    <text x="314" y="688" font-size="32">Forward</text>
+  </g>
+    <path d="M 314 616 V 594" fill="none" stroke="#263844" stroke-width="3.7"/>
+  <g id="encoder-ffn-add-norm"><title>Add &amp; Norm</title>
+    <rect x="198" y="550" width="232" height="44" rx="8" fill="#F1EECF" stroke="#263844" stroke-width="4.3"/>
+    <text x="314" y="583" font-size="32">Add &amp; Norm</text>
+  </g>
+  <g id="encoder-memory"><title>The encoder provides keys and values to each decoder layer</title>
+    <path d="M 314 548 V 511 Q 314 492 333 492 H 461 Q 480 492 480 511 V 705 Q 480 724 499 724 H 627 Q 646 724 646 705 V 691" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 680 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 546 724 Q 565 724 565 705 V 691" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 565 680 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <circle cx="546" cy="724" r="4.6" fill="#263844"/>
+  </g>
+  <g id="decoder-query"><title>The preceding decoder sublayer provides the query</title>
+    <path d="M 646 776 V 743 Q 646 724 665 724 H 708 Q 727 724 727 705 V 691" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 727 680 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  </g>
+  <g id="decoder-cross-attention-residual"><title>Residual connection</title>
+    <path d="M 646 752 H 801 q 17 0 17 -17 V 563 q 0 -17 -17 -17 H 775" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 764 546 l 17 -7.6 -3 7.6 3 7.6 Z" fill="#263844"/>
+    <circle cx="646" cy="752" r="4.6" fill="#263844"/>
+  </g>
+  <g id="decoder-cross-attention"><title>Multi-Head Attention</title>
+    <rect x="530" y="590" width="232" height="88" rx="8" fill="#F3DDC5" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="628" font-size="32">Multi-Head</text>
+    <text x="646" y="662" font-size="32">Attention</text>
+  </g>
+    <path d="M 646 590 V 568" fill="none" stroke="#263844" stroke-width="3.7"/>
+  <g id="decoder-cross-attention-add-norm"><title>Add &amp; Norm</title>
+    <rect x="530" y="524" width="232" height="44" rx="8" fill="#F1EECF" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="557" font-size="32">Add &amp; Norm</text>
+  </g>
+    <path d="M 646 522 V 483" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 472 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  <g id="decoder-ffn-residual"><title>Residual connection</title>
+    <path d="M 646 498 H 801 q 17 0 17 -17 V 355 q 0 -17 -17 -17 H 775" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 764 338 l 17 -7.6 -3 7.6 3 7.6 Z" fill="#263844"/>
+    <circle cx="646" cy="498" r="4.6" fill="#263844"/>
+  </g>
+  <g id="decoder-ffn"><title>Feed Forward</title>
+    <rect x="530" y="382" width="232" height="88" rx="8" fill="#CDE4ED" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="420" font-size="32">Feed</text>
+    <text x="646" y="454" font-size="32">Forward</text>
+  </g>
+    <path d="M 646 382 V 360" fill="none" stroke="#263844" stroke-width="3.7"/>
+  <g id="decoder-ffn-add-norm"><title>Add &amp; Norm</title>
+    <rect x="530" y="316" width="232" height="44" rx="8" fill="#F1EECF" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="349" font-size="32">Add &amp; Norm</text>
+  </g>
+  <g id="output-path"><title>Projection and softmax are outside the decoder stack</title>
+    <path d="M 646 314 V 269" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 258 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 646 210 V 181" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 170 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+    <path d="M 646 122 V 97" fill="none" stroke="#263844" stroke-width="3.7"/>
+    <path d="M 646 86 l -7.6 17 7.6 -3 7.6 3 Z" fill="#263844"/>
+  </g>
+  <g id="linear"><title>Linear</title>
+    <rect x="530" y="212" width="232" height="44" rx="8" fill="#E0E1EF" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="245" font-size="32">Linear</text>
+  </g>
+  <g id="softmax"><title>Softmax</title>
+    <rect x="530" y="124" width="232" height="44" rx="8" fill="#D4E7DC" stroke="#263844" stroke-width="4.3"/>
+    <text x="646" y="157" font-size="32">Softmax</text>
+  </g>
+  <g id="probabilities"><title>Output probabilities</title>
+    <text x="646" y="35" font-size="35">Output</text>
+    <text x="646" y="74" font-size="35">Probabilities</text>
+  </g>
+</svg>

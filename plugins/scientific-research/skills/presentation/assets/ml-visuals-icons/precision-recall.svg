@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="546" height="462" viewBox="-4 -4 182 154" role="img" aria-labelledby="precision-recall-title precision-recall-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="precision-recall-title">精確率與召回率區域</title>
+<desc id="precision-recall-source">Adapted from dair.ai, ML Visuals, slide 47. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="87" height="146" rx="0" fill="#E0EFEB" stroke="#385364" stroke-width="1.8"/>
+<rect x="87" y="0" width="87" height="146" rx="0" fill="#F6E7E4" stroke="#385364" stroke-width="1.8"/>
+<rect x="28" y="26" width="59" height="94" rx="0" fill="#A6CEBD" stroke="#385364" stroke-width="1.8"/>
+<rect x="87" y="26" width="59" height="94" rx="0" fill="#DFABA4" stroke="#385364" stroke-width="1.8"/>
+<text x="15" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#284354">FN</text>
+<text x="159" y="18" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#284354">TN</text>
+<text x="57" y="80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">TP</text>
+<text x="117" y="80" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">FP</text>
+</svg>

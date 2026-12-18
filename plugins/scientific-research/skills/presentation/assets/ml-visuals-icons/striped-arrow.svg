@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="159" viewBox="-4 -4 144 53" role="img" aria-labelledby="striped-arrow-title striped-arrow-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="striped-arrow-title">轉換箭頭</title>
+<desc id="striped-arrow-source">Adapted from dair.ai, ML Visuals, slide 45. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="10" width="5" height="25" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<rect x="11" y="10" width="10" height="25" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<path d="M27 10 L112 10 L112 0 L136 22.5 L112 45 L112 35 L27 35 Z" stroke="#385364" stroke-width="1.8" fill="#C7E2DB"/>
+</svg>

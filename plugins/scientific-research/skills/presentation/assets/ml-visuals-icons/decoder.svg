@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="171" viewBox="-4 -4 170 57" role="img" aria-labelledby="decoder-title decoder-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="decoder-title">解碼器</title>
+<desc id="decoder-source">Adapted from dair.ai, ML Visuals, slide 39. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="162" height="49" rx="1" fill="#EDD5D1" stroke="#385364" stroke-width="1.9"/>
+<text x="81" y="31.98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#284354">Decoder</text>
+</svg>

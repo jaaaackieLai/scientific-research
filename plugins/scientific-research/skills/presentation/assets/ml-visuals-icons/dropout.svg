@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="654" height="330" viewBox="-4 -4 218 110" role="img" aria-labelledby="dropout-title dropout-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="dropout-title">神經元丟棄</title>
+<desc id="dropout-source">Adapted from dair.ai, ML Visuals, slide 45. Geometry redrawn with a muted palette.</desc>
+<g id="connections">
+<path d="M12 12.0 L74 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M12 51.0 L74 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M12 90.0 L74 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M74 51.0 L136 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M74 51.0 L136 90.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 51.0 L198 12.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 90.0 L198 12.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 51.0 L198 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 90.0 L198 51.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 51.0 L198 90.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+<path d="M136 90.0 L198 90.0" stroke="#6A7D8B" stroke-width="1.25" fill="none"/>
+</g>
+<g id="nodes">
+<circle cx="12" cy="12" r="12" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="12" cy="51" r="12" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="12" cy="90" r="12" fill="#D1E2EF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="74" cy="12" r="12" fill="#F3E3BF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="74" cy="51" r="12" fill="#C7E2DB" stroke="#385364" stroke-width="1.65"/>
+<circle cx="74" cy="90" r="12" fill="#F3E3BF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="136" cy="12" r="12" fill="#F3E3BF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="136" cy="51" r="12" fill="#E2DEEF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="136" cy="90" r="12" fill="#E2DEEF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="198" cy="12" r="12" fill="#E2DEEF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="198" cy="51" r="12" fill="#E2DEEF" stroke="#385364" stroke-width="1.65"/>
+<circle cx="198" cy="90" r="12" fill="#E2DEEF" stroke="#385364" stroke-width="1.65"/>
+</g>
+</svg>

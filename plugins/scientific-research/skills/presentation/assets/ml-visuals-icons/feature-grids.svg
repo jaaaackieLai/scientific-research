@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="462" height="462" viewBox="-4 -4 154 154" role="img" aria-labelledby="feature-grids-title feature-grids-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="feature-grids-title">多通道矩陣</title>
+<desc id="feature-grids-source">Adapted from dair.ai, ML Visuals, slide 16. Geometry redrawn with a muted palette.</desc>
+<rect x="26" y="0" width="120" height="120" rx="0" fill="#C7E2DB" stroke="#385364" stroke-width="1.45"/>
+<path d="M50 0 v120 M74 0 v120 M98 0 v120 M122 0 v120 M26 24 h120 M26 48 h120 M26 72 h120 M26 96 h120" stroke="#385364" stroke-width="1.45" fill="none"/>
+<rect x="13" y="13" width="120" height="120" rx="0" fill="#E2DEEF" stroke="#385364" stroke-width="1.45"/>
+<path d="M37 13 v120 M61 13 v120 M85 13 v120 M109 13 v120 M13 37 h120 M13 61 h120 M13 85 h120 M13 109 h120" stroke="#385364" stroke-width="1.45" fill="none"/>
+<rect x="0" y="26" width="120" height="120" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M24 26 v120 M48 26 v120 M72 26 v120 M96 26 v120 M0 50 h120 M0 74 h120 M0 98 h120 M0 122 h120" stroke="#385364" stroke-width="1.45" fill="none"/>
+</svg>

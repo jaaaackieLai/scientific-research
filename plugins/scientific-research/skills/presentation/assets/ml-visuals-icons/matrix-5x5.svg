@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="-4 -4 128 128" role="img" aria-labelledby="matrix-5x5-title matrix-5x5-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="matrix-5x5-title">5 × 5 矩陣</title>
+<desc id="matrix-5x5-source">Adapted from dair.ai, ML Visuals, slides 7, 16. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="120" height="120" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.45"/>
+<path d="M24 0 v120 M48 0 v120 M72 0 v120 M96 0 v120 M0 24 h120 M0 48 h120 M0 72 h120 M0 96 h120" stroke="#385364" stroke-width="1.45" fill="none"/>
+</svg>

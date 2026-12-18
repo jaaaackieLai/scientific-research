@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="612" viewBox="-4 -4 288 204" role="img" aria-labelledby="sparse-grid-title sparse-grid-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="sparse-grid-title">稀疏取樣矩陣</title>
+<desc id="sparse-grid-source">Adapted from dair.ai, ML Visuals, slide 30. Geometry redrawn with a muted palette.</desc>
+<rect x="0" y="0" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="14" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="28" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="42" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="56" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="70" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="84" width="112" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="112" y="84" width="42" height="14" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="154" y="84" width="126" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="98" width="112" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="112" y="98" width="42" height="14" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="154" y="98" width="126" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="112" width="112" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="112" y="112" width="42" height="14" rx="0" fill="#A9C6D8" stroke="#385364" stroke-width="0"/>
+<rect x="154" y="112" width="126" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="126" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="140" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="154" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="168" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="182" width="280" height="14" rx="0" fill="#ECF2F6" stroke="#385364" stroke-width="0"/>
+<rect x="0" y="0" width="280" height="196" rx="0" fill="none" stroke="#536F82" stroke-width="0.8"/>
+<path d="M14 0 v196 M28 0 v196 M42 0 v196 M56 0 v196 M70 0 v196 M84 0 v196 M98 0 v196 M112 0 v196 M126 0 v196 M140 0 v196 M154 0 v196 M168 0 v196 M182 0 v196 M196 0 v196 M210 0 v196 M224 0 v196 M238 0 v196 M252 0 v196 M266 0 v196 M0 14 h280 M0 28 h280 M0 42 h280 M0 56 h280 M0 70 h280 M0 84 h280 M0 98 h280 M0 112 h280 M0 126 h280 M0 140 h280 M0 154 h280 M0 168 h280 M0 182 h280" stroke="#536F82" stroke-width="0.8" fill="none"/>
+<circle cx="119" cy="91" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="133" cy="91" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="147" cy="91" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="119" cy="105" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="119" cy="119" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="133" cy="105" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="133" cy="119" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="147" cy="105" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+<circle cx="147" cy="119" r="3.08" fill="#F2D5A8" stroke="#385364" stroke-width="0.63"/>
+</svg>

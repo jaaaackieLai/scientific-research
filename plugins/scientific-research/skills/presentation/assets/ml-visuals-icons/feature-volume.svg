@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="417" viewBox="-4 -4 152 139" role="img" aria-labelledby="feature-volume-title feature-volume-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="feature-volume-title">特徵立方體</title>
+<desc id="feature-volume-source">Adapted from dair.ai, ML Visuals, slide 32. Geometry redrawn with a muted palette.</desc>
+<path d="M0 45 L45 0 L144 0 L99 45 Z" stroke="#385364" stroke-width="1.7" fill="#EFF5FA"/>
+<path d="M99 45 L144 0 L144 86 L99 131 Z" stroke="#385364" stroke-width="1.7" fill="#8EAFCA"/>
+<rect x="0" y="45" width="99" height="86" rx="0" fill="#D1E2EF" stroke="#385364" stroke-width="1.7"/>
+</svg>

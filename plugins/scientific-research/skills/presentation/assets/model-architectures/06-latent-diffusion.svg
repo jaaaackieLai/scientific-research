@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="890" viewBox="0 0 1820 890"
+     role="img" aria-labelledby="ldm-title ldm-desc" fill="#182D3D"
+     font-family="Arial, Helvetica, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
+  <title id="ldm-title">Latent diffusion with conditioning</title>
+  <desc id="ldm-desc">Redrawn from Rombach et al., High-Resolution Image Synthesis with Latent Diffusion Models, CVPR 2022, Figure 3, page 4. https://arxiv.org/pdf/2112.10752#page=4. The encoder maps x to latent z. Forward diffusion leads to z_T. A denoising U-Net predicts the reverse process, conditioned via cross-attention or concatenation. The decoder maps z to the reconstruction.</desc>
+  <g id="ldm-spaces"><title>Pixel space, latent space and conditioning</title>
+    <rect x="16" y="18" width="277" height="655" rx="42" fill="#F6E1DE" stroke="#B16E6A" stroke-width="4.4"/>
+    <rect x="310" y="18" width="1165" height="669" rx="42" fill="#E2EDE1" stroke="#789D7A" stroke-width="4.4"/>
+    <rect x="1501" y="18" width="296" height="843" rx="42" fill="#F4F5F5" stroke="#78838D" stroke-width="4.4"/>
+    <text x="155" y="643" font-size="41" fill="#182D3D" font-weight="bold">Pixel Space</text>
+    <text x="878" y="69" font-size="44" fill="#182D3D" font-weight="bold">Latent Space</text>
+    <text x="1649" y="71" font-size="41" fill="#182D3D" font-weight="bold">Conditioning</text>
+  </g>
+  <g id="ldm-encode"><title>Encode the input into latent space</title>
+    <path d="M130 131 H320" fill="none" stroke="#253949" stroke-width="5"/>
+    <rect x="37" y="85" width="94" height="92" rx="16" fill="#EAE1ED" stroke="#917795" stroke-width="4.4"/>
+    <text x="84" y="151" font-size="68" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">x</text>
+    <path d="M173 36 L271 65 V200 L173 228 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4.6"/>
+    <text x="219" y="153" font-size="66" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">ℰ</text>
+  </g>
+  <g id="ldm-forward"><title>Diffuse z to z_T</title>
+    <path d="M360 131 H1360" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1383 131 L1346.0 113.2 L1354.14 131 L1346.0 148.8 Z" fill="#253949"/>
+    <rect x="645" y="99" width="462" height="63" rx="9" fill="#E2EDE1" stroke="#789D7A" stroke-width="4.4"/>
+    <text x="876" y="146" font-size="43" fill="#182D3D">Diffusion Process</text>
+    <rect x="318" y="41" width="42" height="180" rx="6" fill="#547B63" stroke="#789D7A" stroke-width="4.4"/>
+    <rect x="1384" y="35" width="42" height="182" rx="6" fill="#547B63" stroke="#789D7A" stroke-width="4.4"/>
+    <text x="339" y="266" font-size="57" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">z</text>
+    <text x="1405" y="261" font-size="57" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">z<tspan dy="12" font-size="38">T</tspan></text>
+  </g>
+  <g id="ldm-decode"><title>Decode the final latent into the reconstruction</title>
+    <path d="M326 460 H153" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M125 460 L158.0 475.8 L150.74 460 L158.0 444.2 Z" fill="#253949"/>
+    <rect x="29" y="414" width="94" height="92" rx="16" fill="#EAE1ED" stroke="#917795" stroke-width="4.4"/>
+    <text x="76" y="481" font-size="68" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">x</text>
+    <path d="M65 438 C72 427 81 448 90 435" fill="none" stroke="#182D3D" stroke-width="4.5"/>
+    <path d="M173 364 L271 392 V528 L173 556 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4.6"/>
+    <text x="220" y="482" font-size="66" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">𝒟</text>
+  </g>
+  <g id="ldm-reverse"><title>From z_T to z_(T-1) and repeated denoising to z</title>
+    <rect x="546" y="204" width="823" height="467" rx="32" fill="none" stroke="#789D7A" stroke-width="4.4"/>
+    <text x="904" y="253" font-size="43" fill="#182D3D">Denoising U-Net</text>
+    <text x="1108" y="253" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">ϵ<tspan dy="11" font-size="36">θ</tspan></text>
+    <path d="M1384 460 H360" fill="none" stroke="#253949" stroke-width="5"/>
+    <rect x="325" y="369" width="42" height="180" rx="6" fill="#547B63" stroke="#789D7A" stroke-width="4.4"/>
+    <rect x="490" y="369" width="42" height="180" rx="6" fill="#547B63" stroke="#789D7A" stroke-width="4.4"/>
+    <rect x="1384" y="369" width="42" height="180" rx="6" fill="#547B63" stroke="#789D7A" stroke-width="4.4"/>
+    <text x="346" y="595" font-size="57" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">z</text>
+    <text x="491" y="595" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">z<tspan dy="11" font-size="36">T−1</tspan></text>
+    <text x="1405" y="595" font-size="57" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">z<tspan dy="12" font-size="38">T</tspan></text>
+    <rect x="384" y="415" width="90" height="90" rx="13" fill="#E2EDE1" stroke="#789D7A" stroke-width="4.4"/>
+    <path d="M394 436 L422 452 V468 L394 484 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4"/>
+    <rect x="400" y="453" width="14" height="14" rx="2" fill="#FAEACE" stroke="#B18C44" stroke-width="3.4"/>
+    <path d="M464 436 L436 452 V468 L464 484 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4"/>
+    <rect x="444" y="453" width="14" height="14" rx="2" fill="#FAEACE" stroke="#B18C44" stroke-width="3.4"/>
+    <path d="M471 408 V375 A35 35 0 0 0 401 375 V381" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M401 407 L417.3 373.0 L401 380.48 L384.7 373.0 Z" fill="#253949"/>
+    <text x="433" y="326" font-size="33" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">× (T − 1)</text>
+  </g>
+  <g id="ldm-unet"><title>Denoising U-Net and six skip paths</title>
+    <path d="M557 299 L901 382 V531 L557 614 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4.6"/>
+    <path d="M925 382 L1270 299 V614 L925 531 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4.6"/>
+    <path d="M1224 292 H613" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M593 292 L622.0 305.9 L615.62 292 L622.0 278.1 Z" fill="#849397"/>
+    <path d="M1115 321 H729" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M709 321 L738.0 334.9 L731.62 321 L738.0 307.1 Z" fill="#849397"/>
+    <path d="M989 352 H856" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M836 352 L865.0 365.9 L858.62 352 L865.0 338.1 Z" fill="#849397"/>
+    <path d="M991 559 H852" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M832 559 L861.0 572.9 L854.62 559 L861.0 545.1 Z" fill="#849397"/>
+    <path d="M1108 593 H719" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M699 593 L728.0 606.9 L721.62 593 L728.0 579.1 Z" fill="#849397"/>
+    <path d="M1224 616 H618" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M598 616 L627.0 629.9 L620.62 616 L627.0 602.1 Z" fill="#849397"/>
+  </g>
+  <g id="ldm-crossattention"><title>Query from the U-Net, keys and values from the conditioning encoder</title>
+    <rect x="589" y="382" width="116" height="128" rx="16" fill="#FAEACE" stroke="#B18C44" stroke-width="4.4"/>
+    <text x="647" y="435" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">Q</text>
+    <text x="647" y="490" font-size="49" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">K V</text>
+    <rect x="753" y="382" width="116" height="128" rx="16" fill="#FAEACE" stroke="#B18C44" stroke-width="4.4"/>
+    <text x="811" y="435" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">Q</text>
+    <text x="811" y="490" font-size="49" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">K V</text>
+    <rect x="961" y="382" width="116" height="128" rx="16" fill="#FAEACE" stroke="#B18C44" stroke-width="4.4"/>
+    <text x="1019" y="435" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">Q</text>
+    <text x="1019" y="490" font-size="49" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">K V</text>
+    <rect x="1125" y="382" width="116" height="128" rx="16" fill="#FAEACE" stroke="#B18C44" stroke-width="4.4"/>
+    <text x="1183" y="435" font-size="54" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">Q</text>
+    <text x="1183" y="490" font-size="49" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">K V</text>
+  </g>
+  <g id="ldm-conditions"><title>Condition modalities</title>
+    <rect x="1535" y="99" width="207" height="110" rx="17" fill="#F6E1DE" stroke="#B16E6A" stroke-width="4.4"/>
+    <text x="1638" y="143" font-size="39" fill="#182D3D">Semantic</text>
+    <text x="1638" y="188" font-size="39" fill="#182D3D">Map</text>
+    <rect x="1678" y="191" width="98" height="101" rx="16" fill="#FAEDC9" stroke="#BEA04F" stroke-width="4.4"/>
+    <text x="1727" y="254" font-size="39" fill="#182D3D">Text</text>
+    <rect x="1519" y="278" width="260" height="107" rx="17" fill="#D4E8D8" stroke="#789D7A" stroke-width="4.4"/>
+    <text x="1649" y="343" font-size="32" fill="#182D3D">Representations</text>
+    <rect x="1580" y="376" width="169" height="99" rx="16" fill="#EAE1ED" stroke="#917795" stroke-width="4.4"/>
+    <text x="1665" y="438" font-size="40" fill="#182D3D">Images</text>
+    <path d="M1637 511 V540 Q1637 566 1661 566 Q1684 566 1684 592 M1745 541 V566 Q1745 589 1720 589 Q1684 589 1684 621 M1684 531 V669 Q1684 705 1656 705 H1640" fill="none" stroke="#96A3AD" stroke-width="4.6"/>
+    <path d="M1614 705 L1649.0 721.8 L1641.3 705 L1649.0 688.2 Z" fill="#96A3AD"/>
+    <path d="M1513 609 L1610 569 V839 L1513 799 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4.6"/>
+    <text x="1559" y="724" font-size="67" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">τ<tspan dy="14" font-size="44">θ</tspan></text>
+  </g>
+  <g id="ldm-conditioning-paths"><title>Switch between concatenation and cross-attention</title>
+    <path d="M1511 705 H476 Q429 705 429 659 V530" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M429 507 L413.2 540.0 L429 532.74 L444.8 540.0 Z" fill="#253949"/>
+    <path d="M1365 705 Q1323 705 1323 668 V650" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1350 631 V501 Q1350 460 1310 460 H1292" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1272 460 L1308.0 477.3 L1300.08 460 L1308.0 442.7 Z" fill="#253949"/>
+    <path d="M1296 631 H678 Q647 631 647 600 V530" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M647 512 L634.0 539.0 L647 533.06 L660.0 539.0 Z" fill="#253949"/>
+    <path d="M841 631 Q811 631 811 600 V530" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M811 512 L798.0 539.0 L811 533.06 L824.0 539.0 Z" fill="#253949"/>
+    <path d="M1049 631 Q1019 631 1019 600 V530" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1019 512 L1006.0 539.0 L1019 533.06 L1032.0 539.0 Z" fill="#253949"/>
+    <path d="M1213 631 Q1183 631 1183 600 V530" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1183 512 L1170.0 539.0 L1183 533.06 L1196.0 539.0 Z" fill="#253949"/>
+    <rect x="1288" y="623" width="70" height="42" rx="6" fill="#BDC4CA" stroke="#636F78" stroke-width="4.2"/>
+    <path d="M1296 631 L1323 656" fill="none" stroke="white" stroke-width="5"/>
+    <path d="M1323 656 L1350 631" fill="none" stroke="#253949" stroke-width="5"/>
+    <circle cx="1296" cy="631" r="8.5" fill="#253949"/>
+    <circle cx="1350" cy="631" r="8.5" fill="#253949"/>
+  </g>
+  <g id="ldm-legend"><title>Legend</title>
+    <rect x="121" y="726" width="90" height="90" rx="13" fill="#E2EDE1" stroke="#789D7A" stroke-width="4.4"/>
+    <path d="M131 747 L159 763 V779 L131 795 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4"/>
+    <rect x="137" y="764" width="14" height="14" rx="2" fill="#FAEACE" stroke="#B18C44" stroke-width="3.4"/>
+    <path d="M201 747 L173 763 V779 L201 795 Z" fill="#D9E7F3" stroke="#6184A3" stroke-width="4"/>
+    <rect x="181" y="764" width="14" height="14" rx="2" fill="#FAEACE" stroke="#B18C44" stroke-width="3.4"/>
+    <text x="166" y="866" font-size="40" fill="#182D3D">denoising step</text>
+    <rect x="475" y="724" width="62" height="94" rx="8" fill="#FAEACE" stroke="#B18C44" stroke-width="4.4"/>
+    <text x="506" y="761" font-size="26" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">Q</text>
+    <text x="506" y="795" font-size="24" fill="#182D3D" font-family="Times New Roman, Times, serif" font-style="italic">K V</text>
+    <text x="506" y="866" font-size="40" fill="#182D3D">crossattention</text>
+    <rect x="760" y="772" width="70" height="42" rx="6" fill="#BDC4CA" stroke="#636F78" stroke-width="4.2"/>
+    <path d="M768 780 L795 805" fill="none" stroke="white" stroke-width="5"/>
+    <path d="M795 805 L822 780" fill="none" stroke="#253949" stroke-width="5"/>
+    <circle cx="768" cy="780" r="8.5" fill="#253949"/>
+    <circle cx="822" cy="780" r="8.5" fill="#253949"/>
+    <text x="795" y="866" font-size="40" fill="#182D3D">switch</text>
+    <path d="M1183 785 H1042" fill="none" stroke="#849397" stroke-width="4.4" stroke-dasharray="14 14" stroke-linecap="butt"/>
+    <path d="M1022 785 L1051.0 798.9 L1044.62 785 L1051.0 771.1 Z" fill="#849397"/>
+    <text x="1100" y="866" font-size="40" fill="#182D3D">skip connection</text>
+    <path d="M1399 771 H1328 M1368 817 V798 Q1368 771 1342 771" fill="none" stroke="#253949" stroke-width="5"/>
+    <path d="M1304 771 L1336.0 786.4 L1328.96 771 L1336.0 755.6 Z" fill="#253949"/>
+    <text x="1370" y="866" font-size="40" fill="#182D3D">concat</text>
+  </g>
+</svg>

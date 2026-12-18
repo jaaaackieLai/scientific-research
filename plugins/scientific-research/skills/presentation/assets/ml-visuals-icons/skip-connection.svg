@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="369" viewBox="-4 -4 240 123" role="img" aria-labelledby="skip-connection-title skip-connection-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="skip-connection-title">跨層連線</title>
+<desc id="skip-connection-source">Adapted from dair.ai, ML Visuals, slide 57. Geometry redrawn with a muted palette.</desc>
+<path d="M0 92 H231 M28 83 C28 -22 203 -22 203 83" stroke="#385364" stroke-width="1.9" fill="none"/>
+<rect x="82" y="70" width="66" height="44" rx="2" fill="#E8F1F6" stroke="#385364" stroke-width="1.8"/>
+<text x="115" y="98" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" fill="#284354">R1</text>
+<circle cx="28" cy="92" r="8" fill="#FFFFFF" stroke="#385364" stroke-width="1.8"/>
+<circle cx="203" cy="92" r="8" fill="#FFFFFF" stroke="#385364" stroke-width="1.8"/>
+</svg>

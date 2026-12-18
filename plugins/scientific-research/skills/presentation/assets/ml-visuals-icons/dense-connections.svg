@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="360" viewBox="-4 -4 228 120" role="img" aria-labelledby="dense-connections-title dense-connections-source" stroke-linejoin="round" stroke-linecap="round">
+<title id="dense-connections-title">密集連線</title>
+<desc id="dense-connections-source">Adapted from dair.ai, ML Visuals, slide 58. Geometry redrawn with a muted palette.</desc>
+<path d="M14 104 H78" stroke="#385364" stroke-width="1.8" fill="none"/>
+<path d="M14 104 C14 60.48 78 60.48 78 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M14 104 C14 16.96 142 16.96 142 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M14 104 C14 -26.56 206 -26.56 206 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M78 104 H142" stroke="#385364" stroke-width="1.8" fill="none"/>
+<path d="M78 104 C78 60.48 142 60.48 142 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M78 104 C78 16.96 206 16.96 206 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M142 104 H206" stroke="#385364" stroke-width="1.8" fill="none"/>
+<path d="M142 104 C142 60.48 206 60.48 206 104" stroke="#647F8A" stroke-width="1.5" fill="none"/>
+<path d="M0 104 H14 M206 104 H220" stroke="#385364" stroke-width="1.8" fill="none"/>
+<circle cx="14" cy="104" r="8" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<circle cx="78" cy="104" r="8" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<circle cx="142" cy="104" r="8" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+<circle cx="206" cy="104" r="8" fill="#C7E2DB" stroke="#385364" stroke-width="1.8"/>
+</svg>
