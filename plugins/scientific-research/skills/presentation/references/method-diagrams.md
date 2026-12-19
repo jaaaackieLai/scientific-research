@@ -23,6 +23,6 @@
 
 ## 繪製與匯出
 
-1. 由 `presentation` 依[框架圖繪製規則](framework-overview.md)直接畫出方法 SVG。先依本次研究決定構圖，再查[資料小圖示](diagram-assets.md#資料小圖示)，核對輸入與衍生樣本沿用對應素材。
+1. 由 `presentation` 依[框架圖繪製規則](framework-overview.md)決定構圖。依[選材順序](diagram-assets.md#資料小圖示)檢查指定 SVG 的整圖與內部群組、專案素材及技能素材庫。只補畫缺少的元件。
 2. 依[匯出規格](svg.md)按模組分組，保留原始圖稿。展開樣式與座標轉換，將箭頭轉成可編輯圖形。公式沿用原生方程式與符號表。實驗結果圖表仍交給 figure-smith 或 table-smith。
 3. 在 PowerPoint 逐條核對資料流、跨頁對應、實際字級與裁切。保留可編輯的物件，遇到限制時說明原因。排版決策留在工作紀錄。

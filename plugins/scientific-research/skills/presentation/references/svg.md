@@ -18,9 +18,24 @@
 </svg>
 ```
 
+## 沿用 SVG 元件
+
+先查使用者指定的圖稿及內部群組，再查專案素材與[模型架構範本及小圖示](diagram-assets.md)。只在副本操作。以下指令從技能目錄執行，輸出目錄須已存在。省略 `--group` 可取用整圖。
+
+```sh
+python scripts/extract.py assets/ml-visuals-icons/module.svg "<work>/pages/001.svg" --group module-rounded
+python scripts/export.py "<work>/pages" "<work>/module.pptx"
+```
+
+工具在新 SVG 的 `desc` 記錄來源檔名與指定的群組 ID。工具依原始 `viewBox` 換算原點，保留元件在畫布上的位置。短於 96 px 的邊向右或向下補白。工具會展開巢狀平移與正值等比例縮放，套用繼承的配色、字級與線條樣式。原檔保留無障礙標記。
+
+若只使用元件，將輸出的 `g` 放進頁面副本，確保 ID 唯一。保留文字與可編輯圖形。用 PowerPoint 對照原圖，檢查位置、形狀、配色與群組內物件能否分別編輯。
+
+遇到斜切、裁切、虛線、`use`、`tspan` 或其他不支援的效果時，依錯誤訊息定位元件。可改選不受影響的群組，或在副本展開效果後重試。不要直接刪除效果，或將整圖轉成點陣圖。
+
 ## 文字、圖形和外部圖片
 
-[模型架構範本與小圖示](diagram-assets.md)是獨立 SVG。將所需元件複製到工作副本，依原始 `viewBox` 的起點和比例換算座標。展開 `use`、`transform` 與 `tspan`，將虛線或裁切效果改畫成可見線段與圖形。把元件放進具有唯一 `id` 的 `g`，保留可編輯文字。不要在頁面中嵌套 `svg` 或用 `image` 連到 SVG。
+不要在頁面中嵌套 `svg` 或用 `image` 連到 SVG。線端 `stroke-linecap` 支援 `butt`、`round`、`square`。轉角 `stroke-linejoin` 支援 `miter`、`round`、`bevel`。
 
 - 匯出工具依書寫順序堆疊物件。用 `g` 群組物件，用 `id` 設定選取窗格中的名稱。
 - 每行文字使用一個 `text`，`y` 代表基線。可指定 `font-family`、`font-size`、`font-weight="bold"` 和 `text-anchor`（`start`、`middle`、`end`）。工具會估算文字框尺寸，也可用 `data-pptx-width` 和 `data-pptx-height` 指定。
