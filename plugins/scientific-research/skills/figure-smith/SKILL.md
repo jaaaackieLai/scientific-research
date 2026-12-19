@@ -1,6 +1,6 @@
 ---
 name: figure-smith
-description: Use when the user wants to make, modify, or review matplotlib data figures for papers or slides (bar, horizontal bar, stacked bar, line, area, scatter, bubble, beeswarm, radar, heatmap, or multi-panel), or asks you to check existing figures and plotting code. Trigger phrases such as "make a plot for me", "make a comparison figure", "how can I improve this figure", "this figure doesn't look professional". Not for interactive or web charts (Plotly, Altair, Bokeh), and not for schematic diagrams such as architecture or flow diagrams.
+description: Use when the user wants to make, modify, or review matplotlib data figures for papers or slides (bar, horizontal bar, stacked bar, line, area, scatter, spherical scatter plots of latent vectors, bubble, beeswarm, radar, heatmap, or multi-panel), or asks you to check existing figures and plotting code. Trigger phrases such as "make a plot for me", "make a comparison figure", "how can I improve this figure", "this figure doesn't look professional". Not for interactive or web charts (Plotly, Altair, Bokeh), and not for schematic diagrams such as architecture or flow diagrams.
 ---
 
 # figure-smith
@@ -47,9 +47,12 @@ Every file in `examples/` runs as is, with demo data written at the top of the f
 | Profiles across criteria on a common scale (radar chart) | `radar.py` |
 | Trend over a grid of two hyperparameters (one score per pair) | `heatmap_sweep.py` |
 | Several groups of points in one 2-D space, overlapping (embeddings, per-sample scores) | `scatter_overlap.py` |
+| Directions of 3-D latent vectors or embeddings on a translucent unit sphere | `scatter_sphere.py` |
 | What happens inside one distribution: the whole, then each of its two subgroups emphasized | `scatter_split.py` |
 | Two measurements and a third quantity encoded by marker area (bubble chart) | `bubble.py` |
 | Individual observations along one measured axis (beeswarm plot) | `beeswarm.py` |
+
+For spherical scatter plots, supply one `(n, 3)` array of finite, nonzero vectors per group (up to four groups). The template normalizes each vector to unit length. If you project higher-dimensional embeddings to 3-D first, name the projection in the caption. Center the sphere in the black frame, draw distant points smaller and fainter, and place the group legend in one row inside the bottom of the frame.
 
 When there is no matching template (e.g. confusion matrices, training curves, class distributions), adapt the closest template following `style.md` and the project's `figures/AGENTS.md`.
 
