@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 
 from PIL import ImageColor
 
-from export import FIELDS, STYLE, SVG, tag
+from export import CAPS, FIELDS, JOINS, STYLE, SVG, tag
 from paths_svg import parse_svg_path, parse_svg_points, svg_path_to_absolute
 
 
@@ -48,6 +48,7 @@ def move_path(value, scale, dx, dy):
         if command.cmd == "A":
             args[0] *= scale
             args[1] *= scale
+            args[3:5] = map(int, args[3:5])  # SVG arc flags must be literal 0 or 1.
             start = 5  # Rotation and arc flags do not change.
         for i in range(start, len(args), 2):
             args[i] = args[i] * scale + dx
@@ -56,7 +57,8 @@ def move_path(value, scale, dx, dy):
     return " ".join(parts)
 
 
-def check(node):
+def prepare_node(node):
+    """Strip accessibility metadata from the export copy and check SVG support."""
     t = tag(node)
     if t not in FIELDS or t in ("metadata", "image"):
         raise ValueError(f"Unsupported element {t}")
@@ -69,11 +71,17 @@ def check(node):
         raise ValueError(f"Unsupported {t} attributes: {sorted(extra)}")
     if len(node) and t not in ("svg", "g"):
         raise ValueError(f"Unsupported child {tag(node[0])} in {t}")
+    for key, choices in (("stroke-linecap", CAPS), ("stroke-linejoin", JOINS)):
+        if key in node.attrib and node.get(key) not in choices:
+            raise ValueError(f"Unsupported {key}: {node.get(key)}")
+    if t == "rect" and "rx" in node.attrib and "ry" in node.attrib:
+        if float(node.attrib["rx"]) != float(node.attrib["ry"]):
+            raise ValueError("Unequal rx and ry on a rounded rectangle")
 
 
 def flatten(node, parent, inherited):
     t = tag(node)
-    check(node)
+    prepare_node(node)
     if t == "svg":
         raise ValueError("Nested svg")
     if t in ("title", "desc"):
@@ -116,6 +124,11 @@ def flatten(node, parent, inherited):
             node.set(x, str(scale * float(node.get(x, 0)) + dx))
             node.set(y, str(scale * float(node.get(y, 0)) + dy))
     if t == "text":
+        if (
+            node.get("stroke", "none") != "none"
+            and float(node.get("stroke-width", 1)) > 0
+        ):
+            raise ValueError("Unsupported text stroke")
         node.attrib.setdefault("font-size", "16")
     if node.get("stroke", "none") != "none":
         node.attrib.setdefault("stroke-width", "1")
@@ -167,7 +180,7 @@ def extract(source, output, group):
     matrix = (1, -x, -y)
     style = {}
     for node in reversed(ancestors):
-        check(node)
+        prepare_node(node)
         if node is not root and tag(node) != "g":
             raise ValueError(f"Unsupported ancestor {tag(node)}")
         matrix = transform(matrix, node.get("transform", ""))

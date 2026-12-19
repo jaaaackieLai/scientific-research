@@ -23,13 +23,20 @@ def run(script, *args, success=True):
     return result.stderr
 
 
+@pytest.fixture
+def page(tmp_path):
+    pages = tmp_path / "pages"
+    pages.mkdir()
+    return pages / "001.svg"
+
+
 def export(tmp_path):
     deck = tmp_path / "result.pptx"
     run("export.py", tmp_path / "pages", deck)
     return Presentation(deck).slides[0].shapes
 
 
-def test_extract_nested_group_as_editable_shapes(tmp_path):
+def test_extract_nested_group_as_editable_shapes(tmp_path, page):
     source = tmp_path / "source.svg"
     svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -8 360 200"
                   role="img" aria-labelledby="heading" fill="#125678">
@@ -43,9 +50,6 @@ def test_extract_nested_group_as_editable_shapes(tmp_path):
       </g>
     </svg>"""
     source.write_text(svg, encoding="utf-8")
-    pages = tmp_path / "pages"
-    pages.mkdir()
-    page = pages / "001.svg"
     run("extract.py", source, page, "--group", "sample")
     assert source.read_text(encoding="utf-8") == svg
     root = ET.parse(page).getroot()
@@ -69,11 +73,9 @@ def test_extract_nested_group_as_editable_shapes(tmp_path):
     assert label.text_frame.paragraphs[0].runs[0].font.size.pt == 18
 
 
-def test_whole_kernel_keeps_grid_circles_and_round_strokes(tmp_path):
+def test_whole_kernel_keeps_grid_circles_and_round_strokes(tmp_path, page):
     source = SKILL / "assets" / "ml-visuals-icons" / "kernel-neighborhood.svg"
-    pages = tmp_path / "pages"
-    pages.mkdir()
-    run("extract.py", source, pages / "001.svg")
+    run("extract.py", source, page)
     whole = export(tmp_path)[0]
     grid, left, right = whole.shapes
     assert (left.left, right.left) == (4 * PX, 148 * PX)
@@ -110,7 +112,7 @@ def test_reject_lossy_ancestor_without_writing_page(tmp_path, effect):
     assert not page.exists()
 
 
-def test_scaled_lines_and_polygons_use_canvas_coordinates(tmp_path):
+def test_scaled_lines_and_polygons_use_canvas_coordinates(tmp_path, page):
     source = tmp_path / "lines.svg"
     source.write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
@@ -122,9 +124,7 @@ def test_scaled_lines_and_polygons_use_canvas_coordinates(tmp_path):
     </svg>""",
         encoding="utf-8",
     )
-    pages = tmp_path / "pages"
-    pages.mkdir()
-    run("extract.py", source, pages / "001.svg", "--group", "arrows")
+    run("extract.py", source, page, "--group", "arrows")
     line, head, path = export(tmp_path)[0].shapes
     assert (line.begin_x, line.begin_y, line.end_x, line.end_y) == (
         20 * PX,
@@ -138,7 +138,7 @@ def test_scaled_lines_and_polygons_use_canvas_coordinates(tmp_path):
     assert (path.left, path.top) == (22 * PX, 14 * PX)
 
 
-def test_small_icon_gets_minimum_slide_without_scaling_or_recoloring(tmp_path):
+def test_small_icon_gets_minimum_slide_without_scaling_or_recoloring(tmp_path, page):
     source = tmp_path / "small.svg"
     source.write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 50">
@@ -146,15 +146,13 @@ def test_small_icon_gets_minimum_slide_without_scaling_or_recoloring(tmp_path):
     </svg>""",
         encoding="utf-8",
     )
-    pages = tmp_path / "pages"
-    pages.mkdir()
-    run("extract.py", source, pages / "001.svg")
+    run("extract.py", source, page)
     box = export(tmp_path)[0].shapes[0]
     assert (box.width, box.height) == (20 * PX, 30 * PX)
     assert str(box.fill.fore_color.rgb) == "33AAFF"
 
 
-def test_whole_icon_keeps_group_id_unique_and_named_color(tmp_path):
+def test_whole_icon_keeps_group_id_unique_and_named_color(tmp_path, page):
     source = tmp_path / "icon.svg"
     source.write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
@@ -162,11 +160,45 @@ def test_whole_icon_keeps_group_id_unique_and_named_color(tmp_path):
     </svg>""",
         encoding="utf-8",
     )
-    pages = tmp_path / "pages"
-    pages.mkdir()
-    page = pages / "001.svg"
     run("extract.py", source, page)
     assert len(ET.parse(page).findall(".//*[@id='icon']")) == 1
     group = export(tmp_path)[0]
     assert group.name == "icon"
     assert str(group.shapes[0].fill.fore_color.rgb) == "FFFFFF"
+
+
+def test_scaled_arc_can_be_reopened_and_exported(tmp_path, page):
+    source = tmp_path / "arc.svg"
+    source.write_text(
+        """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+      <g id="icon" transform="scale(2)">
+        <path d="M10 20 a10 10 0 0 1 20 0" stroke="#000000" fill="none"/>
+      </g>
+    </svg>""",
+        encoding="utf-8",
+    )
+    run("extract.py", source, page, "--group", "icon")
+    arc = export(tmp_path)[0].shapes[0]
+    assert (arc.left, arc.width, arc.height) == (20 * PX, 40 * PX, 20 * PX)
+
+
+@pytest.mark.parametrize(
+    ("element", "reason"),
+    [
+        ('<text id="part" stroke="red" fill="blue">Label</text>', "stroke"),
+        ('<rect id="part" width="50" height="40" rx="2" ry="10"/>', "rx"),
+        ('<path id="part" stroke-linejoin="arcs" d="M0 0L5 5"/>', "stroke-linejoin"),
+    ],
+)
+def test_unsupported_shape_reports_source_group_and_element(tmp_path, element, reason):
+    source = tmp_path / "source.svg"
+    source.write_text(
+        f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+      <g id="icon">{element}</g>
+    </svg>""",
+        encoding="utf-8",
+    )
+    page = tmp_path / "001.svg"
+    error = run("extract.py", source, page, "--group", "icon", success=False)
+    assert "source.svg#icon" in error and "part" in error and reason in error
+    assert not page.exists()

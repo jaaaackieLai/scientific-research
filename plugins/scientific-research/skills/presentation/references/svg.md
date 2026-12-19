@@ -20,7 +20,7 @@
 
 ## 沿用 SVG 元件
 
-先查使用者指定的圖稿及內部群組，再查專案素材與[模型架構範本及小圖示](diagram-assets.md)。只在副本操作。以下指令從技能目錄執行，輸出目錄須已存在。省略 `--group` 可取用整圖。
+先查使用者指定的圖稿及內部群組，再查專案素材，最後查[模型架構範本及小圖示](diagram-assets.md)。只補畫缺少的元件。只在副本操作。以下指令從技能目錄執行，輸出目錄須已存在。省略 `--group` 可取用整圖。
 
 ```sh
 python scripts/extract.py assets/ml-visuals-icons/module.svg "<work>/pages/001.svg" --group module-rounded

@@ -29,6 +29,8 @@ from paths_svg import (
 )
 
 SVG = "{http://www.w3.org/2000/svg}"
+CAPS = {"round": "rnd", "square": "sq", "butt": "flat"}
+JOINS = {"round": "round", "miter": "miter", "bevel": "bevel"}
 STYLE = set(
     "fill stroke stroke-width stroke-linecap stroke-linejoin "
     "font-size font-family font-weight text-anchor".split()
@@ -211,12 +213,10 @@ def draw(shapes, e, parent, folder):
         paint(shape.line.fill, style.get("stroke", "none"))
         shape.line.width = emu(float(style.get("stroke-width", 1)))
         line = shape.element.spPr.get_or_add_ln()
-        caps = {"round": "rnd", "square": "sq", "butt": "flat"}
-        joins = {"round": "round", "miter": "miter", "bevel": "bevel"}
         if "stroke-linecap" in style:
-            line.set("cap", caps[style["stroke-linecap"]])
+            line.set("cap", CAPS[style["stroke-linecap"]])
         if "stroke-linejoin" in style:
-            line.append(OxmlElement("a:" + joins[style["stroke-linejoin"]]))
+            line.append(OxmlElement("a:" + JOINS[style["stroke-linejoin"]]))
         # Remove inherited Office shape effects.
         preset = shape.element.find(qn("p:style"))
         if preset is not None:
