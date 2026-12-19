@@ -250,5 +250,5 @@ def save(fig, path, formats=("pdf", "png"), dpi=300):
     fig.tight_layout(pad=2)
     out = [path.with_suffix(f".{ext}") for ext in formats]
     for p in out:
-        fig.savefig(p, dpi=dpi)
+        fig.savefig(p, dpi=dpi, bbox_inches="tight", pad_inches=0.1)
     return out
