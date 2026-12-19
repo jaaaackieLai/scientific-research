@@ -8,10 +8,11 @@ from pathlib import Path
 from typing import NamedTuple
 from xml.etree import ElementTree as ET
 
-from PIL import ImageColor
+from PIL import Image, ImageColor
 from pptx import Presentation
 
-from export import STYLE, check_element, draw, emu, tag
+from export import STYLE, check_element, draw, emu, image_path, page_size, tag
+from paths_svg import parse_svg_path, svg_path_to_absolute
 
 
 class Box(NamedTuple):
@@ -61,11 +62,18 @@ class Item(NamedTuple):
     fill: str
 
 
-def visual_checks(item, style, previous, canvas, min_font, report):
+def visual_checks(item, node, style, previous, canvas, min_font, report):
     name, kind, box, fill = item
     if not canvas.contains(box):
         # The exporter estimates the text frame and includes curve control points.
         level = "WARNING" if kind in ("text", "path") else "ERROR"
+        if kind == "path":
+            for command in svg_path_to_absolute(parse_svg_path(node.attrib["d"])):
+                if command.args:
+                    x, y = command.args[-2:]
+                    if not canvas.contains(Box(x, y, x, y)):
+                        level = "ERROR"
+                        break
         report(name, "bounds", f"{box} exceeds canvas {canvas}", level)
     if kind == "text":
         size = float(style.get("font-size", 16)) * 0.75
@@ -100,14 +108,30 @@ def visual_checks(item, style, previous, canvas, min_font, report):
             )
         ) and canvas.contains(box):
             report(name, "stroke-bounds", "Stroke may cross canvas edge", "WARNING")
+    if kind in (
+        "rect",
+        "circle",
+        "ellipse",
+        "polygon",
+        "path",
+        "polyline",
+        "line",
+    ) and (fill == "none" or kind == "line"):
+        if stroke == "none" or width <= 0:
+            return
+        if kind == "rect":
+            interior = Box(
+                box.left + width / 2,
+                box.top + width / 2,
+                box.right - width / 2,
+                box.bottom - width / 2,
+            )
+            previous = [old for old in previous if not interior.contains(old.box)]
     for old in previous:
         if not box.overlaps(old.box):
             continue
         if old.kind == "text" or (
-            kind in ("rect", "image")
-            and fill != "none"
-            and box.contains(old.box)
-            and old.kind != "text"
+            kind in ("rect", "image") and fill != "none" and box.contains(old.box)
         ):
             report(old.name, "occlusion", f"May be covered by {name}", "WARNING")
 
@@ -159,7 +183,7 @@ def load_rules(path, pages):
     return rules
 
 
-def inspect_page(page, rules, min_font):
+def inspect_page(page, rules, min_font, expected):
     issues = []
 
     def report(name, code, message, level="ERROR"):
@@ -169,9 +193,10 @@ def inspect_page(page, rules, min_font):
         root = ET.parse(page).getroot()
     except (OSError, ET.ParseError, LookupError, ValueError) as exc:
         report("/", "xml", exc)
-        return issues
+        return issues, expected
 
     ids, names, boxes = set(), {}, {}
+    invalid = set()
     for index, node in enumerate(root.iter(), 1):
         name = node.get("id") or f"{tag(node)}[{index}]"
         names[node] = name
@@ -182,34 +207,50 @@ def inspect_page(page, rules, min_font):
             if key in ids:
                 report(name, "duplicate-id", "ID occurs more than once")
             ids.add(key)
+        # The exporter replaces entire native tables, but SVG previews still use their children.
+        try:
+            check_element(node)
+            if tag(node) == "image":
+                with Image.open(
+                    image_path(node, page.parent), formats=["PNG", "JPEG"]
+                ) as img:
+                    img.verify()
+        except (
+            OSError,
+            KeyError,
+            ValueError,
+            SyntaxError,
+            Image.DecompressionBombError,
+        ) as exc:
+            report(name, "image" if tag(node) == "image" else "export", exc)
+            invalid.add(node)
 
     deck = Presentation()
     try:
-        x, y, w, h = map(float, root.attrib["viewBox"].split())
-        if tag(root) != "svg" or x or y or not (0 < w < math.inf and 0 < h < math.inf):
-            raise ValueError("Expected SVG with viewBox='0 0 width height'")
+        w, h = page_size(root, expected)
         canvas = Box(0, 0, w, h)
         deck.slide_width, deck.slide_height = emu(w), emu(h)
     except (KeyError, ValueError) as exc:
         report("/", "canvas", exc)
-        return issues
+        return issues, expected
 
     previous = []
     # Measure the same native objects as export.py without writing a presentation.
     shapes = deck.slides.add_slide(deck.slide_layouts[6]).shapes
 
     def visit(node, parent):
+        if node in invalid:
+            return None
         name, kind = names[node], tag(node)
         style = parent | {k: v for k, v in node.attrib.items() if k in STYLE}
         try:
-            check_element(node)
             if node is root or (
                 kind == "g" and "data-pptx-replace-with" not in node.attrib
             ):
                 before = len(issues)
                 children = [b for child in node if (b := visit(child, style))]
                 if not children:
-                    if len(issues) == before:
+                    if len(issues) == before and not invalid:
                         report(name, "empty", "No drawable content")
                     return None
                 box = Box(
@@ -234,7 +275,7 @@ def inspect_page(page, rules, min_font):
                     )
                 )
                 item = Item(name, kind, box, style.get("fill", "#000000"))
-                visual_checks(item, style, previous, canvas, min_font, report)
+                visual_checks(item, node, style, previous, canvas, min_font, report)
                 previous.append(item)
             if "id" in node.attrib:
                 boxes[name] = box
@@ -252,7 +293,7 @@ def inspect_page(page, rules, min_font):
 
     visit(root, {})
     align(boxes, rules, report)
-    return issues
+    return issues, (w, h)
 
 
 def main():
@@ -281,10 +322,19 @@ def main():
         rules = load_rules(args.align, pages)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
-    results = {
-        page.name: inspect_page(page, rules.get(page.name, []), args.min_font_pt)
-        for page in pages
-    }
+    results = {}
+    expected = None
+    for page in pages:
+        try:
+            results[page.name], expected = inspect_page(
+                page, rules.get(page.name, []), args.min_font_pt, expected
+            )
+        except (
+            Exception
+        ) as exc:  # Preserve the rest of the report if a library rejects a page.
+            results[page.name] = [
+                dict(level="ERROR", id="/", code="page", message=str(exc))
+            ]
     for name, issues in results.items():
         print(name if issues else f"{name} PASS")
         for item in issues:

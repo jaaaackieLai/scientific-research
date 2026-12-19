@@ -240,6 +240,15 @@ def check_element(e):
         raise ValueError(f"Unsupported attributes or children on {t}: {sorted(extra)}")
 
 
+def page_size(root, expected):
+    x, y, w, h = map(float, root.attrib["viewBox"].split())
+    if (tag(root) != "svg" or x or y or not (96 <= w <= 5376 and 96 <= h <= 5376)):
+        raise ValueError('Expected viewBox="0 0 width height" with 96 to 5376 px per side')
+    if expected is not None and expected != (w, h):
+        raise ValueError(f"Expected {expected[0]:g} x {expected[1]:g} px, got {w:g} x {h:g}")
+    return w, h
+
+
 def build(folder, out):
     pages = sorted(folder.glob("*.svg"))
     if not pages or out.suffix.lower() != ".pptx":
@@ -251,18 +260,7 @@ def build(folder, out):
             root = ET.parse(page).getroot()
             for e in root.iter():
                 check_element(e)
-            x, y, w, h = map(float, root.attrib["viewBox"].split())
-            if (
-                tag(root) != "svg"
-                or x
-                or y
-                or min(w, h) <= 0
-                or canvas not in (None, (w, h))
-            ):
-                raise ValueError(
-                    'Use the same viewBox="0 0 width height" on every page'
-                )
-            canvas = w, h
+            canvas = w, h = page_size(root, canvas)
             deck.slide_width, deck.slide_height = emu(w), emu(h)
             slide = deck.slides.add_slide(deck.slide_layouts[6])
             for child in root:

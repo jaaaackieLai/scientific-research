@@ -186,3 +186,66 @@ def test_empty_group_and_unexportable_canvas_do_not_pass(tmp_path):
     results = validate(tmp_path, status=1)
     assert ("missing", "empty") in {(i["id"], i["code"]) for i in results["empty.svg"]}
     assert results["tiny.svg"][0]["code"] == "canvas"
+
+
+def test_outlines_around_labels_do_not_count_as_occlusion(tmp_path):
+    svg(
+        tmp_path / "border.svg",
+        """
+      <text id="title" x="100" y="120" font-size="30">Diagram</text>
+      <rect id="frame" x="30" y="30" width="500" height="220" fill="none" stroke="#000000"/>
+      <rect id="clear" x="80" y="100" width="80" height="50" fill="none"/>
+      <line id="over" x1="50" x2="250" y1="110" y2="110" stroke="#000000"/>
+    """,
+    )
+    (issue,) = validate(tmp_path)["border.svg"]
+    assert (issue["id"], issue["code"]) == ("title", "occlusion")
+    assert "over" in issue["message"]
+
+
+def test_renderer_keeps_later_pages_after_unknown_encoding(tmp_path):
+    pytest.importorskip("resvg_py")
+    (tmp_path / "01.svg").write_bytes(b'<?xml version="1.0" encoding="notreal"?><svg/>')
+    svg(tmp_path / "02.svg", '<rect width="30" height="40"/>')
+    output = tmp_path / "review"
+    cli("render.py", tmp_path, output, status=1)
+    first, second = json.loads((output / "render.json").read_text(encoding="utf-8"))[
+        "svg"
+    ]
+    assert "error" in first and (output / second["png"]).is_file()
+
+
+def test_page_errors_are_isolated_and_all_slides_share_canvas(tmp_path):
+    for name, width in [("01", "1e308"), ("02", "640"), ("03", "800"), ("04", "640")]:
+        (tmp_path / f"{name}.svg").write_text(
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 360"><rect width="50" height="50"/></svg>',
+            encoding="utf-8",
+        )
+    results = validate(tmp_path, status=1)
+    assert {name for name, rows in results.items() if rows} == {"01.svg", "03.svg"}
+    assert results["03.svg"][0]["code"] == "canvas"
+
+
+def test_table_children_are_checked_even_when_native_table_replaces_them(tmp_path):
+    svg(
+        tmp_path / "01.svg",
+        """<g id="values" data-pptx-replace-with="table">
+    <metadata type="application/json">{"x":40,"y":30,"width":400,"height":100,"columns":["x"],"rows":[["4"]]}</metadata>
+    <image id="missing" href="missing.png" width="100" height="40"/>
+    <use id="unknown" href="#x"/></g>""",
+    )
+    issues = validate(tmp_path, status=1)["01.svg"]
+    assert {item["id"] for item in issues} == {"missing", "unknown"}
+
+
+def test_outside_path_endpoint_is_an_error_but_control_points_are_not(tmp_path):
+    svg(
+        tmp_path / "01.svg",
+        """<path id="outside" d="M620 20L675 30"/>
+        <path id="curve" d="M100 50C150 -10 180 -10 200 50"/>""",
+    )
+    result = validate(tmp_path, status=1)["01.svg"]
+    assert {(i["id"], i["level"]) for i in result} == {
+        ("outside", "ERROR"),
+        ("curve", "WARNING"),
+    }

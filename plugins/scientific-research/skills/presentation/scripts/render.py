@@ -58,7 +58,7 @@ def render_svg(pages, run, width, report):
             path = run / f"svg-{i:03}.png"
             path.write_bytes(data)
             record_png(record, path)
-        except (OSError, ValueError, SyntaxError, KeyError, ET.ParseError) as exc:
+        except Exception as exc:  # Isolate XML, image and renderer failures per file.
             record["error"] = str(exc)
 
 
@@ -132,6 +132,7 @@ def main():
             render_svg(pages, run, args.width, report)
         except ImportError as exc:
             report["unverified"].append(f"SVG: {exc}")
+            report["svg"] = [{"source": page.name, "error": str(exc)} for page in pages]
     if args.pptx:
         report["deck"] = args.pptx.name
         try:
