@@ -91,4 +91,4 @@ cp -rf "scientific-research/plugins/scientific-research/skills/"* ".agents/skill
 Notes:
 - This copies the current version. After the skills here are updated, copy them again to sync.
 - With this method, skill names have no prefix.
-- grill-with-docs's sub-agent ships as a plugin agent (`plugins/scientific-research/agents/`), which only loads with Option 1. A copied skill falls back to a general-purpose sub-agent that follows its `roles/` file.
+- The `grill-with-docs` and `presentation` reviewers ship in `plugins/scientific-research/agents/`. When a named agent is unavailable, the skill delegates to a fresh general-purpose agent using the same role file. See [batch validation and visual review](plugins/scientific-research/skills/presentation/references/review.md) for the SVG and PowerPoint workflow.

@@ -134,12 +134,18 @@ description: 製作論文簡報與研究方法報告，直接繪製論文框架�
 
 ```sh
 python -m pip install -r "<skill>/requirements.txt"
+python "<skill>/scripts/validate.py" "<work>/pages" --json "<work>/validation.json"
+```
+
+依[批次驗證與視覺審查](references/review.md)修正明確錯誤後再匯出。
+
+```sh
 python "<skill>/scripts/export.py" "<work>/pages" "<project>/presentation/<topic>.pptx"
 ```
 
 ## 交付
 
-重新開啟 PPTX，核對頁序、物件可編輯性和文字裁切。
+依[視覺審查流程](references/review.md)渲染 SVG 和 PPTX，交給獨立的 `presentation-reviewer` 先讀圖，再核對來源與警告。主 agent 修正後重新驗收。重新開啟 PPTX，核對頁序、物件可編輯性和文字裁切。
 
 - 新建論文簡報時，確認已替換所有提示與範例。封面不顯示頁碼，其餘各頁保留 PowerPoint 頁碼欄位。斜線後填入含封面的實際總頁數。
 - 修改既有簡報時，核對其餘內容未變後再存回專案的 `presentation/`。保留專案外的原檔。

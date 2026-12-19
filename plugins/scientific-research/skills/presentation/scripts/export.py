@@ -169,13 +169,18 @@ def label(shapes, e, style):
     return shape
 
 
-def picture(shapes, e, folder):
+def image_path(e, folder):
     ref = e.attrib["href"]
     if Path(ref).anchor or ":" in ref:
         raise ValueError("Use an image relative to the SVG directory")
     path = (folder / ref).resolve()
     if not path.is_relative_to(folder.resolve()) or path.suffix.lower() not in (".png", ".jpg", ".jpeg"):
         raise ValueError("Use a local PNG or JPEG inside the SVG directory")
+    return path
+
+
+def picture(shapes, e, folder):
+    path = image_path(e, folder)
     x, y, w, h = (float(e.get(k, 0)) for k in ("x", "y", "width", "height"))
     if not all(map(math.isfinite, (x, y, w, h))) or min(w, h) <= 0:
         raise ValueError("Expected a finite image box with positive dimensions")
@@ -223,6 +228,16 @@ def draw(shapes, e, parent, folder):
             shape.element.remove(preset)
     if e.get("id"):
         shape.name = e.get("id")
+    return shape
+
+
+def check_element(e):
+    t = tag(e)
+    if t not in FIELDS:
+        raise ValueError(f"Unsupported element {t}")
+    extra = set(e.attrib) - STYLE - {"id"} - set(FIELDS[t].split())
+    if extra or (len(e) and t not in ("svg", "g")):
+        raise ValueError(f"Unsupported attributes or children on {t}: {sorted(extra)}")
 
 
 def build(folder, out):
@@ -235,14 +250,7 @@ def build(folder, out):
         try:
             root = ET.parse(page).getroot()
             for e in root.iter():
-                t = tag(e)
-                if t not in FIELDS:
-                    raise ValueError(f"Unsupported element {t}")
-                extra = set(e.attrib) - STYLE - {"id"} - set(FIELDS[t].split())
-                if extra or (len(e) and t not in ("svg", "g")):
-                    raise ValueError(
-                        f"Unsupported attributes or children on {t}: {sorted(extra)}"
-                    )
+                check_element(e)
             x, y, w, h = map(float, root.attrib["viewBox"].split())
             if (
                 tag(root) != "svg"

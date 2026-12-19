@@ -26,3 +26,6 @@
 | 原生表格 | 使用者可逐格編輯的 PowerPoint 表格 |
 | 原生方程式 | PowerPoint 以 Office Math Markup Language（OMML）儲存的方程式 |
 | 外部圖片 | 嵌入 PPTX 的 PNG 或 JPEG，使用者可移動、縮放或替換整張圖片 |
+| 批次驗證 | 逐檔檢查匯出用 SVG，列出明確錯誤與需要視覺複核的警告 |
+| 視覺審查 | 先只看渲染圖，再核對來源、投影片及驗證報告 |
+| presentation-reviewer | 只讀取指定圖稿和依據，逐頁回報視覺審查結果的獨立 agent |
