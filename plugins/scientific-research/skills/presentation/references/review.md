@@ -1,16 +1,16 @@
-# 批次驗證與視覺審查
+# Batch validation and visual review
 
-主 agent 負責執行工具和修正圖稿。以下指令從技能目錄執行。每次修正後重新驗證、匯出與渲染受影響的頁面，再請審查員複核。
+The main agent runs the tools and corrects the artwork. Run the commands below from the skill directory. After each correction, validate, export, and render the affected slides again, then ask the reviewer to recheck them.
 
-## 1. 檢查匯出用 SVG
+## 1. Validate SVGs for export
 
-先依 [SVG 規格](svg.md)準備頁面。工具依檔名排序，檢查指定目錄第一層的 SVG。同一批頁面使用相同的畫布，每邊 96 至 5376 px。方法流程圖預設以次要註記的 20 pt 為下限。整頁含引用與頁碼時，依版面使用 `--min-font-pt 12`。另按元素用途核對最終字級。
+Prepare the slides according to the [SVG specification](svg.md). The validator checks SVGs directly inside the specified directory in filename order. Use the same canvas size throughout a batch. Each dimension must be between 96 and 5376 px. For method diagrams, the default minimum font size is 20 pt, the size of secondary annotations. For full slides with citations and slide numbers, use `--min-font-pt 12` as the layout requires. Check the final font size of each element against its role separately.
 
 ```sh
 python scripts/validate.py "<work>/pages" --json "<work>/validation.json"
 ```
 
-只檢查明確指定的對齊關係。有要求時加上 `--align "<work>/align.json"`。例如以下規則逐欄核對兩排方格的水平中心。單位是 SVG px，容許差距預設為 0。可選 `left`、`cx`、`right`、`top`、`cy`、`bottom`。
+Check only explicitly specified alignments. When the task requires these checks, add `--align "<work>/align.json"`. The example checks the horizontal centers of squares in two rows, column by column. Specify distances in SVG pixels. The default tolerance is 0. Supported axes are `left`, `cx`, `right`, `top`, `cy`, and `bottom`.
 
 ```json
 {
@@ -21,24 +21,24 @@ python scripts/validate.py "<work>/pages" --json "<work>/validation.json"
 }
 ```
 
-- 工具以檔名及元件 ID 回報。沒有 ID 時，工具用標籤及文件順序定位。先修正 ERROR 再匯出，包括空白或重複 ID、缺圖、不支援的匯出格式、圖形越界和指定對齊失敗。
-- WARNING 交給審查員核對。文字框、曲線控制點、筆畫越界和遮擋都依外框估算。線條對比以包住元件的最近下層實色矩形或白底估算，低於 3:1 時警告。遇到圖片或複雜背景時另看實際渲染圖。
-- 結束碼 0 代表沒有明確錯誤，仍可能有警告。1 代表檔案有錯，2 代表參數或規則有錯。修正後可重用報告路徑。
+- The validator identifies elements by filename and ID. For elements without IDs, it uses the tag and document order. Fix every ERROR before export. Errors include blank or duplicate IDs, missing images, unsupported export formats, shapes outside the canvas, and failed alignment checks.
+- Send each WARNING to the reviewer. The validator uses bounding boxes to estimate text bounds, curve control point and stroke overflow, and occlusion. It estimates line contrast against the nearest underlying solid rectangle that contains the element, or against white. It warns below 3:1. Inspect the actual rendering for images and complex backgrounds.
+- Exit code 0 means no confirmed errors, though warnings may remain. Code 1 indicates file errors. Code 2 indicates invalid arguments or rules. You may reuse the report path after corrections.
 
-## 2. 渲染
+## 2. Render
 
-用 `requirements.txt` 安裝相依套件。SVG 使用 resvg-py。PPTX 需要 Windows、PowerPoint 和 pywin32。只有逐頁 SVG 與 PPTX 順序相同時才使用 `--pair`。
+Install dependencies from `requirements.txt`. SVG rendering uses resvg-py. PPTX rendering requires Windows, PowerPoint, and pywin32. Use `--pair` only when the SVGs and PPTX slides match one to one in the same order.
 
 ```sh
 python scripts/render.py "<work>/pages" "<work>/review" --pptx "<work>/deck.pptx" --pair
 ```
 
-只審 SVG 時省略 `--pptx` 和 `--pair`。只有既有簡報時省略頁面目錄與 `--pair`。局部修改僅送審指定頁面。圖稿放進模板時，依工作紀錄指定圖稿與頁碼的對應關係。
+For SVG-only review, omit `--pptx` and `--pair`. For an existing presentation without SVGs, omit the pages directory and `--pair`. For local edits, submit only the requested slides for review. When placing artwork in a template, use the work log to map each image to its slide number.
 
-每次執行建立新目錄。只使用本次 `render.json` 列出的 PNG，路徑相對於報告。檢查渲染工具、頁碼、失敗紀錄和 `unverified`。缺少渲染工具時，保留成功的結果並列出未驗證項目。原生表格與方程式須看 PowerPoint 成品。
+Each run creates a new directory. Use only PNGs listed in the current `render.json`. Resolve paths relative to the report. Check the rendering tools, slide numbers, failures, and `unverified` entries. If a renderer is missing, keep successful results and list outstanding checks. Inspect native tables and equations in the final PowerPoint output.
 
-## 3. 交給獨立審查員
+## 3. Request independent review
 
-1. 啟動 `scientific-research:presentation-reviewer`，不傳對話歷史。Codex 或沒有此角色的環境用全新通用 sub-agent，指定唯讀並依 [審查角色](../roles/presentation-reviewer.md) 執行。第一輪只提供圖號及 PNG 路徑。優先給投影片，沒有投影片時給 SVG 渲染圖。請它先回報讀圖結果。
-2. 將兩種渲染圖、頁碼對照、驗證報告與允許查閱的依據交給同一位審查員。純排版審查不提供研究資料。請它執行第二輪，逐頁回報。主 agent 修正後重跑，涉及圖意變更時另開新審查員重新讀圖。
-3. 若環境不能啟動 sub-agent，主 agent 依角色檔自行複核，交付時註明未經獨立審查。記錄渲染工具、審查頁面、修正結果及未驗證項目。
+1. Start `scientific-research:presentation-reviewer` without conversation history. In Codex or any environment without this role, start a fresh general-purpose sub-agent with read-only access and give it the [reviewer instructions](../roles/presentation-reviewer.md). For round 1, supply only figure numbers and PNG paths. Prefer rendered slides. If unavailable, supply rendered SVGs. Ask the reviewer to report its interpretation before proceeding.
+2. Give the same reviewer both sets of renderings, the slide mapping, the validation report, and the permitted sources. Withhold research material for layout-only reviews. Request a round 2 report for each slide. The main agent corrects issues and repeats the checks. If a change affects the diagram's meaning, start a fresh reviewer for a new interpretation.
+3. If the environment cannot start a sub-agent, the main agent follows the reviewer instructions and discloses at delivery that the review lacked independence. Record the rendering tools, slides reviewed, corrections and their outcomes, and outstanding checks.

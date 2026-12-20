@@ -1,153 +1,155 @@
 ---
 name: presentation
-description: 製作論文簡報與研究方法報告，直接繪製論文框架圖（Framework Overview）、模型架構與模組細節 SVG。將 SVG 匯出為可編輯的 PowerPoint 簡報，或局部修改既有 PPTX。支援原生表格與方程式。實驗結果表由 table-smith 製作，實驗結果圖由 figure-smith 製作。
+description: Create editable PowerPoint presentations for research papers and methods, or revise selected objects in an existing PPTX. Draw framework overviews, model architectures, and module details in SVG and export them to PowerPoint. Use native tables and equations. Use table-smith for experimental tables and figure-smith for experimental figures.
 ---
 
-# 製作可編輯的 PPTX
+# Create editable PowerPoint presentations
 
-先查看目標專案的 `presentation/AGENTS.md` 和使用者指定的檔案。多份簡報符合時，列出路徑請使用者選擇。
+Read the target project's `presentation/AGENTS.md` and the files the user specifies. If several presentations match, list their paths and ask the user to choose one.
 
-**論文簡報的唯一排版依據是使用者指定的模板**。未另指定時，使用[技能模板](assets/paper-template.pptx)。直接檢查模板中的對應頁面，不開啟其他簡報、舊稿或預覽圖作為排版參考。專案紀錄只用於定位目標與追溯來源。論文原圖與 SVG 素材只用於繪圖。
+**Use the user's template as the sole layout reference for paper presentations.** If the user supplies none, use the [bundled template](assets/paper-template.pptx). Inspect the corresponding slides in the template directly. Do not consult other presentations, earlier drafts, or previews for layout. Use project records only to locate the target and trace sources. Use figures from the paper and SVG assets only to draw diagrams.
 
-**修改既有 PPTX** 時，先複製原檔。用 PowerPoint 或 `python-pptx` 開啟副本，只改指定物件。保留其餘頁面、母片、備註和媒體。PowerPoint 另存後，`python-pptx` 可能漏列原生方程式。遇到這種情況，請用 PowerPoint 編輯公式。
+**When editing an existing PPTX**, copy it first. Open the copy in PowerPoint or `python-pptx` and change only the requested objects. Preserve all other slides, slide masters, notes, and media. If `python-pptx` misses native equations after PowerPoint saves a copy, edit those equations in PowerPoint.
 
-## 實驗結果圖表
+## Experimental tables and figures
 
-先核對使用者指定或專案內的 PNG 是否符合本次實驗。若成品缺漏、過期或需要修改，請用以下技能從實驗結果檔產生新版。其餘情況直接沿用成品。
+Check that the PNGs supplied by the user or stored in the project match the current experiment. Reuse them unless they are missing, outdated, or need changes. In those cases, regenerate them from the experiment results with the appropriate skill.
 
-- **實驗結果表**由 [table-smith](../table-smith/SKILL.md) 製作。使用 `tables/` 中與目前 `.tex` 和裁切後 PDF 同版的 PNG。只有 `.tex` 時也由該技能編譯。
-- **實驗結果圖**由 [figure-smith](../figure-smith/SKILL.md) 製作。直接沿用該技能的範例和專案 `figures/AGENTS.md` 指定的樣式。除非使用者明確要求，不得自行加入背景格線或覆寫繪圖樣式。簡報使用 `figures/` 的 PNG。
+- **Experimental tables**. Use [table-smith](../table-smith/SKILL.md). Select the PNG in `tables/` that matches the current `.tex` file and cropped PDF. If only the `.tex` file exists, use table-smith to compile it.
+- **Experimental figures**. Use [figure-smith](../figure-smith/SKILL.md). Follow its examples and the style in the project's `figures/AGENTS.md`. Add gridlines or override the plot style only at the user's explicit request. Use the PNG in `figures/`.
 
-`presentation` 只負責等比例置入、排版、圖說、結果解讀與來源記錄。不得自行繪製實驗結果圖或抄錄數值重建實驗結果表。若產出失敗，說明原因，不沿用過期圖片。符號表等說明用表格仍使用 PowerPoint 原生表格。
+Limit `presentation` to placing and scaling images proportionally, arranging slides, writing captions, interpreting results, and recording sources. Never draw experimental figures or transcribe values to reconstruct experimental tables. If generation fails, explain why and leave out stale images. Use native PowerPoint tables for explanatory material such as symbol tables.
 
-## 方法報告與 Methodology 章節
+## Methods presentations and the Methodology section
 
-先從本次論文或設計文件找出研究目標、核心設計與兩者的關係。依[論文簡報模板](assets/paper-template.pptx)第 5、6 頁採用**沙漏式敘事**。先用框架圖說明整體方法，再依理解貢獻所需的順序展開細節，最後將設計連回研究目標或實驗結果。
+Identify the research objective, the core design, and how the design serves the objective in the current paper or design document. Follow the **hourglass structure** on slides 5 and 6 of the [paper template](assets/paper-template.pptx). Start with a Framework Overview of the entire method. Explain the details in the order the audience needs to understand the contribution. Finish by connecting the design to the objective or experimental results.
 
-預設聽眾熟悉同領域的常用運算。製作 Method Detail 時，先寫出每頁要回答的研究問題和一句核心主張，再選圖。若省略某項操作的細節仍能解釋貢獻，圖中標出操作名稱即可。依[方法流程圖規則](references/method-diagrams.md#method-detail-選材與驗收)逐頁檢查選材和條列。
+Assume the audience knows common operations in the field. Before choosing a diagram for each Method Detail slide, write the research question it answers and state its central claim in one sentence. If the contribution remains clear without an operation's internal details, just label the operation. Check each slide's content and bullets against the [Method Detail criteria](references/method-diagrams.md#method-detail-selection-and-review).
 
-論文框架圖、模型架構、模組細節與資料轉換由 `presentation` 直接繪製 SVG。先讀[方法流程圖規則](references/method-diagrams.md)和[框架圖繪製規則](references/framework-overview.md)，依[方法流程圖配色](references/diagram-colors.md)選色。一般系統架構、實驗流程與條件判斷才交給 [diagram-design](../diagram-design/SKILL.md)。
+Use `presentation` to draw framework overviews, model architectures, module details, and data transformations directly in SVG. Read the [method diagram guidelines](references/method-diagrams.md) and [Framework Overview guidelines](references/framework-overview.md) first. Choose colors from the [diagram palette](references/diagram-colors.md). Use [diagram-design](../diagram-design/SKILL.md) only for general system architectures, experimental workflows, and conditional logic.
 
-獨立方法報告可直接從 Method Overview 開始。局部修改既有簡報時，維持使用者指定的範圍。
+A standalone methods presentation may start with Method Overview. Keep edits to an existing presentation within the user's requested scope.
 
-## 論文簡報
+## Paper presentations
 
-先找對應版本的論文筆記。若需要精讀論文、判讀實驗證據或核對官方程式碼，使用 [paper-dissector](../paper-dissector/SKILL.md)。`presentation` 根據筆記或已核對的草稿安排講解順序、選擇內容及審查簡報。筆記的存檔確認依該技能辦理。
+Find the notes for the matching version of the paper. Use [paper-dissector](../paper-dissector/SKILL.md) for close reading, interpreting experimental evidence, or checking official code. Follow its confirmation rules for saving notes. Use the notes or a verified draft to select content, sequence the explanation, and review the slides.
 
-新建論文簡報時，複製[論文簡報模板](assets/paper-template.pptx)到專案的 `presentation/`。依內容複製或刪除範例頁，保留母片與版面。只在副本填入研究內容與個人資訊。技能模板只保留提示文字和通用範例，母片、備註、圖片與檔案屬性也要檢查。
+For a new paper presentation, copy the [paper template](assets/paper-template.pptx) into the project's `presentation/` directory. Duplicate or delete example slides as needed. Preserve the slide masters and layouts. Add research content and personal details only to the copy. Keep only prompts and generic examples in the bundled template. Check its slide masters, notes, images, and file properties as well.
 
-### 依模板選擇內頁
+### Content slide layouts
 
-下表頁碼指模板原始頁序。沿用範例的圖文位置與字級，依內容調整頁數和條列數。藍色矩形標示放圖區域。置入圖稿後移除矩形，並替換提示文字、範例圖表與引用。
+Slide numbers refer to the original template. Keep the examples' text and image positions and font sizes. Adjust the number of slides and bullets to fit the content. Remove the blue rectangles after placing artwork in the areas they mark. Replace prompts, example tables and figures, and sample citations.
 
-| 模板頁 | 用途 | 排版與內容 |
+| Slide | Purpose | Layout and content |
 |---|---|---|
-| 3 | Preliminaries | 上方用一句話說明概念。下方左側用淺綠色框放公式，右側放符號表。 |
-| 4 | Related Work | 左側分組比較兩種既有方法，各用小標題和兩點說明做法與重要性。右側放對應論文的方法圖。底部用粗體箭頭條列指出尚未解決的問題，引用放在細橫線下方。 |
-| 5 | Method Overview | 上方用兩點說明目標與核心設計。下方放完整框架圖，呈現核心設計在整體方法中如何發揮作用。 |
-| 6 | Method Detail | 預設 2 至 4 頁。每頁上方用 2 至 3 點說明一項核心設計的理由、機制與作用。下方用圖呈現關鍵關係。依論點增減頁數和條列數，避免用示例湊數。 |
-| 7 | Experiments / Results（實驗結果表） | 上方用 3 至 4 點說明比較基準、主要差異與解讀。下方置中放實驗結果表。 |
-| 8 | Experiments / Results（實驗結果圖） | 上方用 3 點說明觀察與解讀。下方放實驗結果圖。比較多張子圖時，橫向排列並對齊各子圖。 |
+| 3 | Preliminaries | Explain the concept in one sentence at the top. Below, place the equation in a light green box on the left and the symbol table on the right. |
+| 4 | Related Work | Compare two prior methods on the left. Give each a subheading and two bullets explaining how it works and why it matters. Place the corresponding method diagrams from the papers on the right. Use a bold arrow bullet at the bottom to identify the open problem. Place citations below a thin rule. |
+| 5 | Method Overview | Use two bullets at the top for the objective and core design. Place the full Framework Overview below to show how the design works within the method. |
+| 6 | Method Detail | Use 2 to 4 slides by default. On each slide, use 2 to 3 bullets at the top to explain the rationale, mechanism, and effect of one design choice. Diagram the key relationship below. Adjust slide and bullet counts to the argument. Avoid filler examples. |
+| 7 | Experiments / Results (table) | Use 3 to 4 bullets at the top for the baseline, main differences, and interpretation. Center the experimental table below. |
+| 8 | Experiments / Results (figure) | Use 3 bullets at the top for observations and interpretation. Place the experimental figure below. Align multiple panels horizontally for comparison. |
 
-### 內文撰寫
+### Slide text
 
-- 論文報告以同領域研究者為讀者。沿用原論文的術語，標題可用研究問題、機制或發現。內文直接陳述主張與依據，圖中標示資料與運算。避免照抄模板的引導問題、朗讀圖例、擬人化描述和口語轉場。
-- 每頁聚焦一個論點。方法頁寫出換一筆輸入仍成立的設計原則與適用條件。結果頁交代比較基準、觀察與解讀。若只有標籤或結論，補上缺少的依據，避免重述圖中已有的資訊。
-- 逐句對照講者備註與同頁內容。每句都要能指出對應的文字、圖形、公式或表格。將影響結論的論點、假設、證據與限制摘要到頁面。指圖提示可留在備註，示例座標與算例不列為論據。空間不足就拆頁，讓備註跟著內容移動。製作提示留在工作紀錄。
-- 每段內文及每個條列項目在 PowerPoint 排版後最多 3 行，包含自動換行。超過時先精簡文字，再分段或拆頁，保留指定字級。
-- 公式頁以外的內頁可用 `#BF4520` 標記關鍵詞或核心結論。只標記重點短語，避免整段上色。
-- 實驗結果只簡述關鍵數值與差距。重點說明哪些條件下出現差異、哪些證據支持解釋。若原因尚未驗證，明確標示為假設，說明可能的現象，勿把相關性寫成因果關係。
-- 使用 PowerPoint 原生條列清單。一般圓點條列的段後間距為 6 pt。實驗結果表上方的條列用 12 pt。Related Work 底部的單項箭頭條列用 0 pt。
+- Write for researchers in the same field. Use the paper's terminology. A title may state a research question, mechanism, or finding. State claims and evidence directly. Label data and operations in diagrams. Avoid copying template prompts, reciting legends, personification, and conversational transitions.
+- Focus each slide on one claim. On method slides, state the design principle that holds across inputs and the conditions under which it applies. On results slides, give the baseline, observation, and interpretation. Supply missing evidence when a slide has only labels or conclusions. Avoid repeating information already visible in the figure.
+- Match each sentence in the speaker notes to text, a diagram, an equation, or a table on that slide. Summarize claims, assumptions, evidence, and limitations that affect the conclusion on the slide. Keep pointing cues in the notes. Do not cite example coordinates or worked examples as evidence. If space runs out, split the slide and move the notes with the content. Keep production instructions in the work log.
+- Limit each paragraph and bullet to 3 lines after PowerPoint wraps the text. Shorten the wording first, then split paragraphs or slides as needed. Keep the specified font sizes.
+- On content slides without equations as their focus, use `#BF4520` sparingly for keywords or key conclusions. Highlight short phrases only.
+- Summarize key values and differences briefly. Explain when differences arise and which evidence supports the interpretation. Label unverified explanations as hypotheses and describe the patterns they might explain. Avoid inferring causation from correlation.
+- Use native PowerPoint lists. Set paragraph spacing after ordinary round bullets to 6 pt, after bullets above experimental tables to 12 pt, and after the single arrow bullet at the bottom of Related Work to 0 pt.
 
-### 第 1 頁封面
+### Slide 1 cover
 
-在副本的 `Paper Cover` 版面填入題名與關鍵字。
+Fill in the title and keywords on the copy's `Paper Cover` layout.
 
-- 題名使用粗體。將完整題名放在同一個預留位置，水平和垂直置中於投影片。長題名可依語意分行。計算中心時只計入題名。
-- 保留白底、青綠色細分隔線和底部色帶。關鍵字置中排在分隔線下方。`Keywords:` 使用青綠色粗體，關鍵字使用灰色。
-- 關鍵字下方保留四列。左欄依序為 `Supervisor`、`Presenter`、`Member`、`Date`，靠右對齊。右欄靠左對齊，可獨立編輯。
-- 模板右欄依序填入 `Professor Name`、`Presenter Name`、`Member Name`、`YYYY/MM/DD`。移除個人資訊時只還原右欄的提示文字，保留四個欄位名稱。
+- Put the full title in one bold placeholder. Center it horizontally and vertically on the slide, using only the title to calculate the center. Break long titles at natural phrase boundaries.
+- Keep the white background, thin teal divider, and bottom band. Center the keywords below the divider. Use bold teal for `Keywords:` and gray for the keywords.
+- Keep four rows below the keywords. Right-align `Supervisor`, `Presenter`, `Member`, and `Date` in the left column, in that order. Left-align the right column and keep its entries independently editable.
+- The template's right column contains `Professor Name`, `Presenter Name`, `Member Name`, and `YYYY/MM/DD`, in that order. When removing personal details, restore only these prompts. Keep all four labels.
 
-### 第 2 頁 Outline
+### Slide 2 outline
 
-使用 `Paper Outline` 版面。保留白底與頂端青綠色色帶。左上方放粗體標題 `Outline`，下方用 PowerPoint 原生圓點清單依序列出章名。每章一行，不加編號或小標。右下角顯示「頁碼 / 總頁數」，增刪頁面後更新總頁數。
+Use the `Paper Outline` layout. Keep the white background and teal top band. Place the bold title `Outline` at the upper left. Below it, list the section names in order using native PowerPoint round bullets. Use one line per section without numbers or subheadings. Show `slide number / total slides` at the lower right. Update the total after adding or deleting slides.
 
-下表右欄供規劃內頁時參考，不顯示在 Outline。
+Use the right column only to plan content slides. Omit it from the Outline.
 
-| 章名 | 內頁內容 |
+| Section | Content |
 |---|---|
-| Recap | 回顧先前內容 |
-| Introduction | 問題、動機、主要想法與貢獻 |
-| Preliminaries | 理論、符號、主要目標 |
-| Related Work | 既有方法與限制 |
-| Method | 內頁右上角標示 Methodology。先用 Method Overview，再用 Method Detail 展開設計。 |
-| Experiments / Results | 資料集、基準方法、量化結果、消融實驗、視覺化與分析 |
-| Conclusion | 摘要、未來工作與進行中的研究 |
+| Recap | Review of previous material |
+| Introduction | Problem, motivation, main idea, and contributions |
+| Preliminaries | Theory, notation, and main objective |
+| Related Work | Prior methods and limitations |
+| Method | Show Methodology at the upper right of content slides. Start with Method Overview, then explain the design in Method Detail. |
+| Experiments / Results | Datasets, baselines, quantitative results, ablations, visualizations, and analysis |
+| Conclusion | Summary, future work, and ongoing research |
 
-### 內頁字級
+### Content slide typography
 
-一般文字使用 Calibri，原生方程式使用 Cambria Math。以下字級從第 3 頁起適用。封面和 Outline 保留模板原有字級。
+Use Calibri for text and Cambria Math for native equations. Apply these sizes from slide 3 onward. Keep the template's original sizes on the cover and Outline.
 
-| 元素 | PowerPoint 字級 |
+| Element | PowerPoint font size and style |
 |---|---|
-| 標題 | 36 pt 粗體 |
-| 結果頁副標（選用） | 28 pt 粗體加底線 |
-| Related Work 的方法小標題 | 26 pt 粗體 |
-| 內文及符號表外的行內公式與獨立公式 | 24 pt |
-| 符號表的表頭與 Symbol 欄方程式 | 20 pt |
-| 符號表的 Meaning 欄說明 | 18 pt |
-| 頂端色帶右側的章名 | 17.25 pt 白字 |
-| 頁底引用與頁碼 | 12 pt |
+| Title | 36 pt bold |
+| Optional results subtitle | 28 pt bold and underlined |
+| Method subheadings in Related Work | 26 pt bold |
+| Body text and inline or display equations outside symbol tables | 24 pt |
+| Symbol table headers and equations in the Symbol column | 20 pt |
+| Descriptions in the Meaning column | 18 pt |
+| Section name at the right of the top band | 17.25 pt white |
+| Footer citations and slide numbers | 12 pt |
 
-公式的上下標由 PowerPoint 自動排版。空間不足時調整版面或拆頁，保留指定字級。
+Let PowerPoint format subscripts and superscripts automatically. If space runs out, adjust the layout or split the slide. Keep the specified font sizes.
 
-### 內頁與引用
+### Content slides and citations
 
-內頁沿用白底、頂端青綠色色帶、靠左粗體標題和右下角頁碼。右上角顯示章名。結果頁需要交代實驗條件時，在標題下加副標。依每頁的引用情況選擇版面。
+Keep the white background, teal top band, bold left-aligned title, and slide number at the lower right. Show the section name at the upper right. Add a subtitle below the title when a results slide needs to specify experimental conditions.
 
-- **有引用**時使用 `Paper With References`。在頁底用一條細橫線分隔正文與引用。每筆引用獨立一行，靠左排列。優先使用 MLA，無法取得 MLA 時才用 APA。期刊名與會議名一律用斜體。
-- **無引用**時使用 `Paper Without References`。移除引用欄和頁底細橫線，將空間留給正文。
+- Use `Paper With References` for slides with citations. Separate the body from the citations with a thin horizontal rule at the bottom. Left-align each citation on its own line. Use MLA whenever available and APA only as a fallback. Italicize all journal and conference names.
+- Use `Paper Without References` for slides without citations. Remove the citation field and bottom rule to make room for the body.
 
-用 PowerPoint 核對每筆引用都在同一行，且不遮住頁碼。
+Check in PowerPoint that each citation fits on one line and leaves the slide number visible.
 
-### 公式與符號表
+### Equations and symbol tables
 
-方法章節有核心公式時，在 Method Detail 最後用公式說明前面圖中的機制。公式頁直接沿用模板第 3 頁的版面，方法章節的章名維持 Methodology。
+If the method has core equations, use them at the end of Method Detail to explain the mechanisms in the preceding diagrams. Use the layout of template slide 3 and keep the Methodology section label.
 
-- **每頁聚焦一個論點**。若兩式共用符號與結構，且比較差異正是這頁的重點，優先同頁呈現。若各自需要推導、解釋不同問題或無法在原字級下清楚排版，就分頁。
-- 沿用論文原式與式號，跨頁統一符號與定義。比較頁的標題涵蓋兩式。上下對齊兩個淺綠色公式框，各用一句話說明固定與改變的條件，右側共用一張符號表。保留兩個原式，避免改寫成通式而隱藏差異。
-- 單式頁上方用一句話說明公式的作用，左側淺綠色框放公式，右側放符號表。所有公式頁的文字、公式與符號表沿用模板預設字色，不另加彩色強調。
-- 符號表只列理解本頁所需的符號，可合併相關索引。沿用模板的實際列高與間距，不為了填滿版面而拉高表格。以 PowerPoint 顯示為準。現行模板每列 31.2 pt，含表頭共四列時高 124.8 pt。
-- 公式及行內數學符號都用 PowerPoint 原生方程式，保留上下標、分數與運算結構。交付前用 PowerPoint 核對每個公式都在框內，說明與符號表清楚可讀，且不遮住其他內容。
+- **Focus each slide on one claim.** Prefer a single slide when two equations share notation and structure and the point is to compare their differences. Split them if they need separate derivations, answer different questions, or cannot fit clearly at the specified font sizes.
+- Preserve the paper's equations and equation numbers. Keep notation and definitions consistent across slides. On a comparison slide, use a title that covers both equations. Stack two aligned light green equation boxes and share one symbol table on the right. Give each equation one sentence explaining what stays fixed and what changes. Keep both original equations so a generalized form does not hide the differences.
+- For a single equation, explain its role in one sentence at the top. Put the equation in a light green box on the left and the symbol table on the right. On all equation slides, keep the template's default colors for text, equations, and symbol tables. Avoid extra color emphasis.
+- Include only symbols needed to understand the slide. Group related indices where useful. Preserve the template's row heights and spacing as displayed in PowerPoint. Avoid stretching tables to fill space. The current template uses 31.2 pt per row, or 124.8 pt for four rows including the header.
+- Use native PowerPoint equations for formulas and inline math. Preserve subscripts, superscripts, fractions, and operator structure. Before delivery, check in PowerPoint that each equation fits its box, explanations and symbol tables remain legible, and nothing overlaps.
 
-- 表頭用粗體。只在表頭上、下方加細橫線。表格不加底色、直線或其他框線。
-- `Symbol` 欄置中，每個符號使用原生方程式。
-- `Meaning` 欄靠左。說明使用 Calibri，行內數學符號使用原生方程式。
+Format symbol tables as follows.
 
-## 從 SVG 匯出新簡報
+- Use bold headers with thin horizontal rules directly above and below the header row. Omit shading, vertical lines, and all other borders.
+- Center the `Symbol` column and use a native equation for each symbol.
+- Left-align the `Meaning` column. Use Calibri for descriptions and native equations for inline math.
 
-論文簡報沿用模板副本。若只用 SVG 製作方法流程圖，將匯出的圖形群組放進對應範例頁的放圖區域，保留模板的標題、條列與頁碼。
+## Export a new presentation from SVG
 
-依 [SVG 規格](references/svg.md) 每頁建立一個 SVG。先依[選材順序](references/svg.md#沿用-svg-元件)抽取適用的 SVG 元件。文字、圖形、說明用表格和方程式保留為原生物件。實驗結果圖表以外部圖片置入，可整張替換。不要將整頁轉成圖片。
+Use a copy of the template for paper presentations. If only the method diagrams use SVG, place each exported group in the corresponding example slide's image area. Keep the template's title, bullets, and slide number.
 
-建立專案的 `presentation/` 目錄。以下指令僅用於新簡報。`<skill>` 指本檔所在目錄。使用 Python 3.10 以上版本，缺少套件時才執行第一行。匯出時指定新檔名。
+First [select and extract reusable SVG components](references/svg.md#reuse-svg-components) in the specified order. Create one SVG per slide following the [SVG specification](references/svg.md). Keep text, shapes, explanatory tables, and equations as native objects. Insert experimental tables and figures as images that users can replace as a whole. Never flatten an entire slide into an image.
+
+Create the project's `presentation/` directory. Use the following commands only for new presentations. `<skill>` is the directory containing this file. Use Python 3.10 or later. Run the first command only if dependencies are missing. Choose a new filename for the export.
 
 ```sh
 python -m pip install -r "<skill>/requirements.txt"
 python "<skill>/scripts/validate.py" "<work>/pages" --json "<work>/validation.json"
 ```
 
-依[批次驗證與視覺審查](references/review.md)修正明確錯誤後再匯出。
+Follow the [batch validation and visual review procedure](references/review.md) and fix confirmed errors before exporting.
 
 ```sh
 python "<skill>/scripts/export.py" "<work>/pages" "<project>/presentation/<topic>.pptx"
 ```
 
-## 交付
+## Delivery
 
-依[視覺審查流程](references/review.md)渲染 SVG 和 PPTX，交給獨立的 `presentation-reviewer` 先讀圖，再核對來源與警告。主 agent 修正後重新驗收。重新開啟 PPTX，核對頁序、物件可編輯性和文字裁切。
+Render the SVGs and PPTX following the [visual review procedure](references/review.md). Have an independent `presentation-reviewer` inspect the images first, then check sources and warnings. The main agent fixes issues and repeats the review. Reopen the PPTX and check slide order, object editability, and text clipping.
 
-- 新建論文簡報時，確認已替換所有提示與範例。封面不顯示頁碼，其餘各頁保留 PowerPoint 頁碼欄位。斜線後填入含封面的實際總頁數。
-- 修改既有簡報時，核對其餘內容未變後再存回專案的 `presentation/`。保留專案外的原檔。
+- For a new paper presentation, verify that all prompts and examples have been replaced. Hide the slide number on the cover. Keep the PowerPoint slide number field on every other slide. After the slash, enter the actual slide count including the cover.
+- For edits to an existing presentation, verify that all other content remains unchanged before saving to the project's `presentation/`. Leave any original file outside the project unchanged.
 
-更新 `presentation/AGENTS.md`，記錄簡報路徑、修改頁面與各頁圖表的來源檔及成品路徑。沿用 SVG 時記錄來源路徑及群組 ID，整圖則註明整圖。交付時說明圖片內的文字與數值無法直接編輯，並列出未驗證項目。
+Update `presentation/AGENTS.md` with the presentation path, edited slides, and source and output paths for each slide's tables and figures. For reused SVGs, record the source path and group ID or indicate that you used the entire image. At delivery, explain that users cannot directly edit text or values inside images and list any checks that remain incomplete.

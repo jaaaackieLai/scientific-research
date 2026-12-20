@@ -1,31 +1,31 @@
-# 簡報術語
+# Presentation terminology
 
-| 名稱 | 定義 |
+| Term | Definition |
 |---|---|
-| presentation | 製作與修改可編輯 PPTX 的技能 |
-| PPTX | PowerPoint 簡報檔案格式 |
-| Paper Cover | 論文簡報的 PowerPoint 封面版面，包含題名、關鍵字及 Supervisor、Presenter、Member、Date 四個欄位 |
-| Paper Outline | 論文簡報的 PowerPoint 大綱版面，包含 Outline 標題與單層圓點清單 |
-| Paper With References | 有引用的內頁版面。頁底用細橫線分隔正文與引用 |
-| Paper Without References | 無引用的內頁版面。頁底沒有引用欄和細橫線 |
-| Methodology | 方法章節在內頁右上角的章名，對應 Outline 的 Method |
-| Method Overview | 模板第 5 頁。上方說明目標與核心設計，下方放完整框架圖 |
-| Method Detail | 模板第 6 頁。每頁解釋一項核心設計。上方說明設計理由、機制與作用，下方用圖呈現關鍵關係 |
-| 實驗結果表 | 由 table-smith 製作的實驗數據表。簡報使用與 LaTeX 原始檔同版的 PNG |
-| 實驗結果圖 | 由 figure-smith 製作的實驗數據圖。簡報使用該技能輸出的 PNG |
-| 論文筆記 | paper-dissector 整理的方法、實驗證據、推論與程式碼核對結果 |
-| 方法流程圖 | 由 presentation 規劃、繪製與審查的 SVG，說明研究方法如何運作 |
-| 框架圖（Framework Overview） | Method Overview 中呈現整體方法的圖，說明核心設計如何達成研究目標 |
-| 模組細節圖 | 在 Method Detail 放大核心設計的關鍵關係，與框架圖共用術語和視覺標記 |
-| 沙漏式敘事 | 先用框架圖說明全局，再展開解釋論文貢獻所需的設計，最後將設計連回研究目標或實驗結果 |
-| 模型架構範本 | 供方法流程圖參考的 SVG，示範如何配置模組、分支和連線 |
-| 小圖示 | 在方法流程圖中表示資料、運算或模組的獨立 SVG 元件 |
-| 符號表 | 與公式同頁的原生表格。Symbol 欄列出需要解釋的符號，Meaning 欄放說明 |
-| SVG | 匯出工具用來建立單頁投影片的來源檔 |
-| 原生物件 | 使用者可在 PowerPoint 直接編輯的文字、圖形、表格或方程式 |
-| 原生表格 | 使用者可逐格編輯的 PowerPoint 表格 |
-| 原生方程式 | PowerPoint 以 Office Math Markup Language（OMML）儲存的方程式 |
-| 外部圖片 | 嵌入 PPTX 的 PNG 或 JPEG，使用者可移動、縮放或替換整張圖片 |
-| 批次驗證 | 逐檔檢查匯出用 SVG，列出明確錯誤與需要視覺複核的警告 |
-| 視覺審查 | 先只看渲染圖，再核對來源、投影片及驗證報告 |
-| presentation-reviewer | 只讀取指定圖稿和依據，逐頁回報視覺審查結果的獨立 agent |
+| presentation | Skill for creating and revising editable PPTX files. |
+| PPTX | PowerPoint presentation file format. |
+| Paper Cover | PowerPoint cover layout for a paper presentation. It includes the title, keywords, and four fields for Supervisor, Presenter, Member, and Date. |
+| Paper Outline | PowerPoint outline layout with the title Outline and a single-level bulleted list. |
+| Paper With References | Content slide layout with a thin horizontal rule separating the body from citations at the bottom. |
+| Paper Without References | Content slide layout without a citation field or horizontal rule at the bottom. |
+| Methodology | Section name at the upper right of method slides. It corresponds to Method on the Outline slide. |
+| Method Overview | Template slide 5. The top explains the objective and core design. The full Framework Overview appears below. |
+| Method Detail | Template slide 6. Each slide explains one design choice. The top covers its rationale, mechanism, and effect. A diagram below shows the key relationship. |
+| Experimental table | Table of experimental results produced by table-smith. Use the PNG that matches the current LaTeX source. |
+| Experimental figure | Plot of experimental results produced by figure-smith. Use its PNG output in the presentation. |
+| Paper notes | Record of the method, experimental evidence, inferences, and code checks compiled by paper-dissector. |
+| Method diagram | SVG that explains how a research method works. The presentation skill plans, draws, and reviews it. |
+| Framework Overview | Diagram on the Method Overview slide that shows the full method and how its core design achieves the research objective. |
+| Module detail diagram | Close-up of a key relationship on a Method Detail slide. It uses the same terminology and visual markers as the Framework Overview. |
+| Hourglass structure | Start with the Framework Overview, explain the design details needed to understand the contribution, then connect the design to the research objective or experimental results. |
+| Model architecture template | Reference SVG that shows how to arrange modules, branches, and connections in a method diagram. |
+| Icon | Standalone SVG component that represents data, an operation, or a module in a method diagram. |
+| Symbol table | Native table on an equation slide. The Symbol column lists symbols that need explanation. The Meaning column defines them. |
+| SVG | Source file the exporter uses to create one slide. |
+| Native object | Text, shape, table, or equation that users can edit directly in PowerPoint. |
+| Native table | PowerPoint table that users can edit cell by cell. |
+| Native equation | Equation that PowerPoint stores in Office Math Markup Language (OMML). |
+| External image | PNG or JPEG embedded in a PPTX. Users can move, resize, or replace the entire image. |
+| Batch validation | Check each SVG before export and list confirmed errors and warnings that need visual review. |
+| Visual review | Inspect rendered images first, then check sources, slides, and the validation report. |
+| presentation-reviewer | Independent agent that reads only the specified artwork and supporting material and reports visual review findings for each slide. |

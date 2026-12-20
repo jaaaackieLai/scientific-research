@@ -1,28 +1,28 @@
-# 方法流程圖
+# Method diagrams
 
-## 沙漏式敘事
+## Hourglass structure
 
-由 `presentation` 先確定聽眾要理解的問題。依[模板第 5、6 頁](../SKILL.md#依模板選擇內頁)安排上方條列與下方圖稿。
+Use `presentation` to identify the question the audience needs to understand. Follow [template slides 5 and 6](../SKILL.md#content-slide-layouts) to arrange bullets at the top and artwork below.
 
-1. **Method Overview** 用框架圖交代整體方法。先找出少了哪個關係，聽眾就無法解釋論文貢獻。把這個關係畫在主要位置，保留理解它所需的前後脈絡。
-2. **Method Detail** 依論文貢獻選擇要放大的關係。多個模組共同解釋一項設計時，可放在同一頁。沿用框架圖的名稱、顏色和對應位置。
-3. 若方法包含核心公式，最後依[公式與符號表](../SKILL.md#公式與符號表)對應前面的圖。依論點分頁，需要直接比較的相近公式可同頁呈現。將核心設計連回研究目標，或指出接下來的實驗要驗證什麼。
+1. **Method Overview**. Show the entire method in the Framework Overview. Identify the relationship readers need to explain the paper's contribution. Give that relationship a prominent position and retain enough context on either side to make it clear.
+2. **Method Detail**. Choose which relationships to enlarge based on the paper's contribution. Keep modules together on one slide when they jointly explain a design choice. Reuse the names, colors, and relative positions from the Framework Overview.
+3. If the method has core equations, finish by [linking the equations and symbol tables](../SKILL.md#equations-and-symbol-tables) to the preceding diagrams. Organize slides by claim. Put similar equations together when readers need to compare them directly. Connect the core design to the research objective or identify what the next experiments will test.
 
-若使用者只要一張圖，在總覽中保留核心機制。必要時才放大局部，標出它在總覽中的位置。若只要求修改特定模組，保留其他內容。
+If the user wants a single diagram, keep the core mechanism in the overview. Add a close-up only when needed and mark its location in the overview. If the user asks to change a specific module, leave everything else intact.
 
-## Method Detail 選材與驗收
+## Method Detail selection and review
 
-- **這頁解釋哪項設計選擇？** 說明作者為何採用這項設計，以及它改變了什麼。常用運算只交代它在設計中的作用。若論文改變該運算，展開改變之處及其影響。使用者要求基礎教學或算例時再逐步演示。
-- **換一筆輸入，重點仍成立嗎？** 標題點出核心機制，條列說明設計理由、成立條件或作用。若句子只因示例的索引、長度或取值改變就失效，改寫成一般關係。若只剩「使用某模組」或「提升效果」，補出具體機制。
-- **讀者能指著圖解釋本頁主張嗎？** 讓讀者從圖中指出設計作用在哪裡、如何運作。若圖中只有步驟名稱或示例數值，依[框架圖繪製規則](framework-overview.md#畫出核心機制)補畫關鍵關係。
+- **Which design choice does this slide explain?** Explain why the authors chose it and what it changes. For a common operation, describe only its role in the design. If the paper modifies that operation, show what changed and how it affects the result. Give a step-by-step demonstration only when the user requests a basic tutorial or worked example.
+- **Does the claim hold for a different input?** Name the core mechanism in the title. Use bullets to explain the rationale, conditions, or effect. If changing only the sample indices, length, or values invalidates a statement, rewrite it as a general relationship. Replace vague claims such as "uses a module" or "improves performance" with the specific mechanism.
+- **Can readers explain the claim by pointing to the diagram?** Show where the design takes effect and how it works. If the diagram contains only step names or example values, follow the [Framework Overview guidelines](framework-overview.md#draw-the-core-mechanism) to add the key relationship.
 
-## 確認依據
+## Verify the sources
 
-- 論文方法依 [paper-dissector](../../paper-dissector/SKILL.md) 核對的筆記，標明對應章節、公式或圖號。論文沒有原圖時，標示依據與重繪範圍。區分作者主張、實驗證據與推論。
-- 自訂方法依使用者說明、設計文件或程式碼。使用者限定只看程式碼時，依實際呼叫順序核對，記錄版本、檔案與行號。遇到來源衝突，先釐清會改變流程的差異。不要自行補上運算、參數共享或梯度路徑。
+- For a published method, use the notes checked by [paper-dissector](../../paper-dissector/SKILL.md). Cite the relevant section, equation, or figure number. If the paper has no original diagram, identify the sources and which parts you drew from them. Distinguish the authors' claims, experimental evidence, and inferences.
+- For a custom method, use the user's explanation, design documents, or code. If the user restricts the task to code, verify the actual call order and record the version, files, and line numbers. Resolve conflicting evidence that changes the flow before drawing. Never invent operations, parameter sharing, or gradient paths.
 
-## 繪製與匯出
+## Draw and export
 
-1. 由 `presentation` 依[框架圖繪製規則](framework-overview.md)決定構圖。依[選材順序](svg.md#沿用-svg-元件)取用元件，核對輸入與衍生樣本沿用對應素材。
-2. 依[匯出規格](svg.md)按模組分組，保留原始圖稿。展開樣式與座標轉換，將箭頭轉成可編輯圖形。公式沿用原生方程式與符號表。實驗結果圖表仍交給 figure-smith 或 table-smith。
-3. 執行[批次驗證與視覺審查](review.md)。在 PowerPoint 核對資料流、跨頁對應、實際字級與裁切。保留可編輯的物件，遇到限制時說明原因。排版決策留在工作紀錄。
+1. Use `presentation` to plan the layout according to the [Framework Overview guidelines](framework-overview.md). Select components in the [reuse order](svg.md#reuse-svg-components). Check that inputs and derived samples use the corresponding source assets.
+2. Group objects by module according to the [export specification](svg.md). Preserve the original artwork. Resolve styles and coordinate transforms explicitly and convert arrows to editable shapes. Use native equations and symbol tables. Use figure-smith for experimental figures and table-smith for experimental tables.
+3. Run [batch validation and visual review](review.md). Check data flow, correspondence across slides, actual font sizes, and clipping in PowerPoint. Keep objects editable and explain any limitations. Record layout decisions in the work log.

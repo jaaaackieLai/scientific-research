@@ -1,4 +1,4 @@
 interface:
-  display_name: "可編輯的 PowerPoint 簡報"
-  short_description: "繪製論文框架圖與模組細節 SVG，製作或修改可編輯的 PPTX"
-  default_prompt: "請使用 $presentation 將我的資料製作成可編輯的 PPTX。"
+  display_name: "Editable PowerPoint Presentations"
+  short_description: "Create and edit PPTX slides with SVG model and module diagrams"
+  default_prompt: "Use $presentation to turn my materials into an editable PowerPoint presentation."

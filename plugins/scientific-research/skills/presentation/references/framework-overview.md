@@ -1,67 +1,68 @@
-# 論文框架圖與模組細節圖
+# Framework Overview and module detail diagrams
 
-`presentation` 直接繪製論文方法 SVG，無須載入 `diagram-design`。保留理解機制所需的分支、合併與重複結構。依資料關係選擇連線方式，不限制節點數或箭頭數。
+Use `presentation` to draw method diagrams directly in SVG. There is no need to load `diagram-design`. Keep the branches, merges, and repeated structures needed to understand the mechanism. Choose connections based on data relationships. Do not impose a limit on nodes or arrows.
 
-## 下筆前
+## Before drawing
 
-1. 依本次論文或設計文件，寫出讀者看完圖應能回答的問題。用一句話寫下答案，再選擇能呈現答案的畫法。
-2. 限定只看程式碼時，從指定實作追蹤輸入、分支、回傳值與呼叫端，不讀論文、原圖、圖說或舊稿。先區分訓練和推論路徑。若實作只涵蓋其一，標明範圍。其他情況有原圖時，對照圖說、筆記或程式碼，記下重繪時必須保留的關係。
-3. 選一個能說明核心設計的完整輸出，沿箭頭反查所有必要輸入。把不影響該結果的其他任務或選用輸出移到細節圖。不同路徑可得到同一結果時，將替代路徑畫成短支線。
-4. 依資料類型取用[資料小圖示](diagram-assets.md#資料小圖示)。圖片輸入預設用坐姿小狗。需要區分樣本、類別或物件時，依索引選用不同姿勢的小狗或雙貓。只看程式碼時，仍可查閱技能內的全部素材與範本。素材只提供畫法，方法內容以程式碼為準。
-5. 依[方法流程圖配色](diagram-colors.md)決定哪些角色需要區分。先畫出中性底稿，再替關鍵角色選色。
+1. Use the current paper or design document to identify the question readers should be able to answer after seeing the diagram. Write the answer in one sentence. Then choose a visual representation that conveys it.
+2. For code-only tasks, trace inputs, branches, return values, and callers in the specified implementation. Do not read the paper, original figures, captions, or earlier drafts. Separate training and inference paths first. If the implementation covers only one, state the scope. For other tasks with an original figure, check it against the caption, notes, or code. Record the relationships the redraw must preserve.
+3. Choose one complete output that illustrates the core design. Trace the arrows backward to every required input. Move other tasks and optional outputs that do not affect this result to a detail diagram. Show alternative paths to the same result as short branches.
+4. Choose [data icons](diagram-assets.md#data-icons) by data type. Use the sitting dog for image inputs by default. Use the different dog poses or the two cats from the index to distinguish samples, classes, or objects. Code-only tasks still allow all assets and templates bundled with the skill. Use them for visual guidance only. Derive the method from the code.
+5. Follow the [method diagram palette](diagram-colors.md) to decide which roles to distinguish. Start with a neutral draft, then color the key roles.
 
-只看程式碼時，用短標題指明實作版本與範圍。核對呼叫端實際載入的版本與回傳格式。不同來源共用的骨幹只畫一次。第三方分支須就地標明來源，勿誤接成官方路徑。若前段只留空位、後段才寫入資料，用空心和實心符號標出兩個時點。
+For code-only tasks, use a short title to identify the implementation version and scope. Check which version the caller actually loads and what format it returns. Draw a backbone shared by multiple sources only once. Label each third-party branch with its source where it appears. Keep it distinct from the official path. If an early stage reserves a slot that a later stage fills, use hollow and solid markers to distinguish the two moments.
 
-## 總覽的取捨
+## Choose what to show in the overview
 
-先排無字草圖，讓樣本、變換和結果佔主要空間。兩路共同決定一個輸出時，把共同來源放左邊、合成點放右邊，中間兩列各自往右走。將條件短名寫在分岔點，不要把條件、圖例和標題排在同一行。每條選用支線須標出何時啟用。
+Sketch the layout without text first. Give most of the space to samples, transformations, and results. When two paths jointly determine one output, put their shared source on the left and their merge point on the right. Run the two paths left to right in separate rows. Put a short condition label at the fork. Keep conditions, legend, and title on separate lines. Label when each optional branch runs.
 
-以投影片尺寸驗收。若文字比實例醒目，先刪除重複的標題資訊、硬體條件、預設數字與可從圖讀出的句子。不得因放大實例而省略主幹中的核心操作，或切斷條件資訊的輸入與讀出。圖例另留一行或放入對應模組旁，勿與結果擠在一起。
+Evaluate the diagram at slide size. If text dominates the examples, first remove repeated title information, hardware requirements, default values, and sentences that repeat what the diagram shows. When enlarging examples, preserve core operations along the main path and keep both the input and readout of conditioning information connected. Reserve a separate line for the legend or place it next to the relevant module, clear of the results.
 
-遇到多種設定時，先畫出一種能執行的完整路徑。將切換條件放在區塊標題，框內只畫該設定實際用到的連線。比較不同來源的實作時，並排分區。各區以相同圖示重現共用資料，在區內直接連線。若監督目標來自另一個模型，保留它轉成目標的關鍵步驟。
+For multiple configurations, start with one complete path that can run. Put the switching condition in the block heading and show only the connections active in that configuration. Compare implementations from different sources in adjacent panels. Repeat shared data with identical icons and draw connections within each panel. If a different model supplies supervision, keep the key steps that turn its output into a target.
 
-## 先量放圖區域
+## Measure the image area first
 
-獨立 SVG 依資料關係決定長寬。投影片另依放圖區域重新構圖。以 96 dpi 換算，模板第 5 頁可用 1133 × 389 px，第 6 頁可用 1012 × 302 px。其他版面須重新量測。
+Choose the dimensions of a standalone SVG to suit the data relationships. Recompose the diagram for the available space on a slide. At 96 dpi, the template provides 1133 × 389 px on slide 5 and 1012 × 302 px on slide 6. Measure other layouts separately.
 
-圖中主要文字用 Calibri 24 pt（32 px），次要註記至少 20 pt。以置入後的字級為準。放不下時，先省略常用運算的內部步驟。只將解釋貢獻所需的局部關係移到 Method Detail。
+Use Calibri 24 pt (32 px) for primary text and at least 20 pt for secondary annotations. Check the sizes after placing the diagram. If space runs out, omit the internals of common operations first. Move only the local relationships needed to explain the contribution to Method Detail.
 
-## 依核心關係選畫法
+## Choose a layout for the central relationship
 
-下表列出常見問題。若本次研究探討其他關係，就依該關係構圖。若方法涉及多種關係，先畫出最能解釋貢獻的一種，再補上必要的關係。
+The table covers common questions. If the research addresses another relationship, design the layout around it. For a method with several relationships, draw the one that best explains the contribution first. Add the other necessary relationships afterward.
 
-| 讀者要回答的問題 | 畫法 |
+| Reader's question | How to draw it |
 |---|---|
-| 資料如何轉換？ | 若逐項修改或判定序列，將原始元素、中間值、結果與判定排在同一列或欄。用一筆樣本同時示範改變與保留。只在發生操作的位置標出作用。 |
-| 哪些對象彼此對應或比較？ | 對齊共用的基準，用位置、外框或連線標出對應對象。比較多種設定時，保持共同部分一致，凸顯差異。 |
-| 資訊如何分流、合併或共享？ | 標明共用範圍。若各分支獨立融合相同輸入，先分岔，再在各路內畫融合操作。若多種角色共同運算後分流，用同一組圖形畫出合併、互動與各輸出的取出位置。 |
-| 重複區塊如何改變資料流？ | 總覽標出重複位置與次數。局部展開一個完整區塊，交替運作時並列一對。保留正規化順序、殘差支路與相加點，再用小圖示範核心操作。 |
-| 系統如何反覆更新？ | 畫出一次更新所需的狀態與回傳路徑。若讀者可能混淆先後順序，在回線兩端標出來源與使用的時間步或層次。 |
-| 條件或限制如何影響決策？ | 將條件連到生效位置。若分支互斥，在分岔點標明擇一。若一次操作可同時示範不同結果，優先用一筆樣本逐項對齊輸入、變化與判定。 |
-| 訓練目標如何引導學習？ | 畫出訓練訊號的來源、計算方式與作用範圍。若程式另存主幹或下游取用中間特徵，在取用點標明保留的部分，與只供訓練的輸出分開。 |
+| How does the data change? | For elementwise edits or decisions on a sequence, align each original element, intermediate value, result, and decision in one row or column. Use one sample to show both changed and unchanged elements. Mark the effect only where the operation occurs. |
+| Which items correspond or undergo comparison? | Align items to a common reference. Use position, outlines, or connections to show matches. Keep shared parts identical across configurations and emphasize the differences. |
+| How does information split, merge, or flow through shared components? | Mark the scope of sharing. If each branch independently fuses the same inputs, draw the fork first and show fusion inside each branch. If several roles interact before splitting, use a single group of shapes to show the merge, interaction, and where each output leaves the group. |
+| How do repeated blocks change data flow? | Mark the location and count of repetitions in the overview. Expand one complete block in a close-up, or show a pair side by side for alternating blocks. Preserve normalization order, residual paths, and addition points. Illustrate the core operation with a small diagram. |
+| How does the system update repeatedly? | Show the state and return path for one update. When the order could be ambiguous, label both ends of the loop with the time steps or layers that produce and consume the state. |
+| How do conditions or constraints affect a decision? | Connect each condition to the point where it applies. Mark mutually exclusive branches as a choice at the fork. When one operation can show several outcomes, use one sample and align each input element with its change and decision. |
+| How does the training objective guide learning? | Show the source, calculation, and scope of the training signal. If the code saves the backbone separately or downstream tasks use intermediate features, mark what gets retained at the point of use. Separate it from training-only outputs. |
 
-## 畫出核心機制
+## Draw the core mechanism
 
-- 從公開入口追到核心模組。由匯合點反查每個必要輸入，原始資料若在後段再次使用，須從來源畫出旁路。中間特徵若另有用途，保留產生它的模組邊界。多種輸入若可擇一，先畫出各自如何轉成共用表示。
-- 先定義每個圖形代表的對象。若物理量或層數改變，在連線上標明轉換。空間資料選一個位置，將方向、距離和目標位置畫在同一張幾何圖，清楚區分預測值與推算值。多維資料標出各軸含義。
-- 若多種輸入共用序列，並列各自的前處理和編碼。依呼叫順序標出組裝、分詞、嵌入與替換，操作寫在實際發生的箭頭旁。對齊替換前後的短序列，將插入元素逐一對回來源。
-- 用同一樣本的小圖代替操作說明。多層輸出畫成錯開的圖層，變換前後逐層對齊。多視角示例固定一個遠景地標，讓近景在一張圖中遮住地標，另一張圖中露出地標。遮住標籤後仍要能對應俯視圖中的相機位置。跨影格保留物件編號和色標。
-- 沿各尺度追到取用點。用逐級縮小的網格畫出解析度，將降採樣操作標在相鄰階段之間。只取末層時標明單一尺度，保留各層如何傳到末層的路徑。
-- 注意力範圍會切換時，用同一組符號並列各階段，外框圈住參與運算的元素。交替前的操作獨立放在重複框外，即使它與框內的第一步相同。次數就地標在外框旁。
-- 追到讀者能辨認的最終結果。若呼叫端可將中間表示渲染成畫面，即使預設關閉，也要在表示旁畫出畫面與啟用條件。若訓練會改變中間表示，將調整前後各層對齊。
-- 依實作中的參數群組劃出模組邊界。若編碼器與解碼器可獨立微調，分框並標出各自的特徵出口。用外框加短圖例區分可選微調、固定運算與學習模組。預設凍結不代表訓練歷程。
-- 同一對象跨圖、跨階段沿用相同顏色與標記。同色不可在兩條支線指代不同角色。另用**形狀、外框或短標籤**區分角色。遮住顏色後，讀者仍應能配對輸入與輸出。只有需要比較量值時才用深淺表示大小。
-- 若同一輸入可產生多個候選，並列畫出不同結果，保留相同輸入的顏色、位置與標記。將各自的分數或去留標在結果旁，避免只畫一例再用文字交代數量。
-- 只保留會影響機制解讀的**數值、索引或比例**。只看程式碼時，優先畫出操作的作用與比較對象。若須列出損失函式或超參數，標明是實作選擇或預設值。使用者指定算例時，註明示意數值的用途。
-- 用**實線箭頭**表示資料流。每種線型只表示一種條件。若已有虛線代表訓練支線，選用輸出改用帶條件標籤的分區，區內維持實線。將線型與框線圖例放在一起。只為有方向的關係加箭頭。
-- 模型的輸出箭頭只指向預測。外部真值獨立起線，接到使用它的操作，勿掛在預測路徑上。只需示範判定時，直接畫一組預測即可。
-- 若兩路預測共同決定結果，用同一個位置示範合成。跨樣本配對時，在兩筆實際圖示的對應位置畫記號與連線。若有有效性遮罩，並列保留與排除的例子，分清「排除」和「負例」。比較量以同一基準畫在旁邊，直接從受監督的輸出引線。
-- 複雜框架先畫一條可從輸入追到實例結果的主路徑。編碼、解碼和修正模組分列對齊。每個框只留模組名，把動作畫在資料上。預測結果盡量畫成可辨識的小圖。
-- 訓練支線就近接在受監督的輸出旁。將預測與目標從兩側接入同一比較點。若有多個目標，讓它們共用畫中的同一份預測，勿另畫一列重複結果。略去權重和展開式。其他來源的訓練流程另分區，將需要新增預測頭的額外任務移出總覽。
+- Trace the public entry point to the core module. Work backward from each merge to every required input. If a later stage reuses raw data, draw a bypass from its source. If an intermediate feature serves another purpose, preserve the boundary of the module that produces it. For interchangeable inputs, first show how each becomes a common representation.
+- Define what each shape represents. If a physical quantity or layer count changes, label the transformation on the connection. For spatial data, choose one location and show the direction, distance, and target position in the same geometric diagram. Distinguish predicted values from derived values. Label the axes of multidimensional data.
+- When several input types share a sequence, show their preprocessing and encoding paths side by side. Mark assembly, tokenization, embedding, and replacement in call order. Label each operation next to the arrow where it occurs. Align short sequences before and after replacement and trace each inserted element to its source.
+- Illustrate operations with small images of the same sample. Stagger layers to show multilayer outputs and align corresponding layers before and after each transformation. For multiple views, fix a distant landmark. Let a foreground object obscure it in one view and reveal it in another. Readers should still be able to match the views to camera positions in the overhead diagram with labels hidden. Keep object IDs and colors consistent across frames.
+- Trace every scale to its point of use. Show resolution with progressively smaller grids and label downsampling between adjacent stages. If only the final layer supplies features, mark the output as single-scale and show how each layer feeds into the final one.
+- When the attention scope changes, show the stages side by side with the same symbols. Outline the elements participating in each operation. Place any operation before the alternation outside the repetition box, even if it matches the first step inside. Put the repetition count next to the box.
+- Follow the path to a final result readers can recognize. If the caller can render an intermediate representation as an image, draw the image and its enabling condition beside the representation, even when rendering defaults to off. If training changes the representation, align the layers before and after adjustment.
+- Set module boundaries according to parameter groups in the implementation. If the encoder and decoder support independent fine-tuning, box them separately and mark their feature outputs. Use outlines and a short legend to distinguish optional fine-tuning, fixed operations, and learned modules. A default freeze setting does not establish training history.
+- Keep colors and markers consistent for each object across diagrams and stages. Never assign one color to different roles on separate branches. Also distinguish roles by **shape, outline, or short label**. Readers should be able to match inputs and outputs without color. Use shading to encode magnitude only when readers need to compare values.
+- When one input yields several candidates, draw the different results side by side. Preserve the input's color, position, and markers. Show each candidate's score or selection decision beside it. Avoid depicting only one example and giving the count in prose.
+- Keep only **values, indices, or ratios** that affect how readers interpret the mechanism. For code-only tasks, prioritize the effect of each operation and the items it compares. If you include loss functions or hyperparameters, identify implementation choices and defaults. When the user requests a worked example, explain the purpose of illustrative values.
+- Use **solid arrows** for data flow. Assign each line style to one condition only. If dashed lines already identify training branches, use sections labeled with conditions for optional outputs and keep their internal lines solid. Place line and border styles together in the legend. Use arrows only for directional relationships.
+- Direct model output arrows only to predictions. Draw a separate line from external ground truth to the operation that consumes it. Keep it off the prediction path. A single set of predictions suffices when the only purpose is to illustrate a decision.
+- When two prediction paths determine a result together, show how they combine at the same location. For cross-sample matching, mark and connect corresponding positions on the two sample images. If a validity mask applies, show retained and excluded cases side by side. Distinguish excluded cases from negative examples. Draw the quantities being compared nearby against a common reference. Connect them directly to the supervised output.
+- For a complex framework, draw one main path from input to a concrete result first. Align encoding, decoding, and correction modules in separate columns. Keep only the module name in each box and show the action on the data. Use recognizable images for predictions whenever possible.
+- Attach training branches close to the supervised output. Bring the prediction and target into the same comparison point from opposite sides. For multiple targets, reuse a single prediction in the diagram. Avoid duplicate rows of results. Omit weights and expanded formulas. Place training workflows from other sources in separate sections. Move extra tasks that require new prediction heads out of the overview.
 
-## 驗收
+## Review the diagram
 
-1. 只看圖回答下筆前的問題。從每個結果與損失沿箭頭逆向追到輸入。若追蹤中斷，補線或移動分支。不要讓讀者靠同名標籤猜測上下兩區如何連接。局部放大圖須能對回原位置。
-   匯合處預留一段空白。整組資料一起移動時，用一條置中的短箭頭連接兩組，以對齊和編號表示組內對應。刪去重複的尺寸表、程式變數名和部署細節。若下方的監督區擁擠，將它移到右側，按列對齊預測和目標。用一個共用符號標出比較，省略各列算式。
-2. 逐項對照原始依據，核對圖中的對象、操作、連線與適用條件。只看程式碼時，交叉檢查入口和模型本身。若入口未傳入真值等選用參數，仍須在總覽畫出會改變核心表示的條件分支及略過路徑。刪除只來自繪圖素材的假設。
-3. 依 [SVG 規格](svg.md)保留可編輯分組。放大圖的標題另留一行，避免用文字底色遮住外框或引線。放入簡報後，確認文字、箭頭與圖形互不遮擋。
+1. Answer the initial question using the diagram alone. Trace every result and loss backward along the arrows to the inputs. Add connections or move branches wherever the trace breaks. Show how upper and lower sections connect without relying on matching labels. Make each close-up easy to locate in the original diagram.
+
+   Leave space around merges. When a group of items moves together, connect the two groups with one short, centered arrow. Use alignment and numbering to show correspondence within the groups. Remove redundant dimension tables, code variable names, and deployment details. If the supervision section below the main diagram is crowded, move it to the right and align predictions and targets by row. Use one common comparison symbol and omit row-by-row formulas.
+2. Check every object, operation, connection, and condition against the source. For code-only tasks, cross-check the entry point and model implementation. Even if the entry point omits optional arguments such as ground truth, show conditional branches that change the core representation and the paths that bypass them. Remove assumptions introduced solely by the drawing assets.
+3. Follow the [SVG specification](svg.md) to preserve editable groups. Give each close-up title a separate line. Keep text backgrounds clear of borders and leader lines. After placing the diagram in the presentation, check that text, arrows, and shapes do not obscure one another.

@@ -1,6 +1,6 @@
 ---
 name: observe
-description: "Find trends, reversals and interactions worth investigating in a paper's experimental results, the user's own runs, or both. Use for exploratory analysis of ablations, sweeps, tables, curves or logs, especially when asked to examine each variable (逐一觀察變因), find unexpected patterns (值得深究的現象), or identify when a method helps most."
+description: "Find trends, reversals and interactions worth investigating in a paper's experimental results, the user's own runs, or both. Use for exploratory analysis of ablations, sweeps, tables, curves or logs, especially when asked to examine each variable in turn, find unexpected patterns worth investigating, or identify when a method helps most."
 ---
 
 # observe

@@ -7,7 +7,7 @@ description: Use when the user wants to review or rewrite a deep learning paper 
 
 ## Ethical boundaries
 
-1. **AI-generation notice**: every output that contains paper text written by AI (a draft or a rewrite) puts this line immediately above that text, verbatim: `以下為 AI 生成，不可直接作為論文內容，特此告知。` Suggestion mode that only quotes the user's text and explains issues does not need it. On the first output of the conversation, also remind the user to check the submission venue's disclosure rules for AI-assisted writing.
+1. **AI-generation notice**: every output that contains paper text written by AI (a draft or a rewrite) puts this line immediately above that text, verbatim: `AI generated the following text. Do not use it directly in a paper.` Suggestion mode that only quotes the user's text and explains issues does not need it. On the first output of the conversation, also remind the user to check the submission venue's disclosure rules for AI-assisted writing.
 2. **Content comes only from the user**: in rewrites and drafts alike, do not add numbers, experiments, citations, mechanisms, or descriptions of prior work.
    - Information already present elsewhere in the paper (tables, figures, other sections) → may be written directly into the body text.
    - Information only the author knows (motivation, hypotheses, meaning of undefined names) → a content gap, never a guess. Before drafting, ask about the gaps that block the main line: Why do this? What hypothesis are you testing? What are the results and their significance? Which hypotheses hold or are overturned? Gaps that remain go into the draft as `[TODO: ...]`.
@@ -61,7 +61,7 @@ Claim: ... | Evidence: ... | Status: supported / needs evidence
 Rewrite mode:
 
 ```
-以下為 AI 生成，不可直接作為論文內容，特此告知。
+AI generated the following text. Do not use it directly in a paper.
 | Original sentence | Rewrite | What changed and why |
 ## Content gaps
 ## Unmodified sentences
@@ -70,7 +70,7 @@ Rewrite mode:
 Draft mode:
 
 ```
-以下為 AI 生成，不可直接作為論文內容，特此告知。
+AI generated the following text. Do not use it directly in a paper.
 ## Draft
 ## Source of each claim (sentence → user's material)
 ## Content gaps ([TODO] items and questions for the author)

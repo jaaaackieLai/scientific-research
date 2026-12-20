@@ -1,6 +1,6 @@
 ---
 name: theory-auditor
-description: Audit a formula derivation step by step and verify it with Lean 4 + Mathlib (PhysLib when the derivation needs physics definitions). Splits the derivation into numbered steps, lists every physical and mathematical assumption, formalizes the steps in Lean with approximations as explicit hypotheses, and reports which steps are Lean-proved, which were only checked by the agent, and which rest on unverified physical assumptions. First checks whether this machine can install and run Lean; if it cannot, every result is labeled "agent 檢查，未經過 Lean 驗證". Use when the user says "check this derivation", "is this formula right", "verify with Lean", "prove this step", "幫我驗證這個推導", "這個公式推得對嗎", "用 Lean 證明", or when another skill (e.g. paper-dissector) asks for Lean verification of a derivation.
+description: Audit a formula derivation step by step and verify it with Lean 4 + Mathlib (PhysLib when the derivation needs physics definitions). Splits the derivation into numbered steps, lists every physical and mathematical assumption, formalizes the steps in Lean with approximations as explicit hypotheses, and reports which steps are Lean-proved, which were only checked by the agent, and which rest on unverified physical assumptions. First check whether this machine can install and run Lean. If it cannot, label every result "Checked by the agent without Lean verification". Use when the user says "check this derivation", "is this formula right", "verify with Lean", "prove this step", or when another skill (e.g. paper-dissector) asks for Lean verification of a derivation.
 ---
 
 # theory-auditor
@@ -37,7 +37,7 @@ If a step uses physical structures (spacetime, fields, quantum states, units) an
 Run `python3 <skill-dir>/scripts/check_env.py`, adding `--physlib` if step 2 decided on PhysLib. It prints JSON with a `verdict`:
 - **`ready`**: Lean and the workspace exist. Go to step 4.
 - **`installable`**: something is missing but disk and RAM suffice. Tell the user what is missing, the download size (about 7 GB for Mathlib, more with PhysLib), and the first-run time, and show the commands from `references/setup.md`. Install only after the user agrees. If they decline, continue as `insufficient`.
-- **`insufficient`**: tell the user the `reasons` from the output. Skip step 4, do step 5, and label every result `agent 檢查，未經過 Lean 驗證`.
+- **`insufficient`**: tell the user the `reasons` from the output. Skip step 4, do step 5, and label every result `Checked by the agent without Lean verification`.
 
 Also tell the user any `notes` (e.g. RAM could not be detected).
 
@@ -57,15 +57,15 @@ Run these on every step, whether or not Lean ran. They catch errors that a faith
 - **Numerical spot check**: plug random values that satisfy the assumptions into both sides.
 
 ### 6. Report
-Reply in the user's language with this table, one row per step:
+Write the entire report, including the result labels, in the user's language. Use this table with one row per step.
 
 | Step | Class | Result | Method |
 |---|---|---|---|
-| (1) → (2) | A | Lean 證明 | `ring` |
-| (2) → (3) | C | 物理假設，未驗證 | hypothesis `h_small : v / c < 0.1` |
-| (3) → (4) | B | agent 檢查，未經過 Lean 驗證 | SymPy and dimensions |
+| (1) → (2) | A | Proved in Lean | `ring` |
+| (2) → (3) | C | Unverified physical assumption | hypothesis `h_small : v / c < 0.1` |
+| (3) → (4) | B | Checked by the agent without Lean verification | SymPy and dimensions |
 
-Result values: `Lean 證明` / `反例` (give the counterexample) / `未完成` (say where it got stuck) / `agent 檢查，未經過 Lean 驗證` / `物理假設，未驗證` / `無法形式化` (class D).
+Result values: `Proved in Lean` / `Counterexample` (give the counterexample) / `Incomplete` (say where it got stuck) / `Checked by the agent without Lean verification` / `Unverified physical assumption` / `Not formalizable` (class D).
 
 Below the table:
 - The full list of assumptions from step 1 and the added hypotheses from step 4.
@@ -78,6 +78,6 @@ When called from paper-dissector, also put the table and the assumption list int
 
 ## Do not
 - Do not install elan, Lean, Mathlib, or PhysLib without the user's agreement.
-- Do not write `Lean 證明` for a step whose Lean proof did not compile with the axiom check passing.
+- Do not write `Proved in Lean` for a step whose Lean proof did not compile with the axiom check passing.
 - Do not present a physical assumption or an approximation as proved.
 - Do not hard-code what PhysLib contains; search its source (see `references/physics.md`).

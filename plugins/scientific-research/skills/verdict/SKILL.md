@@ -1,6 +1,6 @@
 ---
 name: verdict
-description: "Compare experiment results with the original plan, assess each hypothesis and record whether to adopt, reject or retest each experimental branch. Use for post-run decisions (實驗分支是否採用), revisiting a decision with new evidence, or looking up why a direction was dropped. Use observe for exploratory analysis alone."
+description: "Compare experiment results with the original plan, assess each hypothesis and record whether to adopt, reject or retest each experimental branch. Use for post-run decisions about which branches to adopt, revisiting a decision with new evidence, or looking up why a direction was dropped. Use observe for exploratory analysis alone."
 ---
 
 # Verdict
