@@ -27,7 +27,7 @@ COLORS = [ps.LINE_COLORS["blue"], ps.LINE_COLORS["green"], ps.OURS]
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 9.5))
+    fig, ax = ps.single_panel()
     # Draw the scale in data coordinates so the outer frame stays rectangular.
     angles = np.linspace(0, 2 * np.pi, len(CONDITIONS), endpoint=False)
     directions = np.column_stack((np.sin(angles), np.cos(angles)))
@@ -47,13 +47,17 @@ def draw():
     for label, (x, y) in zip(CONDITIONS, directions):
         align = "center" if abs(x) < 0.1 else "left" if x > 0 else "right"
         ax.text(108 * x, 118 * y, label, ha=align, va="center", fontsize=ps.FONT["annot"])
-    ax.set(aspect="equal", xlim=(-166, 166), ylim=(-114, 134), xticks=[], yticks=[],
+    # Leave a strip below the condition labels for the model legend.
+    ylim = (-132, 134)
+    half_width = (ylim[1] - ylim[0]) / 2 * ps.PANEL_WIDTH / ps.PANEL_HEIGHT
+    ax.set(aspect="equal", xlim=(-half_width, half_width), ylim=ylim, xticks=[], yticks=[],
            xlabel="Accuracy (%) ↑")
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1), ncols=3,
-              handlelength=1.4, columnspacing=0.9, handletextpad=0.4)
+    ax.legend(loc="center", bbox_to_anchor=(0.5, 0.041), ncols=len(SCORES),
+              frameon=False, borderaxespad=0, borderpad=0, handlelength=1.4,
+              columnspacing=0.9, handletextpad=0.4)
     return fig, ax
 
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "radar"))
+    print(ps.save(fig, Path("figures") / "radar", fixed_frame=True))

@@ -16,10 +16,15 @@ from matplotlib.colors import LinearSegmentedColormap, to_hex, to_rgb, to_rgba
 from matplotlib.ft2font import FT2Font
 from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter
+from matplotlib.transforms import Bbox
 
 # Fixed canvas widths (inches) for CVPR column-width and full-width figures.
 SINGLE_WIDTH = 10.5
 DOUBLE_WIDTH = 20.5
+
+# Inches. Match the scatter plot's frame and outer crop at column width.
+PANEL_WIDTH, PANEL_HEIGHT = 7.87, 5.40
+CROP_MARGIN = 0.68
 
 # Font sizes in pt before the paper scales the exported figure.
 FONT = {"title": 36, "label": 28, "tick": 28, "legend": 24, "annot": 24}
@@ -244,16 +249,36 @@ def pad_ylim(ax, top=0.0, bottom=0.0):
         ax.set_ylim(lo - bottom * span, hi + top * span)
 
 
-def save(fig, path, formats=("pdf", "png"), dpi=300):
-    """Keep constrained layouts, otherwise use tight_layout. Return the written paths.
+def single_panel(*, width=PANEL_WIDTH, height=PANEL_HEIGHT, top=0.10):
+    """Align single-column frames at the right edge. Dimensions are in inches."""
+    import matplotlib.pyplot as plt
+
+    canvas_height = 8 + height - PANEL_HEIGHT
+    right = SINGLE_WIDTH - CROP_MARGIN - 0.10
+    upper = canvas_height - CROP_MARGIN - top
+    fig, ax = plt.subplots(figsize=(SINGLE_WIDTH, canvas_height))
+    fig.subplots_adjust(left=(right - width) / SINGLE_WIDTH, right=right / SINGLE_WIDTH,
+                        bottom=(upper - height) / canvas_height, top=upper / canvas_height)
+    ax.yaxis.labelpad = 4
+    return fig, ax
+
+
+def save(fig, path, formats=("pdf", "png"), dpi=300, *, fixed_frame=False):
+    """Pass fixed_frame=True for single_panel() to preserve its geometry.
 
     The PDF is the vector file for the paper; the PNG is the preview to open and check.
     """
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    if not fig.get_constrained_layout():
+    bbox = "tight"
+    if fixed_frame:
+        # Tight cropping would rescale the frame differently for each set of labels.
+        bbox = Bbox.from_bounds(0, 0, *fig.get_size_inches()).padded(-CROP_MARGIN)
+        # Keep longer project-specific labels visible even if they exceed the preset.
+        bbox = Bbox.union([bbox, fig.get_tightbbox().padded(0.03)])
+    elif not fig.get_constrained_layout():
         fig.tight_layout(pad=2)
     out = [path.with_suffix(f".{ext}") for ext in formats]
     for p in out:
-        fig.savefig(p, dpi=dpi, bbox_inches="tight", pad_inches=0.1)
+        fig.savefig(p, dpi=dpi, bbox_inches=bbox, pad_inches=0.1)
     return out

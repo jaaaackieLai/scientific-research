@@ -30,7 +30,7 @@ ALPHA = ps.SCATTER_ALPHA  # For dense points, reduce marker area (s) before lowe
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8))
+    fig, ax = ps.single_panel()
     for i, (name, pts) in enumerate(zip(GROUPS, POINTS)):
         ax.scatter(*pts.T, label=name, zorder=2, **ps.scatter_kw(i, alpha=ALPHA))
     ax.set_xlabel(XLABEL)
@@ -45,4 +45,4 @@ def draw():
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "scatter_overlap"))
+    print(ps.save(fig, Path("figures") / "scatter_overlap", fixed_frame=True))

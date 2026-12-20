@@ -23,10 +23,9 @@ LATENCIES = [round(rng.gauss(24.5, 3.6), 1) for _ in range(86)] + [35.9, 37.7, 4
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 6))
+    fig, ax = ps.single_panel(height=3.4)
     values = np.sort(LATENCIES)
-    ax.set(xlabel="Latency (ms) ↓", xlim=(10, 50), yticks=[])
-    fig.tight_layout(pad=2)
+    ax.set(xlabel="Latency (ms) ↓", xlim=(8, 52), yticks=[])
 
     # Pack in physical points after layout. Only vertical position can change.
     pitch = np.sqrt(ps.SCATTER_SIZE) + ps.SCATTER_EDGE + 2
@@ -58,4 +57,4 @@ def draw():
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "beeswarm"))
+    print(ps.save(fig, Path("figures") / "beeswarm", fixed_frame=True))

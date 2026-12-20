@@ -18,7 +18,6 @@ from matplotlib.patches import Arc, Circle, Ellipse
 
 import pubstyle as ps
 
-TITLE = "Latent vectors"
 GROUPS = ["Group A", "Group B", "Group C", "Group D"]
 EQUATOR, MERIDIAN = 0.42, 0.46
 
@@ -75,23 +74,23 @@ def scatter(ax):
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8.5))
+    fig, ax = ps.single_panel()
     ax.set_aspect("equal")
-    ax.set(xlim=(-1.575, 1.575), ylim=(-1.20, 1.07), xticks=[], yticks=[])
+    half_width = 1.15 * ps.PANEL_WIDTH / ps.PANEL_HEIGHT
+    ax.set(xlim=(-half_width, half_width), ylim=(-1.23, 1.07), xticks=[], yticks=[])
     for spine in ax.spines.values():
         spine.set_color("black")
         spine.set_linewidth(1.2)
-    ax.set_title(TITLE, color="black", pad=10)
     sphere(ax)
     scatter(ax)
     handles = [Line2D([], [], linestyle="", marker="o", ms=12, mfc=fill, mec=edge, label=name)
                for name, (fill, edge) in zip(GROUPS, ps.SCATTER)]
     ax.legend(handles=handles, loc="center", bbox_to_anchor=(0.5, 0.041), ncols=len(GROUPS),
-              frameon=False, handlelength=1, handletextpad=0.42, columnspacing=0.69,
+              frameon=False, handlelength=1, handletextpad=0.42, columnspacing=0.48,
               borderaxespad=0, borderpad=0, labelcolor="#24394b")
     return fig, ax
 
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "scatter_sphere"))
+    print(ps.save(fig, Path("figures") / "scatter_sphere", fixed_frame=True))

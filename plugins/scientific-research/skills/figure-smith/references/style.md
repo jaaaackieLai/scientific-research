@@ -30,6 +30,8 @@ Use a fixed canvas width for the whole figure. The defaults target the [CVPR tem
 
 These canvas widths keep 28 pt ticks near 10 pt after cropping and placement. Use the presets directly. If labels crowd, adjust height, share legends, or wrap panels into rows. Keep the width and font sizes fixed.
 
+For single-column plots, use `fig, ax = ps.single_panel()` and `ps.save(fig, path, fixed_frame=True)` to match the scatter plot's frame. Keep its height for horizontal bars with long category names and its width for beeswarms. For radar and spherical scatter plots, keep equal scaling and center the legend in one row inside the bottom of the frame. Omit the spherical scatter plot title.
+
 Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed reference lines are 3 pt wide. Scatter markers default to 120 pt² in area with a 0.8 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
 ## Colors
@@ -78,6 +80,8 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 
 ### Heatmaps
 
+- Keep square cells and a vertical color bar aligned with the right edge of the grid. Use the annotation size for long scientific-notation ticks.
+
 - For one score, map low to high through reversed `REDS` and then `OURS`. For signed values, center `RdBu` at zero. Use `GRAY` for cells with a separate meaning.
 - Leave white gaps. Label every cell. Use 32 pt for values, axis titles and the color bar title. Use `is_dark()` to choose the higher-contrast text color (white if true, black otherwise).
 - Bold the best value. Draw a dark outer border and a white inner border inside that cell, preserving the gap and the data fill. See `heatmap_sweep.py`.
@@ -88,7 +92,7 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
   - Put the comparison the claim is about on the axis of variation within one panel: bars or lines side by side are easier to compare than the same quantity in separate panels. When the claim compares conditions at the end of training, grouped bars beat training curves.
   - In a multi-panel figure, order panels by the explanation the reader should follow (what changed, then where, then what it implies), not by the order the experiments were run or by which result is the application.
   - Judge each panel by its plotting area inside the axes. Keep side-by-side line and bar panels wider than tall. Share repeated scales and labels, and move a wide legend above the row before reducing panel height. Leave more space between groups than within them.
-  - Use `layout="constrained"` to give each gap only the room its labels need. `save()` preserves this layout and otherwise runs `tight_layout`.
+  - For multiple panels, use `layout="constrained"` to give each gap only the room its labels need. `save()` preserves constrained and fixed layouts.
 - y axis:
   - Bar charts comparing methods: when the claim is about ranking or gaps, use `tight_ylim()` to tighten to the data range and note in the caption that the y axis does not start at 0; fix it to 0 to 1 only when the claim is about absolute probabilities or proportions.
   - When two or more subplots are meant for readers to compare trends or levels, the y axes use the same range; split into subplots only when a single figure would be too cluttered. When each subplot's claim is compared only within that subplot, each uses its own range.

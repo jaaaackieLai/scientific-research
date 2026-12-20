@@ -39,12 +39,16 @@ class HeatmapSweepTest(unittest.TestCase):
 
     def test_axis_and_color_bar_titles_are_32(self):
         bar = self.fig.axes[1]
-        self.assertEqual(bar.get_xlabel(), hs.METRIC)
-        for label in (self.ax.xaxis.label, self.ax.yaxis.label, bar.xaxis.label):
+        self.assertEqual(bar.get_ylabel(), hs.METRIC)
+        for label in (self.ax.xaxis.label, self.ax.yaxis.label, bar.yaxis.label):
             self.assertEqual(label.get_fontsize(), 32, label.get_text())
 
-    def test_has_color_bar(self):
-        self.assertEqual(len(self.fig.axes), 2)  # heatmap + color bar
+    def test_color_bar_is_aligned_to_the_right_of_the_cells(self):
+        self.fig.canvas.draw()
+        grid, bar = (ax.bbox for ax in self.fig.axes)
+        self.assertGreater(bar.x0, grid.x1)
+        self.assertAlmostEqual(bar.y0, grid.y0, delta=1)
+        self.assertAlmostEqual(bar.y1, grid.y1, delta=1)
 
     def test_text_is_white_on_dark_cells(self):
         values = np.asarray(hs.VALUES).ravel()

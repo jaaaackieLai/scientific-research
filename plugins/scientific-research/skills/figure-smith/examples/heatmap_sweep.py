@@ -19,6 +19,7 @@ import numpy as np
 from matplotlib.cm import ScalarMappable
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.patches import Rectangle
+from mpl_toolkits.axes_grid1 import make_axes_locatable
 
 import pubstyle as ps
 
@@ -49,7 +50,7 @@ def draw():
     ps.apply_style()
     values = np.asarray(VALUES, dtype=float)
     n_rows, n_cols = values.shape
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 12))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 9.5))
     norm = Normalize(values.min(), values.max())
     best = np.unravel_index(np.argmax(values), values.shape)
 
@@ -76,14 +77,14 @@ def draw():
     ax.set_xticks(np.arange(n_cols) + 0.5, ps.axis_labels(ALPHAS))
     ax.set_yticks(np.arange(n_rows) + 0.5, ps.axis_labels(BETAS))
     ax.tick_params(length=0)  # the cells already mark the grid
+    ax.tick_params(axis="x", labelsize=ps.FONT["annot"])
     for spine in ax.spines.values():
         spine.set_visible(False)
     ax.set_xlabel(XLABEL, fontsize=TITLE_FONT)
     ax.set_ylabel(YLABEL, fontsize=TITLE_FONT, rotation=0, labelpad=24)
 
-    # Keep the full column available for the scientific-notation tick labels.
-    bar = fig.colorbar(ScalarMappable(norm, CMAP), ax=ax, orientation="horizontal",
-                       fraction=0.06, pad=0.17)
+    cax = make_axes_locatable(ax).append_axes("right", size="5%", pad=0.3)
+    bar = fig.colorbar(ScalarMappable(norm, CMAP), cax=cax)
     bar.set_label(METRIC, fontsize=TITLE_FONT)
     bar.outline.set_visible(False)
     return fig, ax

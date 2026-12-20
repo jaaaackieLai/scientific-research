@@ -22,7 +22,7 @@ TIMES = {"Attention": 36, "Projection": 23, "Embedding": 17,
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 7))
+    fig, ax = ps.single_panel(width=6.39)  # Reserve space for category names.
     labels = sorted(TIMES, key=TIMES.get, reverse=True)
     times = np.array([TIMES[name] for name in labels])
     shares = times / times.sum() * 100
@@ -38,4 +38,4 @@ def draw():
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "bar_horizontal"))
+    print(ps.save(fig, Path("figures") / "bar_horizontal", fixed_frame=True))

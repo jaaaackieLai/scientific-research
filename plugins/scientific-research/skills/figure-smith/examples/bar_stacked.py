@@ -23,7 +23,7 @@ COLORS = [ps.GREENS[2], ps.BLUES[2], ps.YELLOWS[3]]
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8))
+    fig, ax = ps.single_panel()
     x = np.arange(len(BATCH_SIZES))
     totals = np.zeros(len(x))
     for (name, durations), color in zip(DURATIONS.items(), COLORS, strict=True):
@@ -38,4 +38,4 @@ def draw():
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "bar_stacked"))
+    print(ps.save(fig, Path("figures") / "bar_stacked", fixed_frame=True))

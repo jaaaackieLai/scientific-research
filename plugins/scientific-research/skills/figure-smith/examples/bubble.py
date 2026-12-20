@@ -26,7 +26,7 @@ AREA_PER_MILLION = 22  # scatter's s is an area in points squared.
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8))
+    fig, ax = ps.single_panel()
     for name, latency, accuracy, params in MODELS:
         proposed = name == PROPOSED
         style = ps.scatter_kw(0 if proposed else 1)
@@ -43,10 +43,10 @@ def draw():
               frameon=True, fancybox=False, framealpha=1, facecolor="white", edgecolor="0.25")
     ax.set(xlabel="Latency (ms) ↓", ylabel="Accuracy (%) ↑", xlim=(0, 84), ylim=(72, 97))
     ax.set_yticks(np.arange(72, 97, 4))
-    ax.tick_params(axis="y", pad=8)
+    ax.tick_params(axis="y", pad=6)
     return fig, ax
 
 
 if __name__ == "__main__":
     fig, _ = draw()
-    print(ps.save(fig, Path("figures") / "bubble"))
+    print(ps.save(fig, Path("figures") / "bubble", fixed_frame=True))
