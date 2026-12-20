@@ -21,7 +21,14 @@ Use English for all figure text. Prefer Graphik Regular (Commercial Type), then 
 
 Keep all four sides of the rectangular frame visible. Turn off gridlines. Only radar charts use dashed guides for the radial scale. Keep the default frame and tick widths and lengths.
 
-Each subplot is 7 to 12 inches wide and 6 to 8 inches tall; a single subplot with a time axis or many categories can be widened to 28 inches. When placed in the paper, scale the whole figure to column width. If labels are too crowded, widen the canvas; do not shrink the font size.
+Use a fixed canvas width for the whole figure. The defaults target the [CVPR template](https://github.com/cvpr-org/author-kit/blob/main/cvpr.sty) (10 pt body, 6.875 in text width, 0.3125 in column gap).
+
+| Layout | Matplotlib canvas width | Paper placement |
+|---|---|---|
+| One data panel, including its legend or color bar | `ps.SINGLE_WIDTH` (10.5 in) | `figure` at `\columnwidth` (3.28125 in) |
+| Multiple data panels | `ps.DOUBLE_WIDTH` (20.5 in total) | `figure*` at `\textwidth` (6.875 in) |
+
+These canvas widths keep 28 pt ticks near 10 pt after cropping and placement. Use the presets directly. If labels crowd, adjust height, share legends, or wrap panels into rows. Keep the width and font sizes fixed.
 
 Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed reference lines are 3 pt wide. Scatter markers default to 120 pt² in area with a 0.8 pt edge (`SCATTER_SIZE`, `SCATTER_EDGE`).
 
@@ -80,7 +87,8 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 - Arrangement serves the comparison:
   - Put the comparison the claim is about on the axis of variation within one panel: bars or lines side by side are easier to compare than the same quantity in separate panels. When the claim compares conditions at the end of training, grouped bars beat training curves.
   - In a multi-panel figure, order panels by the explanation the reader should follow (what changed, then where, then what it implies), not by the order the experiments were run or by which result is the application.
-  - Use spacing to group: smaller gaps inside a group than between groups. If each row is one model under several conditions, keep row gaps larger than column gaps so readers compare across a row. `save()` runs `tight_layout`, which overrides `subplots_adjust`; make the extra gap with an empty spacer row or column in the grid instead, e.g. `fig.add_gridspec(3, 2, height_ratios=[1, 0.25, 1])` and plot in rows 0 and 2.
+  - Judge each panel by its plotting area inside the axes. Keep side-by-side line and bar panels wider than tall. Share repeated scales and labels, and move a wide legend above the row before reducing panel height. Leave more space between groups than within them.
+  - Use `layout="constrained"` to give each gap only the room its labels need. `save()` preserves this layout and otherwise runs `tight_layout`.
 - y axis:
   - Bar charts comparing methods: when the claim is about ranking or gaps, use `tight_ylim()` to tighten to the data range and note in the caption that the y axis does not start at 0; fix it to 0 to 1 only when the claim is about absolute probabilities or proportions.
   - When two or more subplots are meant for readers to compare trends or levels, the y axes use the same range; split into subplots only when a single figure would be too cluttered. When each subplot's claim is compared only within that subplot, each uses its own range.

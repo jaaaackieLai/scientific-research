@@ -17,7 +17,11 @@ from matplotlib.ft2font import FT2Font
 from matplotlib.patches import Patch
 from matplotlib.ticker import FuncFormatter
 
-# Font sizes in pt. Sized for panels of about 7-12 x 6-8 inches.
+# Fixed canvas widths (inches) for CVPR column-width and full-width figures.
+SINGLE_WIDTH = 10.5
+DOUBLE_WIDTH = 20.5
+
+# Font sizes in pt before the paper scales the exported figure.
 FONT = {"title": 36, "label": 28, "tick": 28, "legend": 24, "annot": 24}
 
 # Approved family palettes. Arrays are dark -> light: index 0 is the strongest shade, -1 the softest.
@@ -241,13 +245,14 @@ def pad_ylim(ax, top=0.0, bottom=0.0):
 
 
 def save(fig, path, formats=("pdf", "png"), dpi=300):
-    """tight_layout, then save one file per format; returns the written paths.
+    """Keep constrained layouts, otherwise use tight_layout. Return the written paths.
 
     The PDF is the vector file for the paper; the PNG is the preview to open and check.
     """
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    fig.tight_layout(pad=2)
+    if not fig.get_constrained_layout():
+        fig.tight_layout(pad=2)
     out = [path.with_suffix(f".{ext}") for ext in formats]
     for p in out:
         fig.savefig(p, dpi=dpi, bbox_inches="tight", pad_inches=0.1)

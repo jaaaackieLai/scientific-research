@@ -75,7 +75,7 @@ def scatter(ax):
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(11, 8))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8.5))
     ax.set_aspect("equal")
     ax.set(xlim=(-1.575, 1.575), ylim=(-1.20, 1.07), xticks=[], yticks=[])
     for spine in ax.spines.values():

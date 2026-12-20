@@ -49,7 +49,7 @@ def draw():
     ps.apply_style()
     values = np.asarray(VALUES, dtype=float)
     n_rows, n_cols = values.shape
-    fig, ax = plt.subplots(figsize=(15, 12))  # cells wide enough for 1×10^n tick labels
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 12))
     norm = Normalize(values.min(), values.max())
     best = np.unravel_index(np.argmax(values), values.shape)
 
@@ -81,7 +81,9 @@ def draw():
     ax.set_xlabel(XLABEL, fontsize=TITLE_FONT)
     ax.set_ylabel(YLABEL, fontsize=TITLE_FONT, rotation=0, labelpad=24)
 
-    bar = fig.colorbar(ScalarMappable(norm, CMAP), ax=ax, fraction=0.06, pad=0.04)
+    # Keep the full column available for the scientific-notation tick labels.
+    bar = fig.colorbar(ScalarMappable(norm, CMAP), ax=ax, orientation="horizontal",
+                       fraction=0.06, pad=0.17)
     bar.set_label(METRIC, fontsize=TITLE_FONT)
     bar.outline.set_visible(False)
     return fig, ax

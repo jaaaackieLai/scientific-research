@@ -23,7 +23,7 @@ COLORS = [ps.GREENS[2], ps.BLUES[2], ps.YELLOWS[3]]
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(11, 8))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8))
     x = np.arange(len(BATCH_SIZES))
     totals = np.zeros(len(x))
     for (name, durations), color in zip(DURATIONS.items(), COLORS, strict=True):

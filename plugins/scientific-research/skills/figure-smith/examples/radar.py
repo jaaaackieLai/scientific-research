@@ -27,7 +27,7 @@ COLORS = [ps.LINE_COLORS["blue"], ps.LINE_COLORS["green"], ps.OURS]
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(12, 8))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 9.5))
     # Draw the scale in data coordinates so the outer frame stays rectangular.
     angles = np.linspace(0, 2 * np.pi, len(CONDITIONS), endpoint=False)
     directions = np.column_stack((np.sin(angles), np.cos(angles)))

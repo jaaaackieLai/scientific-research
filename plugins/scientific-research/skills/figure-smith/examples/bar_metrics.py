@@ -1,4 +1,4 @@
-"""Comparison + ablation across metrics: one panel per metric in a row, error bars, legend panel last.
+"""Comparison + ablation across metrics: one row of panels with a shared legend above.
 
 Adapted from figures4papers by Chen Liu (https://github.com/ChenLiu-1996/figures4papers),
 licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
@@ -34,17 +34,19 @@ METRICS = {  # metric (with direction arrow) -> (mean per method, std per method
 
 if __name__ == "__main__":
     ps.apply_style()
-    ncols = len(METRICS) + 1
-    fig, axes = plt.subplots(1, ncols, figsize=(7 * ncols, 7))
+    fig, axes = plt.subplots(1, len(METRICS), figsize=(ps.DOUBLE_WIDTH, 4.75), layout="constrained")
+    fig.get_layout_engine().set(w_pad=0.25, h_pad=0.70)
     x = np.arange(len(METHODS))
 
     for ax, (metric, (mean, std)) in zip(axes, METRICS.items()):
         # Error bars = +-1 std, say so in the caption.
-        ax.bar(x, mean, yerr=std, color=COLORS, capsize=8,
+        ax.bar(x, mean, yerr=std, color=COLORS, width=0.68, capsize=6,
                error_kw={"elinewidth": 2, "capthick": 2})
         ps.tight_ylim(ax, mean, std)  # zoom onto the data; caption notes the axis does not start at 0
-        ax.set_ylabel(metric)
+        ax.locator_params(axis="y", nbins=5, steps=[1, 2, 3, 5, 10], min_n_ticks=3)
+        ax.set_title(metric, fontsize=ps.FONT["label"], pad=12)
         ax.set_xticks([])
 
-    ps.legend_panel(axes[-1], ps.patches(COLORS), METHODS)
+    fig.legend(ps.patches(COLORS), METHODS, loc="lower center", bbox_to_anchor=(0.5, 0.87),
+               ncols=len(METHODS), handlelength=1.25, handletextpad=0.5, columnspacing=1.2)
     print(ps.save(fig, "figures/bar_metrics"))

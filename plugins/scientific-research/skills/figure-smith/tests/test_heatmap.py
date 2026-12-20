@@ -39,7 +39,8 @@ class HeatmapSweepTest(unittest.TestCase):
 
     def test_axis_and_color_bar_titles_are_32(self):
         bar = self.fig.axes[1]
-        for label in (self.ax.xaxis.label, self.ax.yaxis.label, bar.yaxis.label):
+        self.assertEqual(bar.get_xlabel(), hs.METRIC)
+        for label in (self.ax.xaxis.label, self.ax.yaxis.label, bar.xaxis.label):
             self.assertEqual(label.get_fontsize(), 32, label.get_text())
 
     def test_has_color_bar(self):

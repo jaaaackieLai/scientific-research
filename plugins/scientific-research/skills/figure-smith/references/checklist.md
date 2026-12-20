@@ -15,6 +15,8 @@ Confirm item by item before delivering a figure you made; when reviewing the use
 - Size keys, observations and peak annotations stay clear of the data. Highlights and arrowheads identify the correct measured values.
 - Very small or very large values use scientific notation according to the rules, keeping the coefficient `1 ×` before `10^n`
 - The legend does not cover data, and labels do not overlap
+- The whole figure uses the preset for its paper placement. Count data panels only, excluding legends, color bars and twin axes.
+- At paper width, check each line or bar panel's proportions. Look for tall, narrow plots, cramped marks, and gaps that separate related panels. Compare the exported layout visually.
 - Subplots meant for comparing trends use the same y range; when the y axis does not start at 0, note it in the suggested caption
 - What error bars and error bands represent (standard deviation, 95% confidence interval, number of runs) is explained at least in the legend area or the suggested caption
 - Colors, method roles, and layout follow the project's `figures/AGENTS.md`, so the figure matches the others in the same paper; the figure and any new decision are recorded there

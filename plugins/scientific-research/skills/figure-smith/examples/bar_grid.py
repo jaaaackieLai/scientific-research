@@ -34,27 +34,28 @@ CATEGORIES = {  # category -> one value per method
     "Number": [0.44, 0.56, 0.53, 0.68, 0.82, 0.85],
     "Language": [0.00, 0.07, 0.07, 0.47, 0.40, 0.80],
 }
-TIGHT_PER_PANEL = True  # ranking/gap claim; set False when absolute 0-1 level is the claim
 NROWS, NCOLS = 2, 4
 LEGEND_CELL = NCOLS - 1  # top-right cell holds the legend
 
 if __name__ == "__main__":
     ps.apply_style()
-    fig, axes = plt.subplots(NROWS, NCOLS, figsize=(9 * NCOLS, 6 * NROWS))
+    fig, axes = plt.subplots(NROWS, NCOLS, figsize=(ps.DOUBLE_WIDTH, 4.3 * NROWS),
+                             sharey=True, layout="constrained")
+    fig.get_layout_engine().set(w_pad=0.27, h_pad=0.32)
+    for ax in axes[:, 0]:
+        ax.set_ylabel(YLABEL)
+    axes[0, 0].set_yticks([0, 0.5, 1])
+    axes[0, 0].set_ylim(0, 1)
     axes = axes.ravel()
     data_axes = [ax for i, ax in enumerate(axes) if i != LEGEND_CELL]
 
     for ax, (name, values) in zip(data_axes, CATEGORIES.items()):
-        ax.bar(np.arange(len(METHODS)), values, color=COLORS)
-        ax.set_title(name)
-        ax.set_ylabel(YLABEL)
-        if TIGHT_PER_PANEL:
-            ps.tight_ylim(ax, values, pad=0.3)  # caption notes that axes do not start at 0
-        else:
-            ax.set_ylim(0, 1)
+        ax.bar(np.arange(len(METHODS)), values, color=COLORS, width=0.7)
+        ax.set_title(name, fontsize=ps.FONT["label"], pad=12)
         ax.set_xticks([])  # method names live in the legend
     for ax in data_axes[len(CATEGORIES):]:
         ax.set_axis_off()
 
-    ps.legend_panel(axes[LEGEND_CELL], ps.patches(COLORS), METHODS)
+    axes[LEGEND_CELL].legend(ps.patches(COLORS), METHODS, loc="center", handlelength=1.3, labelspacing=0.4)
+    axes[LEGEND_CELL].set_axis_off()
     print(ps.save(fig, "figures/bar_grid"))

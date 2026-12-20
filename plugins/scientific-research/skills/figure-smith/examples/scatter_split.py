@@ -31,7 +31,7 @@ PURPLE, GROUP_COLORS = 3, (0, 1)  # SCATTER indices: whole purple; groups red an
 
 def draw():
     ps.apply_style()
-    fig, axes = plt.subplots(1, 3, figsize=(30, 8), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(ps.DOUBLE_WIDTH, 8), sharex=True, sharey=True)
 
     axes[0].scatter(*np.vstack(POINTS).T, label=WHOLE, zorder=2, **ps.scatter_kw(PURPLE))
 

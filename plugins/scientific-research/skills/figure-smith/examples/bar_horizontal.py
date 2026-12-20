@@ -22,7 +22,7 @@ TIMES = {"Attention": 36, "Projection": 23, "Embedding": 17,
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(12, 7))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 7))
     labels = sorted(TIMES, key=TIMES.get, reverse=True)
     times = np.array([TIMES[name] for name in labels])
     shares = times / times.sum() * 100

@@ -48,25 +48,27 @@ def curves(ax, xs, ys):
 
 def draw():
     ps.apply_style()
-    fig, axes = plt.subplots(1, 3, figsize=(33, 8))
+    fig, axes = plt.subplots(1, 3, figsize=(ps.DOUBLE_WIDTH, 5.9), layout="constrained")
+    fig.get_layout_engine().set(w_pad=0.28, h_pad=0.68)
 
     ax = axes[0]
     pos = curves(ax, FRACTION["x"], FRACTION["y"])
     ax.axhline(REFERENCE[1], label=REFERENCE[0], **ps.REFERENCE)
     ax.hlines(FRACTION["y"][-1][OURS_MARK], pos[0] - 0.1, pos[-1] + 0.1, color=ps.OURS, linestyle=":", zorder=1)
-    ax.set_xticklabels([f"{v:.0%}" for v in FRACTION["x"]])
-    ax.set_xlabel("Fraction of training data")
+    ax.set_xticklabels([f"{100*v:g}" for v in FRACTION["x"]])
+    ax.set_xlabel("Training data (%)")
     ax.set_ylabel(METRIC)
-    ps.pad_ylim(ax, top=0.5)  # legend goes in the empty band, never over data
-    ax.legend(loc="upper center", ncols=2)
+    # Share the method key across the first two panels.
+    handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.335, 0.89),
+               ncols=4, handlelength=1.6, handletextpad=0.5, columnspacing=1.2)
 
     ax = axes[1]
+    ax.sharey(axes[0])
+    ax.tick_params(labelleft=False)
     curves(ax, BETA["x"], BETA["y"])
     ax.set_xticklabels([str(v) for v in BETA["x"]])
     ax.set_xlabel(r"Hyperparameter $\beta$")
-    ax.set_ylabel(METRIC)
-    ps.pad_ylim(ax, top=0.5)
-    ax.legend(loc="upper center", ncols=2)
 
     # Twin axis: same method, two metrics. Left metric muted, right metric deep red,
     # each axis label colored like its line so the reader can pair them.
@@ -79,12 +81,12 @@ def draw():
     ax2 = ax.twinx()
     line_r, = ax2.plot(pos, y_r, color=ps.OURS, marker="o", label=f"{name_r} (right)",
                        zorder=ps.line_zorder(ps.OURS))
-    ax2.set_ylabel(name_r, color=ps.OURS, rotation=270, labelpad=40)
+    ax2.set_ylabel(name_r, color=ps.OURS, rotation=270, labelpad=37)
+    ax2.locator_params(axis="y", nbins=4, min_n_ticks=3)
     ax.set_xticks(pos, [str(v) for v in TWIN["x"]])
     ax.set_xlabel(r"Hyperparameter $\lambda$")
-    ps.pad_ylim(ax, bottom=0.6)
-    ps.pad_ylim(ax2, bottom=0.6)
-    ax.legend(handles=[line_l, line_r], loc="lower center")
+    fig.legend(handles=[line_l, line_r], loc="lower center", bbox_to_anchor=(0.80, 0.89),
+               ncols=2, handlelength=1.2, handletextpad=0.4, columnspacing=1)
 
     return fig
 

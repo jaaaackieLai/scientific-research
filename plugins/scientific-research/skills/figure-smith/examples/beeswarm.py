@@ -23,7 +23,7 @@ LATENCIES = [round(rng.gauss(24.5, 3.6), 1) for _ in range(86)] + [35.9, 37.7, 4
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(11, 6))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 6))
     values = np.sort(LATENCIES)
     ax.set(xlabel="Latency (ms) ↓", xlim=(10, 50), yticks=[])
     fig.tight_layout(pad=2)

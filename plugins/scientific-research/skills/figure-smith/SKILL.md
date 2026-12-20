@@ -31,6 +31,8 @@ If anything is missing and `figures/AGENTS.md` does not already answer it, ask f
 
 ## Templates
 
+Use `ps.SINGLE_WIDTH` for a single panel in one column and `ps.DOUBLE_WIDTH` for the entire multi-panel figure across both columns. Keep the template font sizes. See [Font sizes and canvas](references/style.md#font-sizes-and-canvas).
+
 Every file in `examples/` runs as is, with demo data written at the top of the file. Copy the starting point chosen above (a script from the project, or the closest template) and then modify it:
 - Read data from the raw files; do not copy values by hand
 - Put plotting code in the project's `figures/src/` and output figures in `figures/` (e.g. `figures/src/bar_grid.py` produces `figures/bar_grid.pdf` for the paper and `figures/bar_grid.png` to preview)

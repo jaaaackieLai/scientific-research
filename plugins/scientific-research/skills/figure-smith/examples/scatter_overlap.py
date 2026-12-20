@@ -30,7 +30,7 @@ ALPHA = ps.SCATTER_ALPHA  # For dense points, reduce marker area (s) before lowe
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(10, 8))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 8))
     for i, (name, pts) in enumerate(zip(GROUPS, POINTS)):
         ax.scatter(*pts.T, label=name, zorder=2, **ps.scatter_kw(i, alpha=ALPHA))
     ax.set_xlabel(XLABEL)

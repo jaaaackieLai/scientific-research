@@ -22,7 +22,7 @@ SECONDS = np.arange(len(MEMORY_GB))
 
 def draw():
     ps.apply_style()
-    fig, ax = plt.subplots(figsize=(11, 7))
+    fig, ax = plt.subplots(figsize=(ps.SINGLE_WIDTH, 7))
     color = ps.LINE_COLORS["blue"]
     ax.fill_between(SECONDS, 0, MEMORY_GB, color=color, alpha=ps.BAND_ALPHA)
     ax.plot(SECONDS, MEMORY_GB, color=color, marker="o", zorder=ps.line_zorder(color))
