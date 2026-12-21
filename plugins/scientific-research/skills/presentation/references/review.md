@@ -33,12 +33,12 @@ Install dependencies from `requirements.txt`. SVG rendering uses resvg-py. PPTX 
 python scripts/render.py "<work>/pages" "<work>/review" --pptx "<work>/deck.pptx" --pair
 ```
 
-For SVG-only review, omit `--pptx` and `--pair`. For an existing presentation without SVGs, omit the pages directory and `--pair`. For local edits, submit only the requested slides for review. When placing artwork in a template, use the work log to map each image to its slide number.
+For SVG-only review, omit `--pptx` and `--pair`. For an existing presentation without SVGs, omit the pages directory and `--pair`. For local edits, review only the requested slides. Use related slides solely as references in round 2. When placing artwork in a template, use the work log to map each image to its slide number.
 
 Each run creates a new directory. Use only PNGs listed in the current `render.json`. Resolve paths relative to the report. Check the rendering tools, slide numbers, failures, and `unverified` entries. If a renderer is missing, keep successful results and list outstanding checks. Inspect native tables and equations in the final PowerPoint output.
 
 ## 3. Request independent review
 
 1. Start `scientific-research:presentation-reviewer` without conversation history. In Codex or any environment without this role, start a fresh general-purpose sub-agent with read-only access and give it the [reviewer instructions](../roles/presentation-reviewer.md). For round 1, supply only figure numbers and PNG paths. Prefer rendered slides. If unavailable, supply rendered SVGs. Ask the reviewer to report its interpretation before proceeding.
-2. Give the same reviewer both sets of renderings, the slide mapping, the validation report, and the permitted sources. Withhold research material for layout-only reviews. Request a round 2 report for each slide. The main agent corrects issues and repeats the checks. If a change affects the diagram's meaning, start a fresh reviewer for a new interpretation.
+2. Give the same reviewer both sets of renderings, the slide mapping, the validation report, and the permitted sources. For repeated states, include the source artwork and group IDs where applicable, the corresponding overview and detail slides, and any marker changes the user requested. Include these references even for a single-slide edit. Withhold research material for layout-only reviews. Request a round 2 report for each slide under review. The main agent corrects issues and repeats the checks. If a change affects the diagram's meaning, start a fresh reviewer for a new interpretation.
 3. If the environment cannot start a sub-agent, the main agent follows the reviewer instructions and discloses at delivery that the review lacked independence. Record the rendering tools, slides reviewed, corrections and their outcomes, and outstanding checks.

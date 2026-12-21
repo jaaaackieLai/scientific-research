@@ -20,7 +20,11 @@ The exporter sorts files by name and creates one slide per SVG. Name files seque
 
 ## Reuse SVG components
 
-Check the artwork and groups the user specifies first, then project assets, then the [model architecture templates and icons](diagram-assets.md). Draw only missing components. Work on copies. Run the following commands from the skill directory with an existing output directory. Omit `--group` to extract the whole image.
+Check the artwork and groups the user specifies first, then project assets, then the [model architecture templates and icons](diagram-assets.md). Draw only missing components. Work on copies.
+
+Reuse the source group that shows the complete state change when available. Unless the user requests a different marker, preserve the shapes, fills, opacity, outlines, patterns, and symbols that identify each state. You may scale proportionally, crop, or rearrange components as long as readers can still match each marker to the same element across diagrams and branches.
+
+Run the following commands from the skill directory with an existing output directory. Omit `--group` to extract the whole image.
 
 ```sh
 python scripts/extract.py assets/ml-visuals-icons/module.svg "<work>/pages/001.svg" --group module-rounded
@@ -32,6 +36,8 @@ The extractor records the source filename and requested group ID in the new SVG'
 To reuse only the component, insert the exported `g` into a copy of the slide and ensure all IDs are unique. Preserve text and editable shapes. Compare the PowerPoint result with the original artwork. Check position, shape, and color, and confirm that users can edit each object within the group separately.
 
 For skew, clipping, dashed lines, `use`, `tspan`, or other unsupported effects, locate the component using the error message. Choose an unaffected group or recreate the effect with supported elements in a copy and retry. Never discard the effect or rasterize the entire diagram.
+
+The exporter rejects `opacity` and `fill-opacity`. When transparency [conveys a state](diagram-colors.md#choose-colors) over a uniform background, use the equivalent opaque color on that background in the export copy. Compare the PowerPoint rendering with the source to verify that the same elements remain distinguishable.
 
 ## Text, shapes, and external images
 
