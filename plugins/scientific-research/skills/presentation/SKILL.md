@@ -26,7 +26,7 @@ Identify the research objective, the core design, and how the design serves the 
 
 Assume the audience knows common operations in the field. Before choosing a diagram for each Method Detail slide, write the research question it answers and state its central claim in one sentence. If the contribution remains clear without an operation's internal details, just label the operation. Check each slide's content and bullets against the [Method Detail criteria](references/method-diagrams.md#method-detail-selection-and-review).
 
-Draw framework overviews, model architectures, module details, and data transformations directly in SVG. Read the [method diagram guidelines](references/method-diagrams.md) and [Framework Overview guidelines](references/framework-overview.md) first. If the user restricts the task to code, also read the [code-only guidelines](references/code-only.md). Choose colors from the [diagram palette](references/diagram-colors.md). Use [diagram-design](../diagram-design/SKILL.md) only for general system architectures, experimental workflows, and conditional logic.
+Draw framework overviews, model architectures, module details, and data transformations directly in SVG. Read the [method diagram guidelines](references/method-diagrams.md) and [Framework Overview guidelines](references/framework-overview.md) first. Choose colors from the [diagram palette](references/diagram-colors.md). Use [diagram-design](../diagram-design/SKILL.md) only for general system architectures, experimental workflows, and conditional logic.
 
 A standalone methods presentation may start with Method Overview. Keep edits to an existing presentation within the user's requested scope.
 

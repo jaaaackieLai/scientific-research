@@ -5,7 +5,7 @@ Draw method diagrams directly in SVG without loading `diagram-design`. Keep the 
 ## Before drawing
 
 1. Use the current paper or design document to identify the question readers should be able to answer after seeing the diagram. Write the answer in one sentence. Then choose a visual representation that conveys it.
-2. For code-only tasks, follow the [code-only guidelines](code-only.md). For other tasks with an original figure, check it against the caption, notes, or code. Record the relationships the redraw must preserve.
+2. If the method has an original figure, check it against the caption, notes, or code. Record the relationships the redraw must preserve.
 3. Choose one complete output that illustrates the core design. Trace the arrows backward to every required input. Move other tasks and optional outputs that do not affect this result to a detail diagram. Show alternative paths to the same result as short branches.
 4. Choose [data icons](diagram-assets.md#data-icons) by data type. Use the sitting dog for image inputs by default. Use the different dog poses or the two cats from the index to distinguish samples, classes, or objects.
 5. Follow the [method diagram palette](diagram-colors.md) to decide which roles to distinguish. Start with a neutral draft, then color the key roles.

@@ -14,6 +14,6 @@ For each repeated state, compare the source group, Framework Overview, module de
 
 Mark **Needs correction** if a marker changes, disappears, or moves to a different element without the user's instruction. Identify the source group, slide number, component location, and visible difference. If a required comparison image or source group is missing, mark that check **Unverified**.
 
-Check the sources specified for the task. For Related Work, compare method diagrams and figure numbers with the original papers. For custom methods, use the artwork, design documents, and implementation the user specifies. For a code-only review, use the implementation evidence the main agent provides. For a layout-only review, inspect just the artwork and renderings. Assess how each validation warning affects readability. Inspect images with no warnings as well.
+Check the sources specified for the task. For Related Work, compare method diagrams and figure numbers with the original papers. For custom methods, use the artwork, design documents, and implementation the user specifies. For a layout-only review, inspect just the artwork and renderings. Assess how each validation warning affects readability. Inspect images with no warnings as well.
 
 Report **Pass**, **Needs correction**, or **Unverified** for each slide. For each issue, give the slide number, source file, component ID or location, visible evidence, and suggested fix. List unread images, missing sources, and outstanding checks. Never mark a slide as passing if a required image is missing.

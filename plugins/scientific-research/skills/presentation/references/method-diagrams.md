@@ -19,7 +19,7 @@ If the user wants a single diagram, keep the core mechanism in the overview. Add
 ## Verify the sources
 
 - For a published method, use the notes checked by [paper-dissector](../../paper-dissector/SKILL.md). Cite the relevant section, equation, or figure number. If the paper has no original diagram, identify the sources and which parts you drew from them. Distinguish the authors' claims, experimental evidence, and inferences.
-- For a custom method, use the user's explanation, design documents, or code. If the user restricts the task to code, follow the [code-only guidelines](code-only.md). Resolve conflicting evidence that changes the flow before drawing. Never invent operations, parameter sharing, or gradient paths.
+- For a custom method, use the user's explanation, design documents, or code. Resolve conflicting evidence that changes the flow before drawing. Never invent operations, parameter sharing, or gradient paths.
 
 ## Draw and export
 
