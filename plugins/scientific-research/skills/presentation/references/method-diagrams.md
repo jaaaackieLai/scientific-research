@@ -2,7 +2,7 @@
 
 ## Hourglass structure
 
-Use `presentation` to identify the question the audience needs to understand. Follow [template slides 5 and 6](../SKILL.md#content-slide-layouts) to arrange bullets at the top and artwork below.
+Identify the question the audience needs to understand. Follow [template slides 5 and 6](../SKILL.md#content-slide-layouts) to arrange bullets at the top and artwork below.
 
 1. **Method Overview**. Show the entire method in the Framework Overview. Identify the relationship readers need to explain the paper's contribution. Give that relationship a prominent position and retain enough context on either side to make it clear.
 2. **Method Detail**. Choose which relationships to enlarge based on the paper's contribution. Keep modules together on one slide when they jointly explain a design choice. Reuse the names, colors, and relative positions from the Framework Overview.
@@ -19,10 +19,10 @@ If the user wants a single diagram, keep the core mechanism in the overview. Add
 ## Verify the sources
 
 - For a published method, use the notes checked by [paper-dissector](../../paper-dissector/SKILL.md). Cite the relevant section, equation, or figure number. If the paper has no original diagram, identify the sources and which parts you drew from them. Distinguish the authors' claims, experimental evidence, and inferences.
-- For a custom method, use the user's explanation, design documents, or code. If the user restricts the task to code, verify the actual call order and record the version, files, and line numbers. Resolve conflicting evidence that changes the flow before drawing. Never invent operations, parameter sharing, or gradient paths.
+- For a custom method, use the user's explanation, design documents, or code. Resolve conflicting evidence that changes the flow before drawing. Never invent operations, parameter sharing, or gradient paths.
 
 ## Draw and export
 
-1. Use `presentation` to plan the layout according to the [Framework Overview guidelines](framework-overview.md). Select components in the [reuse order](svg.md#reuse-svg-components). Check that inputs and derived samples use the corresponding source assets.
-2. Group objects by module according to the [export specification](svg.md). Preserve the original artwork. Resolve styles and coordinate transforms explicitly and convert arrows to editable shapes. Use native equations and symbol tables. Use figure-smith for experimental figures and table-smith for experimental tables.
+1. Plan the layout according to the [Framework Overview guidelines](framework-overview.md). Select components in the [reuse order](svg.md#reuse-svg-components). Check that inputs and derived samples use the corresponding source assets.
+2. Group objects by module according to the [export specification](svg.md). Preserve the original artwork. Resolve styles and coordinate transforms explicitly and convert arrows to editable shapes. Use native equations and symbol tables.
 3. Run [batch validation and visual review](review.md). Check data flow, correspondence across slides, actual font sizes, and clipping in PowerPoint. Keep objects editable and explain any limitations. Record layout decisions in the work log.

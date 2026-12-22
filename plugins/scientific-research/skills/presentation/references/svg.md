@@ -37,7 +37,7 @@ To reuse only the component, insert the exported `g` into a copy of the slide an
 
 For skew, clipping, dashed lines, `use`, `tspan`, or other unsupported effects, locate the component using the error message. Choose an unaffected group or recreate the effect with supported elements in a copy and retry. Never discard the effect or rasterize the entire diagram.
 
-The exporter rejects `opacity` and `fill-opacity`. When transparency [conveys a state](diagram-colors.md#choose-colors) over a uniform background, use the equivalent opaque color on that background in the export copy. Compare the PowerPoint rendering with the source to verify that the same elements remain distinguishable.
+The exporter rejects `opacity` and `fill-opacity`. When transparency [conveys a state](diagram-colors.md#choose-colors) over a uniform background, use the equivalent opaque color on that background in the export copy.
 
 ## Text, shapes, and external images
 

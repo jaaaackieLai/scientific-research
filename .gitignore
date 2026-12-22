@@ -1,2 +1,3 @@
 *.code-workspace
 __pycache__/
+/plugins/scientific-research/skills/presentation/CONTEXT.md

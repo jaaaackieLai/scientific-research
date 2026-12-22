@@ -1,17 +1,17 @@
 # Method diagram colors
 
-Use this palette only for method diagrams and their icons. Give the user's color choices priority. For local edits, follow the original diagram. Preserve the paper's existing colors for roles, original sample colors, and data encodings such as depth, masks, and clusters. For code-only tasks, do not consult the original figure.
+Use this palette only for method diagrams and their icons. Give the user's color choices priority. For local edits, follow the original diagram. Preserve the paper's existing colors for roles, original sample colors, and data encodings such as depth, masks, and clusters.
 
 ## Choose colors
 
-1. Use white `#FFFFFF` for the background, `#161616` for text and thin outlines, and `#525252` for ordinary arrows. Use white or neutral gray for shared operations. Give each role the same color, shape, and short label across diagrams.
+1. Use white `#FFFFFF` for the background, `#161616` for text and thin outlines, and `#525252` for ordinary arrows. Use white or neutral gray for shared operations. Give each role the same color, shape, and short label across diagrams and stages. Never assign one color to different roles on separate branches.
 2. Color only the roles readers need to track. Use one color for a single focus. To compare two paths, use blue and magenta as in [DINO](../assets/model-architectures/15-dino.svg) or purple and gold as in [MLP-Mixer](../assets/model-architectures/16-mlp-mixer.svg). Add hues by data category. Avoid cycling through colors by step.
-3. Use solid fills for core modules or highlight key data on white. Reserve bright and pale shades for 3D surfaces, supporting regions, or meaningful values. Avoid applying pale fills with darker outlines of the same hue throughout the diagram. Keep ordinary colors fully opaque. Use transparency only to convey a state, such as a masked region or a removed element. Never use it for decoration.
+3. Use solid fills for core modules or highlight key data on white. Reserve bright and pale shades for 3D surfaces, supporting regions, or meaningful values. Avoid applying pale fills with darker outlines of the same hue throughout the diagram. Keep ordinary colors fully opaque. Use transparency only to convey a state, such as a masked region or a removed element. Use shading to encode magnitude only when readers need to compare values.
 4. Reuse the method's color from experimental figures when available. Reserve red for the main method and its ablation variants. Leave experimental tables and figures, slide masters, and equation slides unchanged.
 
 ## Palette for white backgrounds
 
-Use `#FFFFFF` for white text and `#161616` for dark text. Require at least 4.5:1 contrast between text and its actual background, and 3:1 between essential lines and adjacent backgrounds. Add dark outlines to bright shapes on white. Make sure readers can follow each path by its markers even without color.
+Use `#FFFFFF` for white text and `#161616` for dark text. Require at least 4.5:1 contrast between text and its actual background, and 3:1 between essential lines and adjacent backgrounds. Add dark outlines to bright shapes on white. Also distinguish roles by shape, outline, or short label so readers can match inputs and outputs and follow each path without color.
 
 | Hue | Dark lines | Solid fill with white text | Solid fill with dark text | Bright shade | Pale shade |
 |---|---|---|---|---|---|
