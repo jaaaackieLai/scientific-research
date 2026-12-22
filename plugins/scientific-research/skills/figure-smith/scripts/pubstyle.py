@@ -52,10 +52,10 @@ REFERENCE = {"color": "black", "alpha": 0.3, "linewidth": LINEWIDTH, "linestyle"
 # Uncertainty band around a mean curve (+-1 std).
 BAND_ALPHA = 0.2
 # One hue per scatter group, independent of the line palettes.
-# Each pair holds the fill and its opaque edge (78% of each RGB channel, rounded).
+# Each pair holds the fill and its darker, opaque edge.
 SCATTER = [
-    ("#f55147", "#bf3f37"),  # vermilion
-    ("#254e70", "#1d3d57"),  # ink blue
+    ("#d58b9d", "#94445d"),  # rose red
+    ("#91a8c4", "#3d5878"),  # mist blue
     ("#4ea881", "#3d8365"),  # jade green
     ("#b99dd8", "#907aa8"),  # purple
 ]

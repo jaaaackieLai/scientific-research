@@ -20,8 +20,8 @@ import pubstyle as ps
 
 # Default order for up to four groups.
 EXPECTED = [
-    ("#f55147", "#bf3f37"),  # vermilion
-    ("#254e70", "#1d3d57"),  # ink blue
+    ("#d58b9d", "#94445d"),  # rose red
+    ("#91a8c4", "#3d5878"),  # mist blue
     ("#4ea881", "#3d8365"),  # jade green
     ("#b99dd8", "#907aa8"),  # purple
 ]

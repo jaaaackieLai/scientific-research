@@ -62,7 +62,7 @@ Use one opaque color per data line, a 3 pt line width and 10 pt markers. Dashed 
 
 ### Scatter plots
 
-- Give each group a distinct hue. The four `scatter_kw(i)` colors are vermilion, ink blue, jade green and purple, in that order. Reserve vermilion for the proposed method when present.
+- Give each group a distinct hue. The four `scatter_kw(i)` colors are rose red, mist blue, jade green and purple, in that order. Reserve rose red for the proposed method when present.
 - Use `alpha=0.9` for fills by default. Keep the thin edge opaque and in a darker shade of the same hue.
 - If dense points obscure the distribution, reduce marker area (`s`) first. Lower fill opacity only if the points are still hard to distinguish.
 - For overlapping groups and split distributions, put each panel's legend in the upper right with one entry per row. Use an opaque white background and a dark gray rectangular border to separate the legend markers from the data.
