@@ -29,3 +29,8 @@
 | Batch validation | Check each SVG before export and list confirmed errors and warnings that need visual review. |
 | Visual review | Inspect rendered images first, then check sources, slides, and the validation report. |
 | presentation-reviewer | Independent agent that reads only the specified artwork and supporting material and reports visual review findings for each slide. |
+
+## Maintaining the skill
+
+- Keep only prompts and generic examples in the bundled template. When removing personal details from the cover, restore only the prompts `Professor Name`, `Presenter Name`, `Member Name`, and `YYYY/MM/DD`. Check the slide masters, notes, images, and file properties as well.
+- Exclude architectures already in `assets/model-architectures/` when choosing blind test cases.

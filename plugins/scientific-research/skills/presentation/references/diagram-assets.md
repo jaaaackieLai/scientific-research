@@ -22,7 +22,7 @@ Apply the [method diagram palette](diagram-colors.md) to copies of templates and
 | [MLP-Mixer](../assets/model-architectures/16-mlp-mixer.svg) | Close-up, axes of matrix operations, residual branches | Official code |
 | [Swin Transformer](../assets/model-architectures/17-swin-transformer.svg) | Multiscale backbone, shifted windows, repeated blocks | Official code |
 
-For templates drawn from code, SVG comments identify the implementation version. Exclude architectures already in this collection when choosing blind test cases.
+For templates drawn from code, SVG comments identify the implementation version.
 
 ## Data icons
 
@@ -73,5 +73,5 @@ Unless otherwise credited, these icons are redrawings of dair.ai's *ML Visuals*.
 
 ### Layers and modules
 
-- The [generic module](../assets/ml-visuals-icons/module.svg) provides separate groups for rectangular, rounded, and pill shapes. Extract one group and change its label. Keep the same shape and colors for each role.
+- The [generic module](../assets/ml-visuals-icons/module.svg) provides separate groups for rectangular, rounded, and pill shapes. Extract one group and change its label.
 - The [wedge-shaped decoder](../assets/ml-visuals-icons/decoder-wedge.svg) uses changes in width to show data expansion.

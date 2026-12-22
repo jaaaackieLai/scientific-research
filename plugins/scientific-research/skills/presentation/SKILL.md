@@ -26,7 +26,7 @@ Identify the research objective, the core design, and how the design serves the 
 
 Assume the audience knows common operations in the field. Before choosing a diagram for each Method Detail slide, write the research question it answers and state its central claim in one sentence. If the contribution remains clear without an operation's internal details, just label the operation. Check each slide's content and bullets against the [Method Detail criteria](references/method-diagrams.md#method-detail-selection-and-review).
 
-Use `presentation` to draw framework overviews, model architectures, module details, and data transformations directly in SVG. Read the [method diagram guidelines](references/method-diagrams.md) and [Framework Overview guidelines](references/framework-overview.md) first. Choose colors from the [diagram palette](references/diagram-colors.md). Use [diagram-design](../diagram-design/SKILL.md) only for general system architectures, experimental workflows, and conditional logic.
+Draw framework overviews, model architectures, module details, and data transformations directly in SVG. Read the [method diagram guidelines](references/method-diagrams.md) and [Framework Overview guidelines](references/framework-overview.md) first. If the user restricts the task to code, also read the [code-only guidelines](references/code-only.md). Choose colors from the [diagram palette](references/diagram-colors.md). Use [diagram-design](../diagram-design/SKILL.md) only for general system architectures, experimental workflows, and conditional logic.
 
 A standalone methods presentation may start with Method Overview. Keep edits to an existing presentation within the user's requested scope.
 
@@ -34,7 +34,7 @@ A standalone methods presentation may start with Method Overview. Keep edits to 
 
 Find the notes for the matching version of the paper. Use [paper-dissector](../paper-dissector/SKILL.md) for close reading, interpreting experimental evidence, or checking official code. Follow its confirmation rules for saving notes. Use the notes or a verified draft to select content, sequence the explanation, and review the slides.
 
-For a new paper presentation, copy the [paper template](assets/paper-template.pptx) into the project's `presentation/` directory. Duplicate or delete example slides as needed. Preserve the slide masters and layouts. Add research content and personal details only to the copy. Keep only prompts and generic examples in the bundled template. Check its slide masters, notes, images, and file properties as well.
+For a new paper presentation, copy the [paper template](assets/paper-template.pptx) into the project's `presentation/` directory. Duplicate or delete example slides as needed. Preserve the slide masters and layouts. Add research content and personal details only to the copy.
 
 ### Content slide layouts
 
@@ -54,7 +54,7 @@ Slide numbers refer to the original template. Keep the examples' text and image 
 - Write for researchers in the same field. Use the paper's terminology. A title may state a research question, mechanism, or finding. State claims and evidence directly. Label data and operations in diagrams. Avoid copying template prompts, reciting legends, personification, and conversational transitions.
 - Focus each slide on one claim. On method slides, state the design principle that holds across inputs and the conditions under which it applies. On results slides, give the baseline, observation, and interpretation. Supply missing evidence when a slide has only labels or conclusions. Avoid repeating information already visible in the figure.
 - Match each sentence in the speaker notes to text, a diagram, an equation, or a table on that slide. Summarize claims, assumptions, evidence, and limitations that affect the conclusion on the slide. Keep pointing cues in the notes. Do not cite example coordinates or worked examples as evidence. If space runs out, split the slide and move the notes with the content. Keep production instructions in the work log.
-- Limit each paragraph and bullet to 3 lines after PowerPoint wraps the text. Shorten the wording first, then split paragraphs or slides as needed. Keep the specified font sizes.
+- Limit each paragraph and bullet to 3 lines after PowerPoint wraps the text. Shorten the wording first, then split paragraphs or slides as needed.
 - On content slides without equations as their focus, use `#BF4520` sparingly for keywords or key conclusions. Highlight short phrases only.
 - Summarize key values and differences briefly. Explain when differences arise and which evidence supports the interpretation. Label unverified explanations as hypotheses and describe the patterns they might explain. Avoid inferring causation from correlation.
 - Use native PowerPoint lists. Set paragraph spacing after ordinary round bullets to 6 pt, after bullets above experimental tables to 12 pt, and after the single arrow bullet at the bottom of Related Work to 0 pt.
@@ -66,7 +66,7 @@ Fill in the title and keywords on the copy's `Paper Cover` layout.
 - Put the full title in one bold placeholder. Center it horizontally and vertically on the slide, using only the title to calculate the center. Break long titles at natural phrase boundaries.
 - Keep the white background, thin teal divider, and bottom band. Center the keywords below the divider. Use bold teal for `Keywords:` and gray for the keywords.
 - Keep four rows below the keywords. Right-align `Supervisor`, `Presenter`, `Member`, and `Date` in the left column, in that order. Left-align the right column and keep its entries independently editable.
-- The template's right column contains `Professor Name`, `Presenter Name`, `Member Name`, and `YYYY/MM/DD`, in that order. When removing personal details, restore only these prompts. Keep all four labels.
+- The template's right column contains `Professor Name`, `Presenter Name`, `Member Name`, and `YYYY/MM/DD`, in that order.
 
 ### Slide 2 outline
 
@@ -116,7 +116,7 @@ If the method has core equations, use them at the end of Method Detail to explai
 
 - **Focus each slide on one claim.** Prefer a single slide when two equations share notation and structure and the point is to compare their differences. Split them if they need separate derivations, answer different questions, or cannot fit clearly at the specified font sizes.
 - Preserve the paper's equations and equation numbers. Keep notation and definitions consistent across slides. On a comparison slide, use a title that covers both equations. Stack two aligned light green equation boxes and share one symbol table on the right. Give each equation one sentence explaining what stays fixed and what changes. Keep both original equations so a generalized form does not hide the differences.
-- For a single equation, explain its role in one sentence at the top. Put the equation in a light green box on the left and the symbol table on the right. On all equation slides, keep the template's default colors for text, equations, and symbol tables. Avoid extra color emphasis.
+- For a single equation, use the sentence at the top to explain its role. On all equation slides, keep the template's default colors for text, equations, and symbol tables. Avoid extra color emphasis.
 - Include only symbols needed to understand the slide. Group related indices where useful. Preserve the template's row heights and spacing as displayed in PowerPoint. Avoid stretching tables to fill space. The current template uses 31.2 pt per row, or 124.8 pt for four rows including the header.
 - Use native PowerPoint equations for formulas and inline math. Preserve subscripts, superscripts, fractions, and operator structure. Before delivery, check in PowerPoint that each equation fits its box, explanations and symbol tables remain legible, and nothing overlaps.
 
@@ -136,7 +136,6 @@ Create the project's `presentation/` directory. Use the following commands only 
 
 ```sh
 python -m pip install -r "<skill>/requirements.txt"
-python "<skill>/scripts/validate.py" "<work>/pages" --json "<work>/validation.json"
 ```
 
 Follow the [batch validation and visual review procedure](references/review.md) and fix confirmed errors before exporting.
@@ -147,7 +146,7 @@ python "<skill>/scripts/export.py" "<work>/pages" "<project>/presentation/<topic
 
 ## Delivery
 
-Render the SVGs and PPTX following the [visual review procedure](references/review.md). Have an independent `presentation-reviewer` inspect the images first, then check sources and warnings. The main agent fixes issues and repeats the review. Reopen the PPTX and check slide order, object editability, and text clipping.
+Render the SVGs and PPTX and complete the [independent visual review](references/review.md). Reopen the PPTX and check slide order, object editability, and text clipping.
 
 - For a new paper presentation, verify that all prompts and examples have been replaced. Hide the slide number on the cover. Keep the PowerPoint slide number field on every other slide. After the slash, enter the actual slide count including the cover.
 - For edits to an existing presentation, verify that all other content remains unchanged before saving to the project's `presentation/`. Leave any original file outside the project unchanged.
